@@ -21,9 +21,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data", "news.json")
 REQ = ["title", "summary", "region", "country", "category", "source", "url", "published",
        "impact", "impact_level", "bajaj_impact", "topic_key"]
-REGIONS = {"Africa", "Latin America", "Asia ex-India", "Europe"}
+REGIONS = {"Africa", "Latin America", "Asia ex-India", "Europe", "Global logistics"}
 CATS = {"Economy", "Disasters", "Currency", "Banking", "Loan Rates", "Import Duty",
-        "EV Expansion", "New Model", "Two-Wheeler Sales", "Competitors"}
+        "EV Expansion", "New Model", "Two-Wheeler Sales", "Competitors",
+        "Logistics", "Politics", "Travel & Tourism", "Transport & Infrastructure", "Aggregator Tie-ups"}
 
 
 def main(path):

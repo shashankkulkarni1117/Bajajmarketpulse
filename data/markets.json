@@ -1,0 +1,160 @@
+{
+ "_about": "Latest reported annual two-wheeler sales or registrations per market, used to rank countries on the website. 'units' is the ranking number; 'basis' says what was counted. 'estimate': true marks analyst or industry estimates rather than official counts. The daily task updates an entry when a newer full-year figure is published.",
+ "aliases": {
+  "Italy (EICMA)": "Italy",
+  "Philippines (ASEAN)": "Philippines"
+ },
+ "markets": {
+  "Indonesia": {
+   "units": 6412769,
+   "period": "2025",
+   "basis": "motorcycle wholesales",
+   "source": "AISI",
+   "url": "https://oto.detik.com/motor/d-8299226/penjualan-motor-di-ri-tahun-2025-naik-tembus-6-4-juta-unit"
+  },
+  "Brazil": {
+   "units": 2197308,
+   "period": "2025",
+   "basis": "motorcycle registrations",
+   "source": "Fenabrave",
+   "url": "https://motorshow.com.br/10-motos-mais-vendidas-de-2025"
+  },
+  "Mexico": {
+   "units": 1930000,
+   "period": "2025",
+   "basis": "motorcycle sales",
+   "source": "Bisual",
+   "url": "https://mexicobusiness.news/automotive/news/mexico-motorcycle-fleet-jumps-89-million-gig-use-rises",
+   "estimate": true
+  },
+  "Philippines": {
+   "units": 1870000,
+   "period": "2025",
+   "basis": "motorcycle sales",
+   "source": "FAMI / MDPPA",
+   "url": "https://mb.com.ph/2026/02/16/record-19-million-motorcycles-hit-philippine-roads-in-2025"
+  },
+  "Colombia": {
+   "units": 1125540,
+   "period": "2025",
+   "basis": "new motorcycle registrations",
+   "source": "Andemos / RUNT",
+   "url": "https://www.elcarrocolombiano.com/industria/colombia-top-10-mundial-motos-record-ventas-2025-ranking-mas-vendidas/"
+  },
+  "Turkey": {
+   "units": 885261,
+   "period": "2025",
+   "basis": "L-category vehicle sales (incl. 302,549 electric)",
+   "source": "MOTED",
+   "url": "https://www.cnnturk.com/otomobil/motosiklet-pazari-daralmayi-surduruyor-2421425"
+  },
+  "Argentina": {
+   "units": 650325,
+   "period": "2025",
+   "basis": "motorcycle registrations",
+   "source": "ACARA",
+   "url": "https://www.noticiasnqn.com.ar/noticias/2026/01/02/325971-record-de-motos-patentadas-en-argentina-2025-cerro-con-650325-unidades"
+  },
+  "Bangladesh": {
+   "units": 466858,
+   "period": "2025",
+   "basis": "motorcycle sales",
+   "source": "industry data (The Daily Star)",
+   "url": "https://www.thedailystar.net/news/japanese-brands-take-the-lead-motorcycle-market-recovers-4082151"
+  },
+  "Peru": {
+   "units": 425884,
+   "period": "2025",
+   "basis": "motorcycle and three-wheeler sales",
+   "source": "AAP",
+   "url": "https://forbes.pe/economia-y-finanzas/2026-02-06/venta-de-motocicletas-aumento-253-durante-2025/"
+  },
+  "Italy": {
+   "units": 345287,
+   "period": "2025",
+   "basis": "two-wheeler registrations (scooters, motorcycles, mopeds)",
+   "source": "ANCMA",
+   "url": "https://www.inmoto.it/news/mercato/2026/01/07-8584076/mercato_moto_2025_i_numeri_spiegano_la_svolta_degli_scooter"
+  },
+  "Nigeria": {
+   "units": 340000,
+   "period": "2025",
+   "basis": "two-wheeler market",
+   "source": "Marqstats",
+   "url": "https://marqstats.com/reports/nigeria-two-wheeler-market/",
+   "estimate": true
+  },
+  "Nepal": {
+   "units": 277291,
+   "period": "FY2025/26",
+   "basis": "motorcycle and scooter imports (CBU + CKD)",
+   "source": "Department of Customs",
+   "url": "https://www.en.meroauto.com/nepals-two-wheeler-market-rebounds-motorcycle-and-scooter-imports-hit-four-year-high/"
+  },
+  "Ecuador": {
+   "units": 274729,
+   "period": "2025",
+   "basis": "motorcycle sales",
+   "source": "AEADE",
+   "url": "https://www.primicias.ec/economia/ecuador-auge-historico-venta-motos-motocicletas-desafios-115035/"
+  },
+  "Spain": {
+   "units": 265220,
+   "period": "2025",
+   "basis": "motorcycle and light-vehicle registrations",
+   "source": "ANESDOR",
+   "url": "https://soymotero.net/noticia/honda-lidera-voge-sorprende-y-el-scooter-domina-265-000-matriculaciones-y-el-mejor-dato-en-17-anos/"
+  },
+  "Sri Lanka": {
+   "units": 254817,
+   "period": "2025",
+   "basis": "new motorcycle registrations",
+   "source": "Sri Lanka Police / DMT",
+   "url": "https://newsfirst.lk/2026/08/13/5-2-million-motorcycles-on-sri-lankan-roads-but-at-what-cost"
+  },
+  "Kenya": {
+   "units": 241763,
+   "period": "2025",
+   "basis": "new motorcycle and autocycle registrations",
+   "source": "KNBS Economic Survey 2026",
+   "url": "https://www.the-star.co.ke/news/2026-04-30-bikes-boom-drives-spike-in-vehicle-registrations"
+  },
+  "Egypt": {
+   "units": 205000,
+   "period": "2025",
+   "basis": "new motorcycle licences (more than the 204,695 new private cars)",
+   "source": "Egyptian compulsory insurance pool (Hatla2ee)",
+   "url": "https://eg.hatla2ee.com/news/200959/",
+   "estimate": true
+  },
+  "Uganda": {
+   "units": 120000,
+   "period": "2024",
+   "basis": "motorcycle sales, about 10,000-12,000 a month",
+   "source": "CleanTechnica",
+   "url": "https://cleantechnica.com/2025/07/27/spiro-deploys-500-electric-motorcycles-in-uganda-in-one-day/",
+   "estimate": true
+  },
+  "Russia": {
+   "units": 51000,
+   "period": "2025",
+   "basis": "new motorcycle sales",
+   "source": "Autostat",
+   "url": "https://www1.ru/en/news/2026/01/28/prodazi-mototexniki-v-rossii-obnovili-rekord.html"
+  },
+  "Portugal": {
+   "units": 44670,
+   "period": "2024",
+   "basis": "motorcycle registrations",
+   "source": "ACAP",
+   "url": "https://jornaleconomico.sapo.pt/?p=1253251"
+  },
+  "Chile": {
+   "units": 28594,
+   "period": "2025",
+   "basis": "motorcycle sales",
+   "source": "ANIM",
+   "url": "https://www.24horas.cl/motores-24/industria-de-la-motocicleta-crece-5-3-en-2025-y-retoma-una-trayectoria-positiva-mercado"
+  }
+ }
+}

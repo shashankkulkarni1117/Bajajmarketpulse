@@ -6,7 +6,7 @@ digest_date, dash_url, out_dir, *files = sys.argv[1:]
 items = []
 for f in files:
     items += json.load(open(f, encoding="utf-8"))
-REGIONS = ["Africa", "Latin America", "Asia ex-India", "Europe"]
+REGIONS = ["Africa", "Latin America", "Asia ex-India", "Europe", "Global logistics"]
 RANK = {"High": 0, "Medium": 1, "Low": 2}
 COL = {"Negative": ("#c2361f", "#fbe9e5"), "Positive": ("#1c7a46", "#e3f3e9"), "Neutral": ("#5b6578", "#eceef2")}
 e = html.escape

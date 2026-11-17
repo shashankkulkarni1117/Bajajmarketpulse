@@ -13,14 +13,20 @@ from datetime import date
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data", "news.json")
 OUT = os.path.join(ROOT, "public")
-REGIONS = ["Africa", "Latin America", "Asia ex-India", "Europe"]
+REGIONS = ["Africa", "Latin America", "Asia ex-India", "Europe", "Global logistics"]
 RANK = {"High": 0, "Medium": 1, "Low": 2}
 COL = {"Negative": ("#c2361f", "#fbe9e5"), "Positive": ("#1c7a46", "#e3f3e9"), "Neutral": ("#5b6578", "#eceef2")}
 e = html.escape
 
 
+LABELS = {"Two-Wheeler Sales": "Two-Wheeler Sales & Registrations", "New Model": "New Model Launch", "Logistics": "Logistics & Shipping",
+          "Economy": "Economy (inflation, GDP)", "Loan Rates": "Interest & Loan Rates", "EV Expansion": "EV & Battery Swapping",
+          "Import Duty": "Import Duty & Trade", "Disasters": "Wars, Strikes & Disasters"}
+MARKETS = os.path.join(ROOT, "data", "markets.json")
+
+
 def label(c):
-    return "New Model Launch" if c == "New Model" else c
+    return LABELS.get(c, c)
 
 
 def sort_key(i):
@@ -112,7 +118,10 @@ def main():
         shutil.copy(os.path.join(OUT, "digest", f"{dates[-1]}.html"), os.path.join(OUT, "digest", "latest.html"))
     data_js = json.dumps(news, ensure_ascii=False).replace("</", "<\\/")
     built = date.today().isoformat()
-    open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(INDEX.replace("__DATA__", data_js).replace("__BUILT__", built))
+    markets = json.load(open(MARKETS, encoding="utf-8")) if os.path.exists(MARKETS) else {}
+    mk_js = json.dumps(markets, ensure_ascii=False).replace("</", "<\\/")
+    open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(
+        INDEX.replace("__DATA__", data_js).replace("__MARKETS__", mk_js).replace("__BUILT__", built))
     json.dump(news, open(os.path.join(OUT, "news.json"), "w", encoding="utf-8"), ensure_ascii=False)
     print(f"Built {len(news)} stories, {len(dates)} editions -> public/")
 
