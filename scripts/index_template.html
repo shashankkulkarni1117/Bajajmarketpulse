@@ -65,7 +65,7 @@ const MKD=JSON.parse(document.getElementById('mk').textContent||'{}'),MK=MKD.mar
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const REG=["Africa","Latin America","Asia ex-India","Europe","Global logistics"];
-const CATS=[["Two-Wheeler Sales","Two-Wheeler Sales & Registrations"],["New Model","New Model Launch"],["Logistics","Logistics & Shipping"],["Economy","Economy (inflation, GDP)"],["Loan Rates","Interest & Loan Rates"],["Currency","Currency"],["Banking","Banking"],["Politics","Politics"],["Travel & Tourism","Travel & Tourism"],["Transport & Infrastructure","Transport & Infrastructure"],["EV Expansion","EV & Battery Swapping"],["Aggregator Tie-ups","Aggregator Tie-ups"],["Competitors","Competitors"],["Import Duty","Import Duty & Trade"],["Disasters","Wars, Strikes & Disasters"]];
+const CATS=[["Two-Wheeler Sales","Two-Wheeler Sales & Registrations"],["New Model","New Model Launch"],["Logistics","Logistics & Shipping"],["Economy","Economy (inflation, GDP)"],["Commodities","Commodities (mining, oil, crops)"],["Loan Rates","Interest & Loan Rates"],["Currency","Currency"],["Banking","Banking"],["Politics","Politics"],["Travel & Tourism","Travel & Tourism"],["Transport & Infrastructure","Transport & Infrastructure"],["EV Expansion","EV & Battery Swapping"],["Aggregator Tie-ups","Aggregator Tie-ups"],["Competitors","Competitors"],["Import Duty","Import Duty & Trade"],["Disasters","Wars, Strikes & Disasters"]];
 const LBL=Object.fromEntries(CATS),lbl=c=>LBL[c]||c;
 const R={High:0,Medium:1,Low:2};
 const ckey=x=>AL[x.country]||x.country;

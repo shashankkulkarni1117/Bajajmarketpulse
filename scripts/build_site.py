@@ -21,7 +21,8 @@ e = html.escape
 
 LABELS = {"Two-Wheeler Sales": "Two-Wheeler Sales & Registrations", "New Model": "New Model Launch", "Logistics": "Logistics & Shipping",
           "Economy": "Economy (inflation, GDP)", "Loan Rates": "Interest & Loan Rates", "EV Expansion": "EV & Battery Swapping",
-          "Import Duty": "Import Duty & Trade", "Disasters": "Wars, Strikes & Disasters"}
+          "Import Duty": "Import Duty & Trade", "Disasters": "Wars, Strikes & Disasters",
+          "Commodities": "Commodities (mining, oil, crops)"}
 MARKETS = os.path.join(ROOT, "data", "markets.json")
 
 

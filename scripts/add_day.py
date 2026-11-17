@@ -24,7 +24,8 @@ REQ = ["title", "summary", "region", "country", "category", "source", "url", "pu
 REGIONS = {"Africa", "Latin America", "Asia ex-India", "Europe", "Global logistics"}
 CATS = {"Economy", "Disasters", "Currency", "Banking", "Loan Rates", "Import Duty",
         "EV Expansion", "New Model", "Two-Wheeler Sales", "Competitors",
-        "Logistics", "Politics", "Travel & Tourism", "Transport & Infrastructure", "Aggregator Tie-ups"}
+        "Logistics", "Politics", "Travel & Tourism", "Transport & Infrastructure", "Aggregator Tie-ups",
+        "Commodities"}
 
 
 def main(path):
