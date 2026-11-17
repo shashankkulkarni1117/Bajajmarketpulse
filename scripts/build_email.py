@@ -56,7 +56,7 @@ body = f"""<!doctype html><html><body style="margin:0;background:#f5f6f8">
 <tr><td style="padding:0 2px">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0">{sections}</table>
 </td></tr>
-<tr><td style="font-family:Arial,sans-serif;font-size:11px;color:#5b6578;padding:14px 4px;line-height:1.5">Stories are de-duplicated against earlier digests, so each event appears once. Box colour shows the likely effect on Bajaj (green positive, red negative, grey neutral); impact lines are analyst estimates, not company guidance. Click a headline to read the original article.</td></tr>
+<tr><td style="font-family:Arial,sans-serif;font-size:11px;color:#5b6578;padding:14px 4px;line-height:1.5">Stories are de-duplicated against earlier digests, so each event appears once. Box colour shows the likely effect on Indian two-wheeler exporters (green positive, red negative, grey neutral); for competitor model launches it shows the effect on Bajaj. Impact lines are analyst estimates, not company guidance. Click a headline to read the original article.</td></tr>
 </table></td></tr></table></body></html>"""
 open(f"{out_dir}/digest-{digest_date}.html", "w", encoding="utf-8").write(body)
 msg = EmailMessage()

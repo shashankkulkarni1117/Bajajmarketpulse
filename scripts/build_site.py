@@ -96,7 +96,7 @@ def digest_page(d, items, updated, prev_d, next_d):
  <ul style="margin:0;padding-left:18px;font-size:13px;color:#2b3448;line-height:1.45">{top}</ul>
 </td></tr>
 <tr><td style="padding:0 2px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">{sections}</table></td></tr>
-<tr><td style="font-family:Arial,sans-serif;font-size:11px;color:#5b6578;padding:14px 4px;line-height:1.5">Stories are de-duplicated against earlier digests, so each event appears once. Box colour shows the likely effect on Bajaj (green positive, red negative, grey neutral); impact lines are analyst estimates, not company guidance.</td></tr>
+<tr><td style="font-family:Arial,sans-serif;font-size:11px;color:#5b6578;padding:14px 4px;line-height:1.5">Stories are de-duplicated against earlier digests, so each event appears once. Box colour shows the likely effect on Indian two-wheeler exporters (green positive, red negative, grey neutral); for competitor model launches it shows the effect on Bajaj. Impact lines are analyst estimates, not company guidance.</td></tr>
 </table></td></tr></table></body></html>"""
 
 
