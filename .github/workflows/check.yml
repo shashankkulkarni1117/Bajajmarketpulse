@@ -1,0 +1,27 @@
+name: Validate data and build
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Validate news.json
+        run: |
+          python3 - <<'PY'
+          import json
+          news = json.load(open("data/news.json", encoding="utf-8"))
+          keys = [n["topic_key"] for n in news]
+          assert len(keys) == len(set(keys)), "duplicate topic_key found"
+          for n in news:
+              for f in ("title", "url", "region", "category", "digest_date", "published"):
+                  assert n.get(f), f"{n.get('topic_key')} missing {f}"
+          print(len(news), "stories OK")
+          PY
+      - name: Build site
+        run: python3 scripts/build_site.py
