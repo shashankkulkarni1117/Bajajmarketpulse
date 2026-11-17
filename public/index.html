@@ -41,7 +41,6 @@ footer{font-size:11px;color:var(--mute);padding:16px;text-align:center}footer a{
 <nav class="tabs" role="tablist"><button id="tLatest" role="tab">Today</button><button id="tArchive" role="tab">Archive</button></nav></div></header>
 <main>
 <p class="intro" id="intro"></p>
-<div class="kpis" id="kpis"></div>
 <div id="edBox"><div style="font-size:13px;font-weight:700;margin-bottom:4px">Daily editions</div><div class="digests" id="digests"></div></div>
 <div class="bar">
  <input id="fText" type="search" placeholder="Search all news, current and archived: country, brand, topic..." aria-label="Search all news">
@@ -118,9 +117,6 @@ function render(){
   :`News published before ${esc(fmt(LDAY))}, country by country. Pick a month or a date to narrow it down.`;
  const B=base();countryOpts(B);catOpts(B);
  const rows=B.filter(x=>match(x));
- const k=(n,t)=>`<div class="kpi"><b>${n}</b><span>${t}</span></div>`;
- const first=Q?k('All','Searched'):L?k(sfmt(LDAY),'Published'):k(S.day?sfmt(S.day):S.month?monthName(S.month):'All','Archive');
- $('kpis').innerHTML=first+k(rows.length,'Stories')+k(new Set(rows.map(ckey)).size,'Countries')+k(rows.filter(x=>x.impact_level==='High').length,'High impact')+k(rows.filter(x=>x.impact==='Negative').length,'Negative')+k(rows.filter(x=>x.impact==='Positive').length,'Positive')+k(rows.filter(x=>x.category==='New Model').length,'New model launches');
  $('digests').innerHTML=editions.filter(d=>!S.month||d.startsWith(S.month)).slice(0,40).map(d=>`<a href="digest/${d}.html">${d}</a>`).join('');
  $('count').textContent=rows.length+' stories, grouped by region and country';
  // region -> country -> stories
