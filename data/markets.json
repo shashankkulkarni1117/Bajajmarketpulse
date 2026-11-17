@@ -1,8 +1,11 @@
 {
- "_about": "Latest reported annual two-wheeler sales or registrations per market, used to rank countries on the website. 'units' is the ranking number; 'basis' says what was counted. 'estimate': true marks analyst or industry estimates rather than official counts. The daily task updates an entry when a newer full-year figure is published.",
+ "_about": "Latest reported annual two-wheeler sales or registrations per market, used to rank countries on the website. 'units' is the ranking number; 'basis' says what was counted. 'estimate': true marks analyst or industry estimates rather than official counts. The daily task updates an entry when a newer full-year figure is published. 'order' lists countries that must appear first in a region, in that sequence; all other countries follow, ranked by units.",
  "aliases": {
   "Italy (EICMA)": "Italy",
-  "Philippines (ASEAN)": "Philippines"
+  "Philippines (ASEAN)": "Philippines",
+  "DRC": "DR Congo",
+  "Democratic Republic of Congo": "DR Congo",
+  "DR Congo": "DR Congo"
  },
  "markets": {
   "Indonesia": {
@@ -156,5 +159,13 @@
    "source": "ANIM",
    "url": "https://www.24horas.cl/motores-24/industria-de-la-motocicleta-crece-5-3-en-2025-y-retoma-una-trayectoria-positiva-mercado"
   }
+ },
+ "order": {
+  "Africa": [
+   "Nigeria",
+   "Ghana",
+   "DR Congo",
+   "Uganda"
+  ]
  }
 }

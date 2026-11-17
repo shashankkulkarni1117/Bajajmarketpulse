@@ -37,7 +37,7 @@ main{max-width:1100px;margin:auto;padding:16px}
 footer{font-size:11px;color:var(--mute);padding:16px;text-align:center}footer a{color:var(--mute)}
 </style></head><body>
 <header><div class="w"><h1>Bajaj Market Pulse</h1><p>Country-wise news for Bajaj Auto's export markets in Africa, Latin America, Asia ex-India and Europe &middot; updated every morning around 7:15 IST with the previous day's news</p>
-<nav class="tabs" role="tablist"><button id="tLatest" role="tab">Yesterday's news</button><button id="tArchive" role="tab">Archive</button></nav></div></header>
+<nav class="tabs" role="tablist"><button id="tLatest" role="tab">Today</button><button id="tArchive" role="tab">Archive</button></nav></div></header>
 <main>
 <p class="intro" id="intro"></p>
 <div class="kpis" id="kpis"></div>
@@ -56,12 +56,12 @@ footer{font-size:11px;color:var(--mute);padding:16px;text-align:center}footer a{
 <div id="list"></div>
 <button class="more" id="more" hidden>Show more</button>
 </main>
-<footer>Countries are ranked within each region by their latest reported annual two-wheeler sales or registrations (sources linked on each country). Impact lines are analyst estimates, not company guidance. Built __BUILT__.</footer>
+<footer>In Africa, Nigeria, Ghana, DR Congo and Uganda come first; other countries follow in order of their latest reported annual two-wheeler sales or registrations (sources linked on each country). Impact lines are analyst estimates, not company guidance. Built __BUILT__.</footer>
 <script id="data" type="application/json">__DATA__</script>
 <script id="mk" type="application/json">__MARKETS__</script>
 <script>
 const D=JSON.parse(document.getElementById('data').textContent).filter(x=>x.published);
-const MKD=JSON.parse(document.getElementById('mk').textContent||'{}'),MK=MKD.markets||{},AL=MKD.aliases||{};
+const MKD=JSON.parse(document.getElementById('mk').textContent||'{}'),MK=MKD.markets||{},AL=MKD.aliases||{},ORD=MKD.order||{};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const REG=["Africa","Latin America","Asia ex-India","Europe","Global logistics"];
@@ -70,7 +70,7 @@ const LBL=Object.fromEntries(CATS),lbl=c=>LBL[c]||c;
 const R={High:0,Medium:1,Low:2};
 const ckey=x=>AL[x.country]||x.country;
 const MULTI=/regional|global|pan-|multiple|,|\(asean\)/i,isMulti=k=>MULTI.test(k)&&!MK[k];
-const YDAY=new Date(Date.now()+330*60000-86400000).toISOString().slice(0,10); // yesterday in IST
+const TODAY=new Date(Date.now()+330*60000).toISOString().slice(0,10),YDAY=new Date(Date.now()+330*60000-86400000).toISOString().slice(0,10); // today and yesterday in IST
 const fmt=d=>new Date(d+'T00:00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric'});
 const sfmt=d=>new Date(d+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short'});
 const monthName=m=>new Date(m+'-01T00:00:00').toLocaleDateString('en-GB',{month:'long',year:'numeric'});
@@ -106,14 +106,14 @@ function card(x){return `<div class="card ${esc(x.impact)}"><div class="meta">Pu
 function marketLine(k,r){const m=MK[k];if(r==='Global logistics')return 'Shipping, port and freight news that affects exports from India';if(!m)return isMulti(k)?'Regional or multi-country story':'No reported annual sales figure yet';
  return `${m.estimate?'About ':''}${num(m.units)} ${esc(m.basis)}, ${esc(m.period)}${m.estimate?' (estimate)':''} &middot; <a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.source)}</a>`}
 // Rank countries inside a region: reported sales first (largest first), then countries without a figure, then regional/multi-country labels
-const rankCmp=(a,b)=>{const ma=MK[a],mb=MK[b];if(ma&&mb)return mb.units-ma.units;if(ma)return -1;if(mb)return 1;const ia=isMulti(a),ib=isMulti(b);if(ia!==ib)return ia?1:-1;return a.localeCompare(b)};
+const rankCmp=r=>(a,b)=>{const o=ORD[r]||[],oa=o.indexOf(a),ob=o.indexOf(b);if(oa>-1||ob>-1)return oa<0?1:ob<0?-1:oa-ob;const ma=MK[a],mb=MK[b];if(ma&&mb)return mb.units-ma.units;if(ma)return -1;if(mb)return 1;const ia=isMulti(a),ib=isMulti(b);if(ia!==ib)return ia?1:-1;return a.localeCompare(b)};
 function render(){
  const L=S.view==='latest',Q=searching();
  $('tLatest').setAttribute('aria-selected',!Q&&L);$('tArchive').setAttribute('aria-selected',!Q&&!L);
  $('fMonth').hidden=$('fDay').hidden=L||Q;$('edBox').hidden=L||Q;
  $('snote').hidden=!Q;$('snote').innerHTML=Q?`Searching <b>all news</b>, yesterday's and archived, for &ldquo;${esc(S.t)}&rdquo;. <button id="clearQ">Clear search</button>`:'';
  if(Q)$('clearQ').onclick=()=>{S.t='';$('fText').value='';S.lim=120;render()};
- $('intro').innerHTML=Q?'':L?(fallback?`Yesterday's stories are added after the 7:02 IST run. Until then this shows the most recent day: news published on ${esc(fmt(LDAY))}. `:`News published yesterday, ${esc(fmt(LDAY))}, country by country. `)+`Earlier news is in the <a href="#archive">Archive</a>.`
+ $('intro').innerHTML=Q?'':L?(fallback?`Yesterday's stories are added after the 7:02 IST run. Until then this shows the most recent day: news published on ${esc(fmt(LDAY))}. `:`Today's edition: news published yesterday, ${esc(fmt(LDAY))}, country by country. `)+`Earlier news is in the <a href="#archive">Archive</a>.`
   :`News published before ${esc(fmt(LDAY))}, country by country. Pick a month or a date to narrow it down.`;
  const B=base();countryOpts(B);catOpts(B);
  const rows=B.filter(x=>match(x));
@@ -121,20 +121,18 @@ function render(){
  const first=Q?k('All','Searched'):L?k(sfmt(LDAY),'Published'):k(S.day?sfmt(S.day):S.month?monthName(S.month):'All','Archive');
  $('kpis').innerHTML=first+k(rows.length,'Stories')+k(new Set(rows.map(ckey)).size,'Countries')+k(rows.filter(x=>x.impact_level==='High').length,'High impact')+k(rows.filter(x=>x.impact==='Negative').length,'Negative')+k(rows.filter(x=>x.impact==='Positive').length,'Positive')+k(rows.filter(x=>x.category==='New Model').length,'New model launches');
  $('digests').innerHTML=editions.filter(d=>!S.month||d.startsWith(S.month)).slice(0,40).map(d=>`<a href="digest/${d}.html">${d}</a>`).join('');
- $('count').textContent=rows.length+' stories, grouped by region and ranked by each country\'s reported two-wheeler sales';
+ $('count').textContent=rows.length+' stories, grouped by region and country';
  // region -> country -> stories
  const G={};rows.forEach(x=>{((G[x.region]=G[x.region]||{})[ckey(x)]=G[x.region][ckey(x)]||[]).push(x)});
  let left=S.lim,html='';
  for(const r of REG.concat(Object.keys(G).filter(r=>!REG.includes(r)))){
   if(!G[r]||left<=0)continue;
-  const ks=Object.keys(G[r]).sort(rankCmp),n=ks.reduce((s,c)=>s+G[r][c].length,0);
+  const ks=Object.keys(G[r]).sort(rankCmp(r)),n=ks.reduce((s,c)=>s+G[r][c].length,0);
   html+=`<h2 class="regh">${esc(r)}<span>${ks.length} ${ks.length>1?'countries':'country'} &middot; ${n} ${n>1?'stories':'story'}</span></h2>`;
-  let rank=0;
   for(const c of ks){
    if(left<=0)break;
    const xs=G[r][c].sort((a,b)=>b.published.localeCompare(a.published)||(R[a.impact_level]??3)-(R[b.impact_level]??3)).slice(0,left);left-=xs.length;
-   const rk=MK[c]&&r!=='Global logistics'?`<span class="rank">#${++rank} in ${esc(r)}</span>`:'';
-   html+=`<div class="ctry"><div class="cname">${esc(c)} ${rk}</div><div class="cmeta">${marketLine(c,r)} &middot; ${G[r][c].length} ${G[r][c].length>1?'stories':'story'}</div></div>`+xs.map(card).join('');
+   html+=`<div class="ctry"><div class="cname">${esc(c)}</div><div class="cmeta">${marketLine(c,r)} &middot; ${G[r][c].length} ${G[r][c].length>1?'stories':'story'}</div></div>`+xs.map(card).join('');
   }
  }
  $('list').innerHTML=html||'<div class="empty">No stories match these filters.</div>';
@@ -144,6 +142,7 @@ function setView(v){S.view=v;S.lim=120;S.month='';S.day='';S.t='';$('fText').val
 $('tLatest').onclick=()=>{history.replaceState(null,'','#latest');setView('latest')};
 $('tArchive').onclick=()=>{history.replaceState(null,'','#archive');setView('archive')};
 window.addEventListener('hashchange',()=>setView(location.hash==='#archive'?'archive':'latest'));
+$('tLatest').textContent=fmt(TODAY);
 $('fMonth').onchange=e=>{S.month=e.target.value;S.day='';S.lim=120;dayOpts();render()};
 $('fDay').onchange=e=>{S.day=e.target.value;S.lim=120;render()};
 $('fRegion').onchange=e=>{S.r=e.target.value;S.k='';S.lim=120;render()};
