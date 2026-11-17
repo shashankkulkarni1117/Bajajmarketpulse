@@ -56,7 +56,7 @@ footer{font-size:11px;color:var(--mute);padding:16px;text-align:center}footer a{
 <div id="list"></div>
 <button class="more" id="more" hidden>Show more</button>
 </main>
-<footer>In Africa, Nigeria, Ghana, DR Congo and Uganda come first; other countries follow in order of their latest reported annual two-wheeler sales or registrations (sources linked on each country). Impact lines are analyst estimates, not company guidance. Built __BUILT__.</footer>
+<footer>In Africa, Nigeria, Ghana, DR Congo and Uganda come first; other countries follow in order of their two-wheeler market size. Impact lines are analyst estimates, not company guidance. Built __BUILT__.</footer>
 <script id="data" type="application/json">__DATA__</script>
 <script id="mk" type="application/json">__MARKETS__</script>
 <script>
@@ -132,7 +132,7 @@ function render(){
   for(const c of ks){
    if(left<=0)break;
    const xs=G[r][c].sort((a,b)=>b.published.localeCompare(a.published)||(R[a.impact_level]??3)-(R[b.impact_level]??3)).slice(0,left);left-=xs.length;
-   html+=`<div class="ctry"><div class="cname">${esc(c)}</div><div class="cmeta">${marketLine(c,r)} &middot; ${G[r][c].length} ${G[r][c].length>1?'stories':'story'}</div></div>`+xs.map(card).join('');
+   html+=`<div class="ctry"><div class="cname">${esc(c)}</div><div class="cmeta">${G[r][c].length} ${G[r][c].length>1?'stories':'story'}</div></div>`+xs.map(card).join('');
   }
  }
  $('list').innerHTML=html||'<div class="empty">No stories match these filters.</div>';
