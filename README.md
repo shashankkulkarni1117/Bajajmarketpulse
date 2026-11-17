@@ -2,7 +2,7 @@
 
 A free, static website for the daily Bajaj export-market digest:
 
-- **Dashboard** (`index.html`): latest-edition KPIs, filters by edition / region / category / effect / impact level, full-text search, update history on each story.
+- **Dashboard** (`index.html`): opens on **Latest** (today's and yesterday's editions, grouped country by country, NewsNow-style). Everything older is under **Archive**, with a **month** filter and an edition picker. Category buttons include **New Model Launch**; there is also a country browser by region, effect / impact filters, search and update history on each story. The page design lives in `scripts/index_template.html`.
 - **Daily editions** (`digest/YYYY-MM-DD.html` and `digest/latest.html`): the email-style digest for each morning.
 - **Archive data** (`news.json`): already seeded with all 316 stories from 3 to 16 Nov 2026.
 

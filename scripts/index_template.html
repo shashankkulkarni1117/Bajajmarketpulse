@@ -1,0 +1,142 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Bajaj Market Pulse</title>
+<style>
+:root{--bg:#f5f6f8;--card:#fff;--ink:#14213a;--ink2:#2b3448;--mute:#5b6578;--line:#dde1e8;--acc:#1d4fd8;--accbg:#e8eefc;--neg:#c2361f;--negbg:#fbe9e5;--pos:#1c7a46;--posbg:#e3f3e9;--neu:#5b6578;--neubg:#eceef2;--head:#14213a;--hl:#b45309;--hlbg:#fdf0e1}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1420;--card:#171e2d;--ink:#e8ecf4;--ink2:#c5ccda;--mute:#8d97aa;--line:#2a3346;--acc:#7aa2ff;--accbg:#1c2740;--neg:#ff8a73;--negbg:#3a1f1a;--pos:#6fd39b;--posbg:#16301f;--neu:#a3acbd;--neubg:#232b3b;--head:#0a0f19;--hl:#f0a95a;--hlbg:#33240f}}
+[hidden]{display:none!important}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 "Segoe UI",system-ui,Arial,sans-serif}
+header{background:var(--head);color:#fff;padding:18px 16px 0}header .w{max-width:1100px;margin:auto}
+h1{margin:0;font-size:22px}header p{margin:2px 0 12px;color:#c9d3e6;font-size:13px}
+.tabs{display:flex;gap:4px}.tabs button{background:transparent;color:#c9d3e6;border:0;border-bottom:3px solid transparent;padding:9px 14px;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.tabs button[aria-selected=true]{color:#fff;border-bottom-color:#7aa2ff}
+main{max-width:1100px;margin:auto;padding:16px}
+.intro{font-size:13px;color:var(--mute);margin:0 0 12px}.intro a{color:var(--acc)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-bottom:14px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px}.kpi b{display:block;font-size:22px}.kpi span{font-size:12px;color:var(--mute)}
+.lbl{font-size:12px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.05em;margin:12px 0 6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:inherit;font-size:13px;color:var(--ink2);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:4px 11px;cursor:pointer}
+.chip small{color:var(--mute);margin-left:4px}.chip.on{background:var(--acc);border-color:var(--acc);color:#fff}.chip.on small{color:#dfe7ff}
+.chip.nm{border-color:var(--hl);color:var(--hl);background:var(--hlbg);font-weight:600}.chip.nm.on{background:var(--hl);color:#fff}
+.countries{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 12px 10px}
+.reg{display:grid;grid-template-columns:120px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--line)}.reg:last-child{border-bottom:0}
+.reg>b{font-size:13px;padding-top:5px}.reg .chips{gap:5px}.reg .chip{font-size:12px;padding:3px 9px}
+@media (max-width:600px){.reg{grid-template-columns:1fr}}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.bar select,.bar input{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:7px 9px;font:inherit;font-size:14px;min-width:0}
+.bar input{flex:1 1 220px}.bar button{font:inherit;font-size:13px;background:transparent;color:var(--acc);border:0;cursor:pointer}
+.count{font-size:13px;color:var(--mute);margin-bottom:8px}
+.grp{font-size:16px;margin:20px 0 8px;padding-bottom:5px;border-bottom:2px solid var(--acc);display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.grp span{font-size:12px;font-weight:400;color:var(--mute)}.grp a{color:var(--acc)}
+.card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--neu);border-radius:8px;padding:12px 14px;margin-bottom:10px}
+.card.Negative{border-left-color:var(--neg)}.card.Positive{border-left-color:var(--pos)}
+.meta{font-size:11px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}.meta .nm{color:var(--hl);font-weight:700}
+.badge{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;background:var(--accbg);color:var(--acc);border-radius:4px;padding:1px 6px;margin-left:6px;vertical-align:1px}
+.card h3{margin:4px 0 6px;font-size:16px}.card h3 a{color:var(--ink);text-decoration:none}.card h3 a:hover{text-decoration:underline}
+.sum{color:var(--ink2);font-size:14px}.imp{margin-top:8px;padding:8px 10px;border-radius:5px;font-size:13px;background:var(--neubg)}
+.Negative .imp{background:var(--negbg)}.Positive .imp{background:var(--posbg)}
+.src{font-size:12px;color:var(--mute);margin-top:6px}.src a,.up a{color:var(--acc)}.up{font-size:12px;color:var(--ink2);margin-top:4px}
+.more{display:block;margin:14px auto;font:inherit;font-size:14px;background:var(--card);color:var(--acc);border:1px solid var(--line);border-radius:6px;padding:8px 16px;cursor:pointer}
+.empty{background:var(--card);border:1px dashed var(--line);border-radius:8px;padding:18px;color:var(--mute);text-align:center}
+footer{font-size:11px;color:var(--mute);padding:16px;text-align:center}
+</style></head><body>
+<header><div class="w"><h1>Bajaj Market Pulse</h1><p>Daily export-market digest for Africa, Latin America, Asia ex-India and Europe &middot; updated every morning around 7:15 IST with the previous day's news</p>
+<nav class="tabs" role="tablist"><button id="tLatest" role="tab">Latest &middot; yesterday &amp; today</button><button id="tArchive" role="tab">Archive</button></nav></div></header>
+<main>
+<p class="intro" id="intro"></p>
+<div class="kpis" id="kpis"></div>
+<div class="bar" id="archBar"><select id="fMonth" aria-label="Month"></select><select id="fEd" aria-label="Edition"></select></div>
+<div class="lbl">Categories</div>
+<div class="chips" id="cats"></div>
+<div class="lbl">Countries</div>
+<div class="countries" id="countries"></div>
+<div class="bar">
+ <select id="fRegion" aria-label="Region"></select><select id="fImpact" aria-label="Effect"></select><select id="fLevel" aria-label="Impact level"></select>
+ <input id="fText" type="search" placeholder="Search country, brand, topic..." aria-label="Search"><button id="reset">Clear filters</button>
+</div>
+<div class="count" id="count"></div>
+<div id="list"></div>
+<button class="more" id="more" hidden>Show more</button>
+</main>
+<footer>Impact lines are analyst estimates, not company guidance. Built __BUILT__.</footer>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent);
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const REG=["Africa","Latin America","Asia ex-India","Europe"];
+const CATS=["New Model","Economy","Currency","Banking","Loan Rates","Import Duty","EV Expansion","Two-Wheeler Sales","Competitors","Disasters"];
+const lbl=c=>c==="New Model"?"New Model Launch":c;
+const R={High:0,Medium:1,Low:2};
+const istDay=o=>new Date(Date.now()+330*60000-o*86400000).toISOString().slice(0,10);
+const TODAY=istDay(0),YDAY=istDay(1);
+const fmt=d=>new Date(d+'T00:00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric'});
+const monthName=m=>new Date(m+'-01T00:00:00').toLocaleDateString('en-GB',{month:'long',year:'numeric'});
+const dates=[...new Set(D.map(x=>x.digest_date).filter(Boolean))].sort().reverse();
+let WIN=[TODAY,YDAY].filter(d=>dates.includes(d)),fallback=false;
+if(!WIN.length&&dates.length){WIN=[dates[0]];fallback=true}
+const cutoff=WIN.length?[...WIN].sort()[0]:'9999';
+const isNewIn=x=>WIN.includes(x.digest_date);
+const LATEST=D.filter(x=>isNewIn(x)||(x.updates||[]).some(u=>WIN.includes(u.date)));
+const ARCH=D.filter(x=>x.digest_date<cutoff);
+const months=[...new Set(ARCH.map(x=>x.digest_date.slice(0,7)))].sort().reverse();
+const S={view:'latest',month:'',ed:'',r:'',c:'',k:'',i:'',l:'',t:'',lim:150};
+function opts(el,label,vals,lab){el.innerHTML=`<option value="">${label}</option>`+vals.map(v=>`<option value="${esc(v)}">${esc(lab?lab(v):v)}</option>`).join('')}
+opts($('fRegion'),'All regions',REG);opts($('fImpact'),'Any effect',["Negative","Positive","Neutral"]);opts($('fLevel'),'Any impact level',["High","Medium","Low"]);
+opts($('fMonth'),'All months',months,monthName);
+function edOpts(){opts($('fEd'),'All editions in '+(S.month?monthName(S.month):'archive'),[...new Set(ARCH.filter(x=>!S.month||x.digest_date.startsWith(S.month)).map(x=>x.digest_date))].sort().reverse(),fmt);$('fEd').value=S.ed}
+function base(){return S.view==='latest'?LATEST:ARCH.filter(x=>(!S.month||x.digest_date.startsWith(S.month))&&(!S.ed||x.digest_date===S.ed))}
+function match(x,skip){return(skip==='r'||!S.r||x.region===S.r)&&(skip==='c'||!S.c||x.category===S.c)&&(skip==='k'||!S.k||x.country===S.k)&&(!S.i||x.impact===S.i)&&(!S.l||x.impact_level===S.l)
+ &&(!S.t||[x.title,x.summary,x.country,x.source,x.bajaj_impact,lbl(x.category)].join(' ').toLowerCase().includes(S.t))}
+const bySev=(a,b)=>(R[a.impact_level]??3)-(R[b.impact_level]??3)||(a.impact==='Negative'?0:1)-(b.impact==='Negative'?0:1);
+function card(x){const upd=S.view==='latest'&&!isNewIn(x);
+ return `<div class="card ${esc(x.impact)}"><div class="meta">${esc(fmt(x.digest_date))} &middot; ${esc(x.region)} &middot; <span class="${x.category==='New Model'?'nm':''}">${esc(lbl(x.category))}</span> &middot; ${esc(x.country)} &middot; ${esc(x.impact_level)} impact${upd?'<span class="badge">Updated</span>':''}</div>
+ <h3><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a></h3><div class="sum">${esc(x.summary)}</div><div class="imp">${esc(x.bajaj_impact)}</div>
+ <div class="src">Source: <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)}</a> &middot; published ${esc(x.published)}${(x.also_reported_by||[]).length?' &middot; also '+esc(x.also_reported_by.join(', ')):''}</div>
+ ${(x.updates||[]).map(u=>`<div class="up">&#8635; <b>${esc(u.date)}</b>: ${esc(u.note||'Also reported')} (<a href="${esc(u.url)}" target="_blank" rel="noopener">${esc(u.source)}</a>)</div>`).join('')}</div>`}
+function render(){
+ $('tLatest').setAttribute('aria-selected',S.view==='latest');$('tArchive').setAttribute('aria-selected',S.view==='archive');
+ $('archBar').hidden=S.view!=='archive';
+ const links=WIN.map(d=>`<a href="digest/${d}.html">${esc(fmt(d))}</a>`).join(' and ');
+ $('intro').innerHTML=S.view==='latest'
+  ?(WIN.length?(fallback?`No edition yet for today or yesterday, so this shows the most recent one: ${links}. `:`Showing today's and yesterday's editions: ${links} (each covers news published the day before). `)+`Older stories are in the <a href="#archive">Archive</a>.`:'No editions yet.')
+  :`All stories before ${esc(fmt(cutoff))}. Pick a month or a single edition to narrow it down.`;
+ const B=base();
+ // category chips
+ const cb=B.filter(x=>match(x,'c'));const cc={};cb.forEach(x=>cc[x.category]=(cc[x.category]||0)+1);
+ $('cats').innerHTML=`<button class="chip${!S.c?' on':''}" data-c="">All<small>${cb.length}</small></button>`+CATS.map(c=>`<button class="chip${c==='New Model'?' nm':''}${S.c===c?' on':''}" data-c="${esc(c)}">${esc(lbl(c))}<small>${cc[c]||0}</small></button>`).join('');
+ // country navigation, NewsNow style: region rows with country links
+ const kb=B.filter(x=>match(x,'k'));const kc={};kb.forEach(x=>{(kc[x.region]=kc[x.region]||{})[x.country]=(kc[x.region][x.country]||0)+1});
+ $('countries').innerHTML=`<div class="reg"><b>All</b><div class="chips"><button class="chip${!S.k?' on':''}" data-k="">All countries<small>${kb.length}</small></button></div></div>`+
+  REG.filter(r=>kc[r]).map(r=>`<div class="reg"><b>${esc(r)}</b><div class="chips">${Object.entries(kc[r]).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).map(([k,n])=>`<button class="chip${S.k===k?' on':''}" data-k="${esc(k)}">${esc(k)}<small>${n}</small></button>`).join('')}</div></div>`).join('')||'<div class="reg"><b>&nbsp;</b><span class="count">No countries match.</span></div>';
+ // rows
+ const rows=B.filter(x=>match(x));
+ const k=(n,t)=>`<div class="kpi"><b>${n}</b><span>${t}</span></div>`;
+ $('kpis').innerHTML=k(rows.length,S.view==='latest'?'Stories (latest)':'Stories (selection)')+k(rows.filter(x=>x.impact_level==='High').length,'High impact')+k(rows.filter(x=>x.impact==='Negative').length,'Negative')+k(rows.filter(x=>x.impact==='Positive').length,'Positive')+k(rows.filter(x=>x.category==='New Model').length,'New model launches')+k(new Set(rows.map(x=>x.country)).size,'Countries');
+ $('count').textContent=rows.length+' stories'+(S.view==='latest'?', grouped by country':', grouped by edition');
+ let groups;
+ if(S.view==='latest'){const g={};rows.forEach(x=>(g[x.country]=g[x.country]||[]).push(x));
+  groups=Object.entries(g).sort((a,b)=>REG.indexOf(a[1][0].region)-REG.indexOf(b[1][0].region)||b[1].length-a[1].length||a[0].localeCompare(b[0]))
+   .map(([c,xs])=>({h:`${esc(c)}<span>${esc(xs[0].region)} &middot; ${xs.length} ${xs.length>1?'stories':'story'}</span>`,xs:xs.sort(bySev)}));}
+ else{const g={};rows.forEach(x=>(g[x.digest_date]=g[x.digest_date]||[]).push(x));
+  groups=Object.keys(g).sort().reverse().map(d=>({h:`${esc(fmt(d))}<span>${g[d].length} ${g[d].length>1?'stories':'story'} &middot; <a href="digest/${d}.html">email-style page</a></span>`,xs:g[d].sort((a,b)=>REG.indexOf(a.region)-REG.indexOf(b.region)||a.country.localeCompare(b.country)||bySev(a,b))}));}
+ let left=S.lim,html='';
+ for(const g of groups){if(left<=0)break;const xs=g.xs.slice(0,left);left-=xs.length;html+=`<h2 class="grp">${g.h}</h2>`+xs.map(card).join('')}
+ $('list').innerHTML=html||'<div class="empty">No stories match these filters.</div>';
+ $('more').hidden=rows.length<=S.lim;
+}
+function setView(v){S.view=v;S.lim=150;S.k='';if(v==='latest'){S.month='';S.ed=''}$('fMonth').value=S.month;edOpts();render();window.scrollTo(0,0)}
+$('tLatest').onclick=()=>{history.replaceState(null,'','#latest');setView('latest')};
+$('tArchive').onclick=()=>{history.replaceState(null,'','#archive');setView('archive')};
+window.addEventListener('hashchange',()=>setView(location.hash==='#archive'?'archive':'latest'));
+$('cats').onclick=e=>{const b=e.target.closest('[data-c]');if(b){S.c=b.dataset.c;S.lim=150;render()}};
+$('countries').onclick=e=>{const b=e.target.closest('[data-k]');if(b){S.k=b.dataset.k;S.lim=150;render()}};
+$('fMonth').onchange=e=>{S.month=e.target.value;S.ed='';S.lim=150;edOpts();render()};
+$('fEd').onchange=e=>{S.ed=e.target.value;S.lim=150;render()};
+$('fRegion').onchange=e=>{S.r=e.target.value;S.k='';render()};
+$('fImpact').onchange=e=>{S.i=e.target.value;render()};
+$('fLevel').onchange=e=>{S.l=e.target.value;render()};
+$('fText').oninput=e=>{S.t=e.target.value.toLowerCase().trim();S.lim=150;render()};
+$('reset').onclick=()=>{Object.assign(S,{r:'',c:'',k:'',i:'',l:'',t:'',month:S.view==='archive'?S.month:'',lim:150});['fRegion','fImpact','fLevel','fText'].forEach(id=>$(id).value='');render()};
+$('more').onclick=()=>{S.lim+=150;render()};
+setView(location.hash==='#archive'?'archive':'latest');
+</script></body></html>
