@@ -113,7 +113,7 @@ function render(){
  $('fMonth').hidden=$('fDay').hidden=L||Q;$('edBox').hidden=L||Q;
  $('snote').hidden=!Q;$('snote').innerHTML=Q?`Searching <b>all news</b>, yesterday's and archived, for &ldquo;${esc(S.t)}&rdquo;. <button id="clearQ">Clear search</button>`:'';
  if(Q)$('clearQ').onclick=()=>{S.t='';$('fText').value='';S.lim=120;render()};
- $('intro').innerHTML=Q?'':L?(fallback?`Yesterday's stories are added after the 7:02 IST run. Until then this shows the most recent day: news published on ${esc(fmt(LDAY))}. `:`Today's edition: news published yesterday, ${esc(fmt(LDAY))}, country by country. `)+`Earlier news is in the <a href="#archive">Archive</a>.`
+ $('intro').innerHTML=Q?'':L?(fallback?`Yesterday's stories are added after the 7:00 IST run. Until then this shows the most recent day: news published on ${esc(fmt(LDAY))}. `:`Today's edition: news published yesterday, ${esc(fmt(LDAY))}, country by country. `)+`Earlier news is in the <a href="#archive">Archive</a>.`
   :`News published before ${esc(fmt(LDAY))}, country by country. Pick a month or a date to narrow it down.`;
  const B=base();countryOpts(B);catOpts(B);
  const rows=B.filter(x=>match(x));

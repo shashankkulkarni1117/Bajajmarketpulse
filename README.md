@@ -10,7 +10,7 @@ It costs nothing to run. GitHub's free plan stores it, Netlify's free plan hosts
 **Claude scheduled task**, which is part of your Claude plan. There's no API key and no extra token spend.
 
 ```
-07:02 IST  Claude scheduled task runs (research -> dedupe -> email draft -> dashboard)
+07:00 IST  Claude scheduled task runs (research -> dedupe -> email draft -> dashboard)
            └─ STEP 5: commits inbox/<today>.json + rebuilt site to GitHub
 ~07:15     Netlify sees the push and redeploys (about 1 minute)
 08:30      GitHub "watchdog" checks today's edition exists; if not, GitHub emails you
@@ -66,7 +66,7 @@ Open `ROUTINE_STEP5.md`, fill in your GitHub user, token and Netlify URL, and pa
 The token is stored in your task's prompt, which only your account can see. Because it's limited to this one repo, the risk is small.
 
 ### 5. Schedule
-The scheduled task runs daily at **07:02 IST**, so the site is updated with yesterday's news by about 07:15.
+The scheduled task runs daily at **07:00 IST**, so the site is updated with yesterday's news by about 07:15.
 If you change the task's time, move the watchdog in `.github/workflows/watchdog.yml` too, to about an hour after the task.
 
 ### 6. Turn on the watchdog email
