@@ -51,7 +51,7 @@ body = f"""<!doctype html><html><body style="margin:0;background:#f5f6f8">
  <div style="font-size:14px;color:#14213a"><b>{len(items)}</b> new stories &middot; <b>{len(high)}</b> high impact &middot; <span style="color:#c2361f"><b>{neg}</b> negative</span> &middot; <span style="color:#1c7a46"><b>{pos}</b> positive</span></div>
  <div style="font-size:13px;font-weight:700;margin:14px 0 6px;color:#14213a">Top items to watch</div>
  <ul style="margin:0;padding-left:18px;font-size:13px;color:#2b3448;line-height:1.45">{top_rows}</ul>
- <div style="margin-top:14px"><a href="{e(dash_url)}" style="display:inline-block;background:#1d4fd8;color:#ffffff;padding:9px 16px;border-radius:6px;font-size:14px;font-weight:600;text-decoration:none">Open dashboard and archive</a></div>
+ <div style="margin-top:14px"><a href="{e(dash_url)}" style="display:inline-block;background:#1d4fd8;color:#ffffff;padding:9px 16px;border-radius:6px;font-size:14px;font-weight:600;text-decoration:none">Open website and archive</a></div>
 </td></tr>
 <tr><td style="padding:0 2px">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0">{sections}</table>
@@ -63,7 +63,7 @@ msg = EmailMessage()
 msg["Subject"] = f"Bajaj Market Pulse | {nice} | {len(high)} high-impact items"
 msg["Date"] = formatdate(localtime=True)
 msg["X-Unsent"] = "1"
-msg.set_content(f"Bajaj Market Pulse {nice}. Open in an HTML-capable mail client. Dashboard: {dash_url}")
+msg.set_content(f"Bajaj Market Pulse {nice}. Open in an HTML-capable mail client. Website: {dash_url}")
 msg.add_alternative(body, subtype="html")
 open(f"{out_dir}/Bajaj-Market-Pulse-{digest_date}.eml", "wb").write(bytes(msg))
 print(f"{len(items)} items, {len(high)} high impact")
