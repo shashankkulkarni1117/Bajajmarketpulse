@@ -3,27 +3,29 @@
 <style>
 html,body{height:100%;margin:0}body{display:flex;flex-direction:column;background:#0f1420;font:15px/1.4 "Segoe UI",system-ui,Arial,sans-serif}
 header{background:#14213a;color:#fff;display:flex;flex-wrap:wrap;align-items:flex-end;gap:4px 24px;padding:10px 16px 0}
-h1{margin:0 0 8px;font-size:20px;letter-spacing:.01em}
+h1{margin:0 0 8px;font-size:20px;letter-spacing:.01em}h1 a{color:#fff;text-decoration:none}
 nav{display:flex;gap:4px;flex-wrap:wrap}nav a{color:#c9d3e6;text-decoration:none;border-bottom:3px solid transparent;padding:8px 14px;font-size:14px;font-weight:600}
 nav a[aria-selected=true]{color:#fff;border-bottom-color:#7aa2ff}nav a:focus-visible{outline:2px solid #7aa2ff;outline-offset:-2px}
 main{flex:1;position:relative;min-height:0;background:#f5f6f8}
 iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#fff}iframe[hidden]{display:none}
 #load{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#5b6578;font-size:14px}
 </style></head><body>
-<header><h1>Bajaj Market Pulse</h1><nav role="tablist" aria-label="Sections">
+<header><h1><a href="#home">Bajaj Market Pulse</a></h1><nav role="tablist" aria-label="Sections">
+<a role="tab" id="t-home" href="#home" aria-controls="f-home">Home</a>
 <a role="tab" id="t-news" href="#news" aria-controls="f-news">News</a>
 <a role="tab" id="t-comp" href="#comp" aria-controls="f-comp">Competition Model Launch</a>
 <a role="tab" id="t-macro" href="#macro" aria-controls="f-macro">Macroeconomic Outlook</a>
 <a role="tab" id="t-country" href="#country" aria-controls="f-country">Country Outlook</a>
 </nav></header>
 <main><div id="load">Loading...</div>
+<iframe id="f-home" title="Home" data-src="home.html" hidden></iframe>
 <iframe id="f-news" title="News" data-src="news.html" hidden></iframe>
 <iframe id="f-comp" title="Competition Model Launch" data-src="competition-model-launch.html" hidden></iframe>
 <iframe id="f-macro" title="Macroeconomic Outlook" data-src="macroeconomic-outlook.html" hidden></iframe>
 <iframe id="f-country" title="Country Outlook" data-src="country-outlook.html" hidden></iframe></main>
 <script>
-// Each tab is a separate page on this site, loaded only when its tab is first opened.
-const IDS=['news','comp','macro','country'],done={};
+// The site opens on Home. Each tab is a separate page on this site, loaded only when its tab is first opened.
+const IDS=['home','news','comp','macro','country'],done={};
 const FONT='*{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif!important}';
 function show(id){
  IDS.forEach(i=>{document.getElementById('t-'+i).setAttribute('aria-selected',i===id);document.getElementById('f-'+i).hidden=i!==id});
