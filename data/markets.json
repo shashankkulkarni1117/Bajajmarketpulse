@@ -5,7 +5,21 @@
   "Philippines (ASEAN)": "Philippines",
   "DRC": "DR Congo",
   "Democratic Republic of Congo": "DR Congo",
-  "DR Congo": "DR Congo"
+  "DR Congo": "DR Congo",
+  "Türkiye": "Turkey",
+  "United Arab Emirates": "UAE",
+  "Republic of the Congo": "Congo",
+  "Congo (Brazzaville)": "Congo",
+  "Democratic Republic of the Congo": "DR Congo",
+  "CAR": "Central African Republic",
+  "The Central African Republic": "Central African Republic",
+  "Sierra leone": "Sierra Leone",
+  "United States": "USA",
+  "US": "USA",
+  "U.S.": "USA",
+  "UK": "United Kingdom",
+  "Britain": "United Kingdom",
+  "Korea": "South Korea"
  },
  "markets": {
   "Indonesia": {

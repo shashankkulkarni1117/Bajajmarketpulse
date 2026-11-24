@@ -6,7 +6,8 @@ Everything the daily digest needs is in this GitHub repository:
 |---|---|
 | `setup/daily-digest-task.md` | The full instructions for the daily scheduled task |
 | `data/news.json` | The archive of every story (also used to avoid repeats) |
-| `data/markets.json` | Market-size figures used to order countries |
+| `data/markets.json` | Market-size figures and country-name aliases |
+| `data/news_page.json` | News tab settings: regions, country order, dispatch markets and presets |
 | `inbox/<date>.json` | One file per daily edition |
 | `scripts/` | Merge, website build and email-draft scripts |
 | `pages/` | The Competition Model Launch, Macroeconomic Outlook and Country Outlook tabs (static pages; replace a file to update its tab) |

@@ -4,14 +4,14 @@
 Outputs (all in public/):
   index.html               site shell with four tabs (News, Competition Model Launch, Macroeconomic Outlook,
                            Country Outlook); copied from scripts/shell_template.html
-  news.html                News tab: latest edition and archive with filters; built from scripts/index_template.html
+  news.html                News tab: latest edition and archive with filters; built from scripts/news_template.html + data/news_page.json
   <page>.html              the other tabs, copied unchanged from pages/
   digest/<date>.html       one email-style page per digest date
   news.json                raw data (for anyone who wants to reuse it)
 No third-party packages needed - plain Python 3.8+.
 """
 import json, html, os, shutil
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data", "news.json")
@@ -103,7 +103,8 @@ def digest_page(d, items, updated, prev_d, next_d):
 </table></td></tr></table></body></html>"""
 
 
-INDEX = open(os.path.join(ROOT, "scripts", "index_template.html"), encoding="utf-8").read()
+INDEX = open(os.path.join(ROOT, "scripts", "news_template.html"), encoding="utf-8").read()
+PAGE = os.path.join(ROOT, "data", "news_page.json")  # regions, country order, dispatch markets, presets
 
 
 def main():
@@ -124,8 +125,12 @@ def main():
     built = date.today().isoformat()
     markets = json.load(open(MARKETS, encoding="utf-8")) if os.path.exists(MARKETS) else {}
     mk_js = json.dumps(markets, ensure_ascii=False).replace("</", "<\\/")
+    ext = json.load(open(PAGE, encoding="utf-8"))
+    now = datetime.now(timezone(timedelta(hours=5, minutes=30)))
+    ext.setdefault("meta", {})["last_updated"] = now.strftime("%Y-%m-%dT%H:%M")
+    ext_js = json.dumps(ext, ensure_ascii=False).replace("</", "<\\/")
     open(os.path.join(OUT, "news.html"), "w", encoding="utf-8").write(
-        INDEX.replace("__DATA__", data_js).replace("__MARKETS__", mk_js).replace("__BUILT__", built))
+        INDEX.replace("__DATA__", data_js).replace("__MARKETS__", mk_js).replace("__EXT__", ext_js))
     shutil.copy(os.path.join(ROOT, "scripts", "shell_template.html"), os.path.join(OUT, "index.html"))
     pages = os.path.join(ROOT, "pages")
     for f in sorted(os.listdir(pages)) if os.path.isdir(pages) else []:

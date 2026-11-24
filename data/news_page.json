@@ -1,0 +1,777 @@
+{
+ "_about": "Edition metadata and reference lists: dispatch markets and presets, and the fixed region and country order. Dates are ISO here and shown as DD-MM-YYYY on the page.",
+ "meta": {
+  "last_updated": "2026-11-19T17:20",
+  "timezone": "IST",
+  "publish_time": "07:00",
+  "collect_from": "04:00",
+  "window_hours": 24,
+  "monday_window_hours": 72
+ },
+ "regions": [
+  "Africa & MENA",
+  "Latin America & North America",
+  "Asia",
+  "Europe",
+  "Global logistics"
+ ],
+ "order": [
+  "Nigeria",
+  "Colombia",
+  "DR Congo",
+  "Mexico",
+  "Sri Lanka",
+  "Philippines",
+  "Kenya",
+  "Tanzania",
+  "Guinea",
+  "Uganda",
+  "Peru",
+  "Guatemala",
+  "Ghana",
+  "Nepal",
+  "Bangladesh",
+  "Brazil",
+  "Argentina",
+  "Egypt",
+  "Honduras",
+  "Angola",
+  "Liberia",
+  "Dominican Republic",
+  "Nicaragua",
+  "Myanmar",
+  "Benin",
+  "Togo",
+  "Ecuador",
+  "Bolivia",
+  "Cameroon",
+  "El Salvador",
+  "USA",
+  "Sierra Leone",
+  "Venezuela",
+  "Ethiopia",
+  "Haiti",
+  "United Kingdom",
+  "Sudan",
+  "Austria",
+  "Cambodia",
+  "Mozambique",
+  "Djibouti",
+  "Somalia",
+  "Rwanda",
+  "UAE",
+  "South Sudan",
+  "Costa Rica",
+  "Spain",
+  "Kuwait",
+  "Indonesia",
+  "Turkey",
+  "Russia",
+  "Senegal",
+  "Zambia",
+  "Afghanistan",
+  "Madagascar",
+  "Central African Republic",
+  "Mali",
+  "Japan",
+  "Chile",
+  "Burundi",
+  "Gambia",
+  "Uruguay",
+  "Zimbabwe",
+  "Taiwan",
+  "South Africa",
+  "Canada",
+  "Iraq",
+  "Congo",
+  "China",
+  "Kazakhstan",
+  "Australia",
+  "Thailand",
+  "South Korea",
+  "Greece",
+  "Morocco",
+  "Singapore",
+  "Malaysia",
+  "Oman",
+  "Ukraine",
+  "Paraguay",
+  "Lebanon",
+  "Hungary",
+  "Laos",
+  "Mauritius",
+  "New Zealand",
+  "Romania"
+ ],
+ "countries": {
+  "Mexico": {
+   "r": "Latin America & North America",
+   "s": "Mexico"
+  },
+  "Guatemala": {
+   "r": "Latin America & North America",
+   "s": "Central America"
+  },
+  "Honduras": {
+   "r": "Latin America & North America",
+   "s": "Central America"
+  },
+  "El Salvador": {
+   "r": "Latin America & North America",
+   "s": "Central America"
+  },
+  "Nicaragua": {
+   "r": "Latin America & North America",
+   "s": "Central America"
+  },
+  "Costa Rica": {
+   "r": "Latin America & North America",
+   "s": "Central America"
+  },
+  "Dominican Republic": {
+   "r": "Latin America & North America",
+   "s": "Caribbean"
+  },
+  "Haiti": {
+   "r": "Latin America & North America",
+   "s": "Caribbean"
+  },
+  "Brazil": {
+   "r": "Latin America & North America",
+   "s": "South America"
+  },
+  "Colombia": {
+   "r": "Latin America & North America",
+   "s": "South America"
+  },
+  "Argentina": {
+   "r": "Latin America & North America",
+   "s": "South America"
+  },
+  "Bolivia": {
+   "r": "Latin America & North America",
+   "s": "South America"
+  },
+  "Chile": {
+   "r": "Latin America & North America",
+   "s": "South America"
+  },
+  "Ecuador": {
+   "r": "Latin America & North America",
+   "s": "South America"
+  },
+  "Paraguay": {
+   "r": "Latin America & North America",
+   "s": "South America"
+  },
+  "Peru": {
+   "r": "Latin America & North America",
+   "s": "South America"
+  },
+  "Uruguay": {
+   "r": "Latin America & North America",
+   "s": "South America"
+  },
+  "Venezuela": {
+   "r": "Latin America & North America",
+   "s": "South America"
+  },
+  "Nigeria": {
+   "r": "Africa & MENA",
+   "s": "West & Central Africa"
+  },
+  "Ghana": {
+   "r": "Africa & MENA",
+   "s": "West & Central Africa"
+  },
+  "Benin": {
+   "r": "Africa & MENA",
+   "s": "West & Central Africa"
+  },
+  "Togo": {
+   "r": "Africa & MENA",
+   "s": "West & Central Africa"
+  },
+  "Senegal": {
+   "r": "Africa & MENA",
+   "s": "West & Central Africa"
+  },
+  "Gambia": {
+   "r": "Africa & MENA",
+   "s": "West & Central Africa"
+  },
+  "Guinea": {
+   "r": "Africa & MENA",
+   "s": "West & Central Africa"
+  },
+  "Liberia": {
+   "r": "Africa & MENA",
+   "s": "West & Central Africa"
+  },
+  "Sierra Leone": {
+   "r": "Africa & MENA",
+   "s": "West & Central Africa"
+  },
+  "Mali": {
+   "r": "Africa & MENA",
+   "s": "West & Central Africa"
+  },
+  "Cameroon": {
+   "r": "Africa & MENA",
+   "s": "West & Central Africa"
+  },
+  "Congo": {
+   "r": "Africa & MENA",
+   "s": "West & Central Africa"
+  },
+  "Central African Republic": {
+   "r": "Africa & MENA",
+   "s": "West & Central Africa"
+  },
+  "Kenya": {
+   "r": "Africa & MENA",
+   "s": "East Africa"
+  },
+  "Uganda": {
+   "r": "Africa & MENA",
+   "s": "East Africa"
+  },
+  "Tanzania": {
+   "r": "Africa & MENA",
+   "s": "East Africa"
+  },
+  "Rwanda": {
+   "r": "Africa & MENA",
+   "s": "East Africa"
+  },
+  "Burundi": {
+   "r": "Africa & MENA",
+   "s": "East Africa"
+  },
+  "DR Congo": {
+   "r": "Africa & MENA",
+   "s": "East Africa"
+  },
+  "South Sudan": {
+   "r": "Africa & MENA",
+   "s": "East Africa"
+  },
+  "Ethiopia": {
+   "r": "Africa & MENA",
+   "s": "East Africa"
+  },
+  "Somalia": {
+   "r": "Africa & MENA",
+   "s": "East Africa"
+  },
+  "Djibouti": {
+   "r": "Africa & MENA",
+   "s": "East Africa"
+  },
+  "Sudan": {
+   "r": "Africa & MENA",
+   "s": "East Africa"
+  },
+  "Angola": {
+   "r": "Africa & MENA",
+   "s": "Southern Africa"
+  },
+  "Mozambique": {
+   "r": "Africa & MENA",
+   "s": "Southern Africa"
+  },
+  "Zambia": {
+   "r": "Africa & MENA",
+   "s": "Southern Africa"
+  },
+  "Zimbabwe": {
+   "r": "Africa & MENA",
+   "s": "Southern Africa"
+  },
+  "South Africa": {
+   "r": "Africa & MENA",
+   "s": "Southern Africa"
+  },
+  "Madagascar": {
+   "r": "Africa & MENA",
+   "s": "Southern Africa"
+  },
+  "Mauritius": {
+   "r": "Africa & MENA",
+   "s": "Southern Africa"
+  },
+  "Egypt": {
+   "r": "Africa & MENA",
+   "s": "North Africa"
+  },
+  "Morocco": {
+   "r": "Africa & MENA",
+   "s": "North Africa"
+  },
+  "Turkey": {
+   "r": "Africa & MENA",
+   "s": "Middle East"
+  },
+  "Lebanon": {
+   "r": "Africa & MENA",
+   "s": "Middle East"
+  },
+  "Iraq": {
+   "r": "Africa & MENA",
+   "s": "Middle East"
+  },
+  "UAE": {
+   "r": "Africa & MENA",
+   "s": "Middle East"
+  },
+  "Kuwait": {
+   "r": "Africa & MENA",
+   "s": "Middle East"
+  },
+  "Oman": {
+   "r": "Africa & MENA",
+   "s": "Middle East"
+  },
+  "Bangladesh": {
+   "r": "Asia",
+   "s": "South Asia"
+  },
+  "Nepal": {
+   "r": "Asia",
+   "s": "South Asia"
+  },
+  "Sri Lanka": {
+   "r": "Asia",
+   "s": "South Asia"
+  },
+  "Afghanistan": {
+   "r": "Asia",
+   "s": "South Asia"
+  },
+  "Indonesia": {
+   "r": "Asia",
+   "s": "South-East Asia"
+  },
+  "Philippines": {
+   "r": "Asia",
+   "s": "South-East Asia"
+  },
+  "Malaysia": {
+   "r": "Asia",
+   "s": "South-East Asia"
+  },
+  "Singapore": {
+   "r": "Asia",
+   "s": "South-East Asia"
+  },
+  "Cambodia": {
+   "r": "Asia",
+   "s": "South-East Asia"
+  },
+  "Myanmar": {
+   "r": "Asia",
+   "s": "South-East Asia"
+  },
+  "Laos": {
+   "r": "Asia",
+   "s": "South-East Asia"
+  },
+  "Kazakhstan": {
+   "r": "Asia",
+   "s": "Central Asia"
+  },
+  "Russia": {
+   "r": "Europe",
+   "s": "Europe"
+  },
+  "Spain": {
+   "r": "Europe",
+   "s": "Europe"
+  },
+  "Ukraine": {
+   "r": "Europe",
+   "s": "Europe"
+  },
+  "USA": {
+   "r": "Latin America & North America",
+   "s": "North America"
+  },
+  "Canada": {
+   "r": "Latin America & North America",
+   "s": "North America"
+  },
+  "United Kingdom": {
+   "r": "Europe",
+   "s": "Europe"
+  },
+  "Austria": {
+   "r": "Europe",
+   "s": "Europe"
+  },
+  "Greece": {
+   "r": "Europe",
+   "s": "Europe"
+  },
+  "Hungary": {
+   "r": "Europe",
+   "s": "Europe"
+  },
+  "Romania": {
+   "r": "Europe",
+   "s": "Europe"
+  },
+  "Japan": {
+   "r": "Asia",
+   "s": "East Asia & Pacific"
+  },
+  "Taiwan": {
+   "r": "Asia",
+   "s": "East Asia & Pacific"
+  },
+  "China": {
+   "r": "Asia",
+   "s": "East Asia & Pacific"
+  },
+  "South Korea": {
+   "r": "Asia",
+   "s": "East Asia & Pacific"
+  },
+  "Thailand": {
+   "r": "Asia",
+   "s": "East Asia & Pacific"
+  },
+  "Australia": {
+   "r": "Asia",
+   "s": "East Asia & Pacific"
+  },
+  "New Zealand": {
+   "r": "Asia",
+   "s": "East Asia & Pacific"
+  }
+ },
+ "presets": [
+  {
+   "name": "Mexico",
+   "countries": [
+    "Mexico"
+   ]
+  },
+  {
+   "name": "Central America (GT, HN, SV, NI, CR)",
+   "countries": [
+    "Guatemala",
+    "Honduras",
+    "El Salvador",
+    "Nicaragua",
+    "Costa Rica"
+   ]
+  },
+  {
+   "name": "Caribbean (DR, Haiti)",
+   "countries": [
+    "Dominican Republic",
+    "Haiti"
+   ]
+  },
+  {
+   "name": "South America",
+   "countries": [
+    "Brazil",
+    "Colombia",
+    "Argentina",
+    "Bolivia",
+    "Chile",
+    "Ecuador",
+    "Paraguay",
+    "Peru",
+    "Uruguay",
+    "Venezuela"
+   ]
+  },
+  {
+   "name": "All LatAm",
+   "countries": [
+    "Mexico",
+    "Guatemala",
+    "Honduras",
+    "El Salvador",
+    "Nicaragua",
+    "Costa Rica",
+    "Dominican Republic",
+    "Haiti",
+    "Brazil",
+    "Colombia",
+    "Argentina",
+    "Bolivia",
+    "Chile",
+    "Ecuador",
+    "Paraguay",
+    "Peru",
+    "Uruguay",
+    "Venezuela"
+   ]
+  },
+  {
+   "name": "West & Central Africa",
+   "countries": [
+    "Nigeria",
+    "Ghana",
+    "Benin",
+    "Togo",
+    "Senegal",
+    "Gambia",
+    "Guinea",
+    "Liberia",
+    "Sierra Leone",
+    "Mali",
+    "Cameroon",
+    "Congo",
+    "Central African Republic"
+   ]
+  },
+  {
+   "name": "East Africa",
+   "countries": [
+    "Kenya",
+    "Uganda",
+    "Tanzania",
+    "Rwanda",
+    "Burundi",
+    "DR Congo",
+    "South Sudan",
+    "Ethiopia",
+    "Somalia",
+    "Djibouti",
+    "Sudan"
+   ]
+  },
+  {
+   "name": "Southern Africa",
+   "countries": [
+    "Angola",
+    "Mozambique",
+    "Zambia",
+    "Zimbabwe",
+    "South Africa",
+    "Madagascar",
+    "Mauritius"
+   ]
+  },
+  {
+   "name": "North Africa & Middle East",
+   "countries": [
+    "Egypt",
+    "Morocco",
+    "Turkey",
+    "Lebanon",
+    "Iraq",
+    "UAE",
+    "Kuwait",
+    "Oman"
+   ]
+  },
+  {
+   "name": "All Africa",
+   "countries": [
+    "Nigeria",
+    "Ghana",
+    "Benin",
+    "Togo",
+    "Senegal",
+    "Gambia",
+    "Guinea",
+    "Liberia",
+    "Sierra Leone",
+    "Mali",
+    "Cameroon",
+    "Congo",
+    "Central African Republic",
+    "Kenya",
+    "Uganda",
+    "Tanzania",
+    "Rwanda",
+    "Burundi",
+    "DR Congo",
+    "South Sudan",
+    "Ethiopia",
+    "Somalia",
+    "Djibouti",
+    "Sudan",
+    "Angola",
+    "Mozambique",
+    "Zambia",
+    "Zimbabwe",
+    "South Africa",
+    "Madagascar",
+    "Mauritius",
+    "Egypt",
+    "Morocco"
+   ]
+  },
+  {
+   "name": "South Asia",
+   "countries": [
+    "Bangladesh",
+    "Nepal",
+    "Sri Lanka",
+    "Afghanistan"
+   ]
+  },
+  {
+   "name": "South-East Asia",
+   "countries": [
+    "Indonesia",
+    "Philippines",
+    "Malaysia",
+    "Singapore",
+    "Cambodia",
+    "Myanmar",
+    "Laos"
+   ]
+  },
+  {
+   "name": "Europe & CIS",
+   "countries": [
+    "Russia",
+    "Spain",
+    "Ukraine",
+    "Kazakhstan"
+   ]
+  },
+  {
+   "name": "All listed markets",
+   "countries": [
+    "Nigeria",
+    "Colombia",
+    "DR Congo",
+    "Mexico",
+    "Sri Lanka",
+    "Philippines",
+    "Kenya",
+    "Tanzania",
+    "Guinea",
+    "Uganda",
+    "Peru",
+    "Guatemala",
+    "Ghana",
+    "Nepal",
+    "Bangladesh",
+    "Brazil",
+    "Argentina",
+    "Egypt",
+    "Honduras",
+    "Angola",
+    "Liberia",
+    "Dominican Republic",
+    "Nicaragua",
+    "Myanmar",
+    "Benin",
+    "Togo",
+    "Ecuador",
+    "Bolivia",
+    "Cameroon",
+    "El Salvador",
+    "USA",
+    "Sierra Leone",
+    "Venezuela",
+    "Ethiopia",
+    "Haiti",
+    "United Kingdom",
+    "Sudan",
+    "Austria",
+    "Cambodia",
+    "Mozambique",
+    "Djibouti",
+    "Somalia",
+    "Rwanda",
+    "UAE",
+    "South Sudan",
+    "Costa Rica",
+    "Spain",
+    "Kuwait",
+    "Indonesia",
+    "Turkey",
+    "Russia",
+    "Senegal",
+    "Zambia",
+    "Afghanistan",
+    "Madagascar",
+    "Central African Republic",
+    "Mali",
+    "Japan",
+    "Chile",
+    "Burundi",
+    "Gambia",
+    "Uruguay",
+    "Zimbabwe",
+    "Taiwan",
+    "South Africa",
+    "Canada",
+    "Iraq",
+    "Congo",
+    "China",
+    "Kazakhstan",
+    "Australia",
+    "Thailand",
+    "South Korea",
+    "Greece",
+    "Morocco",
+    "Singapore",
+    "Malaysia",
+    "Oman",
+    "Ukraine",
+    "Paraguay",
+    "Lebanon",
+    "Hungary",
+    "Laos",
+    "Mauritius",
+    "New Zealand",
+    "Romania"
+   ]
+  }
+ ],
+ "oem_core": [
+  "Bajaj",
+  "TVS",
+  "Hero",
+  "Honda",
+  "Yamaha",
+  "Suzuki",
+  "Italika",
+  "Vento",
+  "Genesis",
+  "AKT",
+  "Serpento",
+  "Haojue",
+  "Loncin",
+  "CFMoto",
+  "QJMotor",
+  "Benda",
+  "Yadea",
+  "Veloci",
+  "Nero (Unicomer)",
+  "KTM",
+  "Royal Enfield",
+  "Other Chinese brands",
+  "Electric 2W",
+  "Multi-brand / Industry"
+ ],
+ "cats_always": [
+  "Two-Wheeler Sales",
+  "Prices & Promotions",
+  "Financing",
+  "Dealer Network",
+  "Import Duty",
+  "Policy & Regulation",
+  "Economy",
+  "Loan Rates",
+  "Currency",
+  "Remittances",
+  "Commodities",
+  "Mining",
+  "Agriculture",
+  "New Model",
+  "Competitors",
+  "EV Expansion"
+ ]
+}

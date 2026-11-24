@@ -1,0 +1,338 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="layout-api" content="">
+<title>Bajaj Market Pulse</title>
+<style>
+:root{--bg:#f5f6f8;--card:#fff;--ink:#14213a;--ink2:#2b3448;--mute:#5b6578;--line:#dde1e8;--acc:#1d4fd8;--accbg:#e8eefc;--neg:#c2361f;--negbg:#fbe9e5;--pos:#1c7a46;--posbg:#e3f3e9;--neu:#8a6200;--neubg:#fbf1d6;--head:#14213a;--hl:#fff4d6;--hlb:#e0a100;--chip:#eceef2}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1420;--card:#171e2d;--ink:#e8ecf4;--ink2:#c5ccda;--mute:#8d97aa;--line:#2a3346;--acc:#7aa2ff;--accbg:#1c2740;--neg:#ff8a73;--negbg:#3a1f1a;--pos:#6fd39b;--posbg:#16301f;--neu:#e9c46a;--neubg:#33290f;--head:#0a0f19;--hl:#33290f;--hlb:#e0a100;--chip:#232b3b}}
+[hidden]{display:none!important}*{box-sizing:border-box}html{scroll-padding-top:12px}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 "Segoe UI",system-ui,Arial,sans-serif}
+a{color:var(--acc)}button,select,input{font:inherit}
+header{background:var(--head);color:#fff;padding:18px 16px 0}header .w{max-width:1180px;margin:auto}
+h1{margin:0;font-size:22px}header p{margin:2px 0 4px;color:#c9d3e6;font-size:13px}header .upd{font-size:13px;font-weight:600;color:#fff;margin:0 0 12px;font-variant-numeric:tabular-nums}
+.tabs{display:flex;gap:4px}.tabs button{background:transparent;color:#c9d3e6;border:0;border-bottom:3px solid transparent;padding:9px 14px;font-size:14px;font-weight:600;cursor:pointer}
+.tabs button[aria-selected=true]{color:#fff;border-bottom-color:#7aa2ff}
+main{max-width:1180px;margin:auto;padding:16px}
+.intro{font-size:13px;color:var(--mute);margin:0 0 12px}
+.lay{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-bottom:10px;font-size:14px}
+.lay label{font-weight:700}.lay .st{font-size:12px;color:var(--mute)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0;align-items:center}
+.bar select,.bar input,.lay select,.msb,.btn{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:7px 9px;font-size:14px;min-width:0;max-width:100%}
+.bar input[type=search]{flex:1 1 260px}.bar input.d{width:124px;font-variant-numeric:tabular-nums}.bar input.bad{border-color:var(--neg);outline:1px solid var(--neg)}
+.bar label{font-size:13px;color:var(--mute);display:flex;gap:6px;align-items:center}
+.btn{cursor:pointer}.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}@media (prefers-color-scheme:dark){.btn.pri{color:#0a0f19}}
+.link{background:transparent;color:var(--acc);border:0;cursor:pointer;font-size:13px;padding:4px 2px;text-decoration:underline}
+.ms{position:relative}.msb{cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.msb.on{border-color:var(--acc);background:var(--accbg)}
+.msp{position:absolute;z-index:30;top:calc(100% + 4px);left:0;width:300px;max-width:88vw;background:var(--card);border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.18);padding:8px}
+.msq{width:100%;margin-bottom:6px}.msa{display:flex;justify-content:flex-end}.msa button,.msg button{background:transparent;border:0;color:var(--acc);font-size:12px;cursor:pointer;padding:2px 4px}
+.msl{max-height:300px;overflow:auto}.msl label{display:flex;gap:8px;align-items:center;padding:4px 4px;font-size:14px;border-radius:4px;cursor:pointer}.msl label:hover{background:var(--accbg)}.msl label span{flex:1}.msl i,.oemq i{font-style:normal;font-size:12px;color:var(--mute)}
+.msg{display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--mute);padding:8px 4px 2px;border-top:1px solid var(--line);margin-top:4px}.msg:first-child{border-top:0;margin-top:0}.msn{padding:10px;color:var(--mute);font-size:13px}
+.secnav{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}.secnav a{font-size:12px;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:3px 10px;text-decoration:none}
+.count{font-size:13px;color:var(--mute);margin:6px 0 4px}
+.sech{font-size:19px;margin:28px 0 10px;padding-bottom:6px;border-bottom:3px solid var(--acc);display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.sech span{font-size:13px;font-weight:400;color:var(--mute)}.subh{font-size:14px;margin:18px 0 8px;color:var(--ink2);text-transform:uppercase;letter-spacing:.04em}
+.card{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--neu);border-radius:8px;padding:12px 14px;margin:0 0 10px}
+.card.Positive{border-left-color:var(--pos)}.card.Negative{border-left-color:var(--neg)}.flash{outline:2px solid var(--hlb);outline-offset:2px}
+.card.Positive.Low{border-left-color:rgba(28,122,70,.4)}.card.Positive.Medium{border-left-color:rgba(28,122,70,.7)}.card.Negative.Low{border-left-color:rgba(194,54,31,.4)}.card.Negative.Medium{border-left-color:rgba(194,54,31,.7)}
+.tags{display:flex;flex-wrap:wrap;gap:5px;align-items:center}.date{font-size:12px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--ink2);white-space:nowrap}
+.chip{display:inline-block;font-size:11px;font-weight:600;line-height:1.5;border-radius:10px;padding:0 8px;background:var(--chip);color:var(--ink2);border:1px solid transparent}
+.chip.ct{background:var(--hl);border-color:var(--hlb);color:var(--ink);font-weight:800}.chip.oem{background:var(--accbg);color:var(--acc)}.chip.ch{border-color:var(--line);background:transparent}
+.chip.i.Positive{background:var(--posbg);color:var(--pos)}.chip.i.Negative{background:var(--negbg);color:var(--neg)}.chip.i.Watch{background:var(--neubg);color:var(--neu)}
+button.chip{cursor:pointer;font-size:12px;padding:2px 10px}button.chip.sel{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}.oemq,.pre-row{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.card h3{margin:6px 0 6px;font-size:16px}.card h3 a{color:var(--ink);text-decoration:none}.card h3 a:hover{text-decoration:underline}
+.sum{color:var(--ink2);font-size:14px}.imp{margin-top:8px;padding:8px 10px;border-radius:5px;font-size:13px;background:var(--neubg)}
+.Positive.Low .imp,.lg.Positive.Low{background:rgba(28,122,70,.13)}.Positive.Medium .imp,.lg.Positive.Medium{background:rgba(28,122,70,.34)}.Positive.High .imp,.lg.Positive.High{background:#1c7a46;color:#fff;font-weight:600}
+.Negative.Low .imp,.lg.Negative.Low{background:rgba(194,54,31,.12)}.Negative.Medium .imp,.lg.Negative.Medium{background:rgba(194,54,31,.32)}.Negative.High .imp,.lg.Negative.High{background:#c2361f;color:#fff;font-weight:600}
+.legend{font-size:12px;color:var(--mute);margin:8px 0 2px}.lg{display:inline-block;width:14px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:2px;background:var(--neubg);border:1px solid var(--line)}
+.btn:disabled{opacity:.5;cursor:default}
+.src{font-size:12px;color:var(--mute);margin-top:6px}.up{font-size:12px;color:var(--ink2);margin-top:4px}
+.top{margin:0;padding:0;list-style:none;counter-reset:t}.top li{counter-increment:t;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--neu);border-radius:8px;padding:9px 12px 9px 44px;margin-bottom:8px;position:relative}
+.top li:before{content:counter(t);position:absolute;left:12px;top:8px;font-size:20px;font-weight:800;color:var(--mute)}.top li.Negative{border-left-color:var(--neg)}.top li.Positive{border-left-color:var(--pos)}
+.top a{font-weight:700;color:var(--ink);text-decoration:none;display:block;margin-bottom:5px}.top a:hover{text-decoration:underline}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--card)}.tbl{border-collapse:collapse;width:100%;font-size:13px}
+.tbl th,.tbl td{padding:7px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}.tbl th{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute);white-space:nowrap}
+.tbl tr:last-child td{border-bottom:0}.tbl .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.tbl small{color:var(--mute)}.tbl td.date{white-space:nowrap}
+.tbl td.Positive b{color:var(--pos)}.tbl td.Negative b{color:var(--neg)}.tbl td.Watch b{color:var(--neu)}
+.tbl tr.al.Negative{background:var(--negbg)}.tbl tr.al.Positive{background:var(--posbg)}.tbl tr.al.Watch{background:var(--neubg)}
+.flag{font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;border:1px solid currentColor;border-radius:3px;padding:0 4px;margin-left:4px}
+.ar{font-weight:800}.ar.Positive{color:var(--pos)}.ar.Negative{color:var(--neg)}.ar.Watch{color:var(--mute)}
+@media (max-width:760px){.tbl .why{display:none}}
+.note{font-size:12px;color:var(--mute);margin:6px 2px 0}
+.mk{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}.mki{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--neu);border-radius:8px;padding:10px 12px;font-size:12px}
+.mki.Positive{border-top-color:var(--pos)}.mki.Negative{border-top-color:var(--neg)}.mki span{display:block;color:var(--mute);font-weight:600}.mki b{display:block;font-size:20px;font-variant-numeric:tabular-nums}.mki b small{font-size:12px;font-weight:400;color:var(--mute)}
+.mki em{display:block;font-style:normal;font-weight:600}.mki small{color:var(--mute)}.mki p{margin:6px 0 0;color:var(--ink2)}
+.als{display:flex;flex-wrap:wrap;gap:6px}.alc{font-size:12px;text-align:left;border:1px solid var(--line);border-radius:6px;padding:5px 9px;cursor:pointer;background:var(--neubg);color:var(--ink)}
+.alc.Positive{background:var(--posbg)}.alc.Negative{background:var(--negbg)}.alc.more{background:var(--card);color:var(--acc)}.alc small{color:var(--mute)}
+.ctry{background:var(--hl);border-left:5px solid var(--hlb);border-radius:6px;padding:8px 12px;margin:16px 0 8px}.cname{font-size:17px;font-weight:800;display:flex;align-items:center;gap:8px}
+.ctry summary{cursor:pointer;display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}.ctry summary b{font-size:16px}
+.rank{font-size:11px;font-weight:700;background:var(--hlb);color:#fff;border-radius:10px;padding:1px 8px}.cmeta{font-size:12px;color:var(--ink2)}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin:10px 0 4px}.kp div{border:1px solid var(--line);border-radius:6px;padding:6px 8px;font-size:12px}.kp span{display:block;color:var(--mute)}.kp b{font-size:16px;font-variant-numeric:tabular-nums}.kp b small{font-size:11px;font-weight:400}.kp small{color:var(--mute)}.kp>div>small{display:block}.kp i{font-style:normal}
+.kp .al.Negative{background:var(--negbg)}.kp .al.Positive{background:var(--posbg)}
+.lnk{margin:8px 0 2px;padding-left:18px;font-size:14px}.lnk li{margin-bottom:5px}.none{font-size:13px;color:var(--mute);margin-top:6px}
+.more{display:block;margin:14px auto;font-size:14px;background:var(--card);color:var(--acc);border:1px solid var(--line);border-radius:6px;padding:8px 16px;cursor:pointer}
+.empty{background:var(--card);border:1px dashed var(--line);border-radius:8px;padding:14px;color:var(--mute);text-align:center;font-size:14px}
+dialog{border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);padding:0;width:min(640px,94vw);max-height:92vh;overflow:visible}dialog::backdrop{background:rgba(10,15,25,.55)}
+dialog form{padding:16px 18px;max-height:92vh;overflow:auto}dialog h2{margin:0 0 4px;font-size:18px}dialog p{font-size:13px;color:var(--mute);margin:0 0 12px}
+.fld{margin-bottom:12px}.fld>label,.fld>span{display:block;font-size:12px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px}
+.fld input[type=text]{width:100%;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:8px 10px}
+.fld .row{display:flex;flex-wrap:wrap;gap:8px}.fld .ms .msb{max-width:280px}
+#lyOrd{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:6px}#lyOrd li{display:flex;justify-content:space-between;align-items:center;padding:5px 8px;border-bottom:1px solid var(--line);font-size:14px}#lyOrd li:last-child{border-bottom:0}
+#lyOrd button{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:4px;width:28px;height:26px;cursor:pointer;margin-left:4px}#lyOrd button:disabled{opacity:.35;cursor:default}
+.dact{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;margin-top:14px}.dact .sp{flex:1}
+.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--head);color:#fff;border-radius:8px;padding:10px 16px;font-size:14px;z-index:60;max-width:92vw;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.qc{max-width:1180px;margin:8px auto 0;padding:0 16px;font-size:12px;color:var(--mute)}.qc summary{cursor:pointer}.qc ul{list-style:none;padding:0;margin:6px 0}.qc .Positive{color:var(--pos)}.qc .Negative{color:var(--neg)}
+footer{font-size:11px;color:var(--mute);padding:12px 16px 20px;text-align:center;max-width:1180px;margin:auto}
+</style></head><body>
+<header><div class="w"><h1>Bajaj Market Pulse</h1><p>Daily two- and three-wheeler market intelligence for Bajaj Auto's markets in Africa and MENA, Latin America, Asia and Europe</p>
+<p class="upd" id="updated"></p>
+<nav class="tabs" role="tablist"><button id="tLatest" role="tab">Daily edition</button><button id="tArchive" role="tab">Archive</button></nav></div></header>
+<main>
+<div class="lay"><label>My view</label><div id="fR"></div><div id="fK"></div>
+ <button class="btn pri" id="vSave" type="button">Save my view</button><button class="btn" id="vAll" type="button" hidden>Show all</button><span class="st" id="vState"></span></div>
+<p class="intro" id="intro"></p>
+<div class="bar">
+ <input id="fText" type="search" placeholder="Search every published story: country, brand, distributor, topic..." aria-label="Keyword search across all news">
+</div>
+<div class="bar">
+ <div id="fO"></div><div id="fC"></div>
+ <button id="reset" class="link" type="button">Clear filters</button>
+ <button id="doc" class="btn" type="button">Export to Word</button>
+</div>
+<div class="bar arch" hidden>
+ <select id="fMonth" aria-label="Month"></select><select id="fDay" aria-label="Published date, DD-MM-YYYY"></select>
+ <label>Sort by news date <button id="fSort" class="btn" type="button">Newest first</button></label>
+</div>
+<nav class="secnav" id="secnav" aria-label="Sections"></nav>
+<div class="legend"><span class="lg Positive High"></span><span class="lg Positive Medium"></span><span class="lg Positive Low"></span> positive for sales &nbsp; <span class="lg Negative High"></span><span class="lg Negative Medium"></span><span class="lg Negative Low"></span> negative &nbsp; <span class="lg Watch"></span> watch &nbsp;&middot;&nbsp; stronger colour = stronger effect</div>
+<div class="count" id="count"></div>
+<div id="list"></div>
+<button class="more" id="more" hidden>Show more</button>
+</main>
+<div class="toast" id="toast" role="status" hidden></div>
+<details class="qc" id="qc"></details>
+<footer id="foot"></footer>
+<script id="data" type="application/json">__DATA__</script>
+<script id="mk" type="application/json">__MARKETS__</script>
+<script id="ext" type="application/json">__EXT__</script>
+<script>
+'use strict';
+/* ---------- data ---------- */
+const J=id=>JSON.parse(document.getElementById(id).textContent||'{}');
+const RAW=J('data'),MKD=J('mk'),EXT=J('ext');
+const MK=MKD.markets||{},AL=MKD.aliases||{},META=EXT.meta||{};
+const $=id=>document.getElementById(id);
+const setHash=h=>{try{history.replaceState(null,'',h)}catch(e){}}; // blocked inside sandboxed previews; the page works without it
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* All dates are shown as DD-MM-YYYY. ISO strings are kept internally for sorting only. */
+const fmt=d=>{const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(d||'');return m?m[3]+'-'+m[2]+'-'+m[1]:(d||'')};
+const fmtT=d=>{const m=/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/.exec(d||'');return m?m[3]+'-'+m[2]+'-'+m[1]+' '+m[4]+':'+m[5]:fmt(d)};
+const toISO=s=>{const m=/^\s*(\d{1,2})[-/.](\d{1,2})[-/.](\d{4})\s*$/.exec(s||'');if(!m)return'';const d=m[1].padStart(2,'0'),mo=m[2].padStart(2,'0');const t=new Date(m[3]+'-'+mo+'-'+d+'T00:00:00Z');return isNaN(t)||t.getUTCDate()!==+d?'':m[3]+'-'+mo+'-'+d};
+const addDays=(iso,n)=>new Date(Date.parse(iso+'T00:00:00Z')+n*864e5).toISOString().slice(0,10);
+const num=(n,dp)=>{const v=Number(n);if(!isFinite(v))return String(n);const a=Math.abs(v);return v.toLocaleString('en-US',{maximumFractionDigits:dp??(a>=1000?0:a>=100?1:2)})};
+const TODAY=new Date(Date.now()+330*60000).toISOString().slice(0,10); // today in IST
+const BUILT=(META.last_updated||TODAY).slice(0,10);
+
+/* ---------- countries, regions, presets ---------- */
+const REG=EXT.regions,REGLBL={'Global logistics':'Global'},rl=r=>REGLBL[r]||r;
+// stories about countries outside the master list carry the old region names; fold them into the four reader regions
+const RMAP={'Africa':'Africa & MENA','Middle East':'Africa & MENA','Latin America':'Latin America & North America','Asia ex-India':'Asia'},rmap=r=>RMAP[r]||r;
+const CORD=EXT.order; // fixed country sequence, applied inside each region
+const CN=EXT.countries; // dispatch markets: name -> {r:region,s:sub-region}
+const PRESETS=EXT.presets;
+const ckey=x=>AL[x.country]||x.country;
+const MULTI=/regional|global|pan-|multiple|,|\(asean\)|export|route|shipping/i,isMulti=k=>MULTI.test(k)&&!MK[k]&&!CN[k];
+
+/* ---------- categories and the section each one feeds ---------- */
+const CATS=[["Two-Wheeler Sales","Two-Wheeler Sales & Registrations","micro"],["Prices & Promotions","Prices & Promotions","micro"],["Financing","Financing Terms & Lenders","micro"],["Dealer Network","Dealer & Network Changes","micro"],["Used Market","Used & Gray-Import Market","micro"],["Aggregator Tie-ups","Delivery & Aggregator Tie-ups","micro"],["Insurance & Registration","Insurance, Plates & Registration","micro"],
+["New Model","New Model Launch","oem"],["Competitors","Competitors","oem"],["EV Expansion","EV & Battery Swapping","oem"],
+["Import Duty","Import Duty & Trade","policy"],["Policy & Regulation","Policy & Regulation","policy"],["Vehicle Taxes","Vehicle Taxes & Fees","policy"],["Licensing & Enforcement","Licensing, Helmets & Enforcement","policy"],["Moto-taxi & 3W Permits","Moto-taxi & 3W Permits","policy"],["Emission & Safety Norms","Emission & Safety Norms","policy"],["US Policy","US Policy (remittances, migration, tariffs)","policy"],["Politics","Politics","policy"],["Security","Security, Crime & Extortion","policy"],
+["Economy","Economy (inflation, GDP)","macro"],["Loan Rates","Interest & Loan Rates","macro"],["Currency","Currency","macro"],["Banking","Banking & Consumer Credit","macro"],["Remittances","Remittances","macro"],["Wages & Jobs","Wages & Jobs","macro"],["Fuel Prices","Fuel Prices & Subsidies","macro"],
+["Commodities","Commodities (mining, oil, crops)","sector"],["Mining","Mining","sector"],["Agriculture","Agriculture & Harvests","sector"],["Construction","Construction & Infrastructure","sector"],["Manufacturing","Manufacturing & Maquila","sector"],["Travel & Tourism","Travel & Tourism","sector"],["Transport & Infrastructure","Transport & Infrastructure","sector"],["Logistics","Logistics & Shipping","sector"],["Weather & Climate","Weather & Climate Risk","sector"],["Disasters","Wars, Strikes & Disasters","sector"]];
+const LBL=Object.fromEntries(CATS.map(c=>[c[0],c[1]])),lbl=c=>LBL[c]||c;
+const CG=[['policy','Policy and regulation'],['macro','Economy and finance'],['micro','Market and consumer'],['sector','Sectors and shocks'],['oem','OEM and brand']];
+// daily edition sections: one per region, in the fixed order
+const SECTIONS=REG.map((r,i)=>['r'+i,rl(r)]);
+const SECNAME=Object.fromEntries(SECTIONS),SECIDS=SECTIONS.map(s=>s[0]);
+
+/* ---------- OEM and channel tagging ---------- */
+// A story can carry explicit "oems" / "channels" arrays. Without them, tags are read from the headline and summary.
+const OEMS=[["Bajaj",/\bBajaj\b|\bPulsar\b|\bDominar\b|\bBoxer (?:BM|CT|1\d\d)|\bQute\b|\bChetak\b/],["TVS",/\bTVS\b|\bApache RTR\b|\bTVS HLX\b/],["Hero",/\bHero\b(?! of\b)/],["Honda",/\bHonda\b/],["Yamaha",/\bYamaha\b/],["Suzuki",/\bSuzuki\b/],["Italika",/\bItalika\b/i],["Vento",/\bVento\b/],["Genesis",/\bGenesis (?:Motos?|motorcycles?)\b|\bMotos Genesis\b/i],["AKT",/\bAKT\b/],["Serpento",/\bSerpento\b/i],["Haojue",/\bHaojue\b/i],["Loncin",/\bLoncin\b/i],["CFMoto",/\bCF ?Moto\b/i],["QJMotor",/\bQJ ?Motor\b|\bQianjiang\b/i],["Benda",/\bBenda\b/],["Yadea",/\bYadea\b/i],["Veloci",/\bVeloci\b/],["Nero (Unicomer)",/\bNero\b/],["KTM",/\bKTM\b|\bHusqvarna\b|\bGasGas\b/],["Royal Enfield",/\bRoyal Enfield\b/],
+["Kawasaki",/\bKawasaki\b/],["Triumph",/\bTriumph\b/],["Ducati",/\bDucati\b/],["BMW Motorrad",/\bBMW\b/],["Harley-Davidson",/\bHarley\b/],["Piaggio Group",/\bPiaggio\b|\bVespa\b|\bAprilia\b|\bMoto Guzzi\b/],["Benelli / Keeway",/\bBenelli\b|\bKeeway\b/],["Moto Morini",/\bMoto Morini\b/],["Kymco / SYM",/\bKymco\b|\bSYM\b/],["Shineray",/\bShineray\b/i],["Spiro",/\bSpiro\b/],
+["Other Chinese brands",/\bZontes\b|\bVoge\b|\bKove\b|\bLifan\b|\bZongshen\b|\bDayun\b|\bMorbidelli\b|\bHaojin\b|\bSanya\b|\bJincheng\b|\bSenke\b|\bChery\b|\bSWM\b|\bChinese (?:brand|maker|manufacturer|motorcycle|bike|two-wheeler|OEM)s?\b/i],
+["Electric 2W",/electric (?:motorcycle|motorbike|scooter|two-wheeler|2W|bike|moped|three-wheeler|rickshaw|boda)|e-scooter|e-bike|e-motorcycle|battery[- ]swap|\bSpiro\b|\bAmpersand\b|\bRoam\b|\bZeno\b|\bYadea\b|\bNIU\b|\bGogoro\b|\bZero Motorcycles\b|\bOla Electric\b|\bAther\b|\bEnergica\b/i]];
+const OEM_INDUSTRY="Multi-brand / Industry",OEM_OTHER="Other brands";
+const OEM_ORDER=OEMS.map(o=>o[0]).concat([OEM_OTHER,OEM_INDUSTRY]);
+const CHANS=[["Grupo UMA",/\bGrupo UMA\b|\bUMA\b(?= dealer| group| motos)/],["Motodrive / Grupo Surman",/\bMotodrive\b|\bSurman\b/i],["Orlando Comercial",/\bOrlando Comercial\b/i],["Unicomer / La Curacao / Tropigas",/\bUnicomer\b|\bLa Curacao\b|\bTropigas\b/i],["Elektra / Banco Azteca",/\bElektra\b|\bBanco Azteca\b/i],["Coppel",/\bCoppel\b/],["Motomundo / Solvenza",/\bMotomundo\b|\bSolvenza\b/i],["Hipertienda de Motos",/\bHipertienda\b/i],["Auteco",/\bAuteco\b/],["Mottu",/\bMottu\b/],["Watu / Mogo / M-Kopa (asset finance)",/\bWatu\b|\bMogo\b|\bM-?Kopa\b/],["Delivery & ride-hailing apps",/\bUber\b|\bRappi\b|\bGlovo\b|\bBolt\b(?! action)|\bGojek\b|\bGrab\b|\biFood\b|\bYango\b|\binDrive\b|\bSafeBoda\b|\bDiDi\b|\bPedidosYa\b/]];
+function tag(x,defs,explicit){const out=new Set(explicit||[]),t=x.title+' '+x.summary;for(const[n,re]of defs)if(re.test(t))out.add(n);return out}
+
+/* ---------- stories ---------- */
+const R={High:0,Medium:1,Low:2};
+const D=RAW.filter(x=>x.published).map((x,i)=>{const k=ckey(x),c=CN[k],o=tag(x,OEMS,x.oems);
+ if(x.category==='EV Expansion')o.add('Electric 2W');// a launch or competitor story about a brand outside the list is tagged "Other brands"; everything else with no brand is industry-wide
+ if(!o.size||[...o].every(v=>v==='Electric 2W'))o.add(/^(New Model|Competitors)$/.test(x.category)&&!/\b(market|industry|sales|registrations)\b/i.test(x.title)?OEM_OTHER:OEM_INDUSTRY);
+ return Object.assign({},x,{id:'s'+i,k,reg:c?c.r:rmap(x.region),imp:x.impact==='Neutral'?'Watch':x.impact,oems:OEM_ORDER.filter(n=>o.has(n)).concat([...o].filter(n=>!OEM_ORDER.includes(n))),chans:[...tag(x,CHANS,x.channels)]})});
+const pubDays=[...new Set(D.map(x=>x.published))].sort().reverse();
+// The daily edition holds only the news published yesterday (IST). Everything published before that day is the archive.
+// If the file has not been refreshed yet, the daily edition shows the most recent published day instead.
+const YDAY=addDays(TODAY,-1),fallback=!pubDays.includes(YDAY),LDAY=fallback?(pubDays.find(d=>d<=YDAY)||pubDays[0]||YDAY):YDAY;
+const LATEST=D.filter(x=>x.published===LDAY),ARCH=D.filter(x=>x.published<LDAY);
+const MONTHS=[...new Set(ARCH.map(x=>x.published.slice(0,7)))].sort().reverse();
+const MN=['January','February','March','April','May','June','July','August','September','October','November','December'],mlab=m=>m.slice(5)+'-'+m.slice(0,4)+' ('+MN[+m.slice(5)-1]+')';
+
+/* ---------- state ---------- */
+const S={view:'latest',rs:new Set(),ks:new Set(),os:new Set(),cs:new Set(),t:'',month:'',day:'',sort:'desc',lim:60};
+// a keyword search runs over every published story, yesterday's included
+const base=()=>S.t?D:S.view==='latest'?LATEST:ARCH;
+// My view: a chosen region means all its countries, unless specific countries of that region are picked
+function viewMatch(x){if(!S.rs.size&&!S.ks.size)return true;if(S.ks.has(x.k))return true;return S.rs.has(x.reg)&&![...S.ks].some(k=>CN[k]&&CN[k].r===x.reg)}
+function match(x,skip){return viewMatch(x)&&(skip==='o'||!S.os.size||x.oems.some(v=>S.os.has(v)))&&(skip==='c'||!S.cs.size||S.cs.has(x.category))
+ &&(S.view==='latest'||S.t||((!S.month||x.published.startsWith(S.month))&&(!S.day||x.published===S.day)))
+ &&(!S.t||[x.title,x.summary,x.country,x.k,x.source,x.bajaj_impact,lbl(x.category),x.oems.join(' '),x.chans.join(' '),(x.also_reported_by||[]).join(' '),(x.updates||[]).map(u=>u.note).join(' ')].join(' ').toLowerCase().includes(S.t))}
+
+/* ---------- multi-select ---------- */
+const MSS=[];
+function closeAll(){MSS.forEach(m=>m.close())}
+function MS(host,o){host.classList.add('ms');
+ host.innerHTML=`<button type="button" class="msb" aria-haspopup="true" aria-expanded="false"></button><div class="msp" hidden><input type="search" class="msq" placeholder="Type to narrow the list" aria-label="Narrow ${esc(o.label)} list"><div class="msa"><button type="button" data-a="none">Clear selection</button></div><div class="msl"></div></div>`;
+ const b=host.querySelector('.msb'),p=host.querySelector('.msp'),q=host.querySelector('.msq'),l=host.querySelector('.msl');
+ const lab=()=>{const s=o.sel(),n=s.size;b.innerHTML=esc(o.label)+': <b>'+(n?(n===1?esc([...s][0]):n+' selected'):'All')+'</b> <span aria-hidden="true">&#9662;</span>';b.classList.toggle('on',n>0)};
+ const list=()=>{const t=q.value.toLowerCase().trim(),s=o.sel();l.innerHTML=o.groups().map(g=>{const it=g.items.filter(i=>!t||i.l.toLowerCase().includes(t)||(g.label||'').toLowerCase().includes(t));if(!it.length)return'';
+  return(g.label?`<div class="msg"><span>${esc(g.label)}</span><button type="button" data-g="${esc(g.label)}">select all</button></div>`:'')+it.map(i=>`<label><input type="checkbox" value="${esc(i.v)}"${s.has(i.v)?' checked':''}><span>${esc(i.l)}</span>${i.n!=null?`<i>${i.n}</i>`:''}</label>`).join('')}).join('')||'<div class="msn">Nothing matches.</div>'};
+ const m={close(){p.hidden=true;b.setAttribute('aria-expanded','false')},refresh(){lab();if(!p.hidden)list()}};
+ b.onclick=e=>{e.stopPropagation();const open=p.hidden;closeAll();if(open){p.hidden=false;b.setAttribute('aria-expanded','true');q.value='';list();q.focus()}};
+ p.onclick=e=>{e.stopPropagation();const a=e.target.dataset.a,g=e.target.dataset.g,s=o.sel();if(a==='none')s.clear();else if(g){const G=o.groups().find(G=>G.label===g);if(!G)return;const on=G.items.every(i=>s.has(i.v));G.items.forEach(i=>on?s.delete(i.v):s.add(i.v))}else return;list();lab();o.onchange()};
+ q.oninput=list;l.onchange=e=>{const s=o.sel(),v=e.target.value;e.target.checked?s.add(v):s.delete(v);lab();o.onchange()};
+ MSS.push(m);lab();return m}
+document.addEventListener('click',closeAll);document.addEventListener('keydown',e=>{if(e.key==='Escape')closeAll()});
+
+/* ---------- option lists ---------- */
+function countryGroups(){const g=[];
+ for(const r of REG){if(S.rs.size&&!S.rs.has(r))continue;const names=CORD.filter(k=>CN[k].r===r);
+  const extra=[...new Set(D.filter(x=>x.reg===r&&!CN[x.k]).map(x=>x.k))].sort((a,b)=>a.localeCompare(b));
+  const items=names.concat(extra).map(k=>({v:k,l:k}));if(items.length)g.push({label:rl(r),items})}
+ return g}
+const cnt=(pool,f)=>{const n={};pool.forEach(x=>f(x).forEach(v=>n[v]=(n[v]||0)+1));return n};
+function oemGroups(pool){const n=cnt(pool,x=>x.oems),brief=EXT.oem_core;const all=OEM_ORDER.concat(Object.keys(n).filter(k=>!OEM_ORDER.includes(k)).sort());
+ return[{label:'Core list',items:all.filter(k=>brief.includes(k)).map(k=>({v:k,l:k,n:n[k]||0}))},{label:'Other brands in the news',items:all.filter(k=>!brief.includes(k)&&(n[k]||S.os.has(k))).map(k=>({v:k,l:k,n:n[k]||0}))}]}
+function catGroups(pool){const n=cnt(pool,x=>[x.category]);const known=new Set(CATS.map(c=>c[0]));
+ const g=CG.map(s=>({label:s[1],items:CATS.filter(c=>c[2]===s[0]&&(n[c[0]]||S.cs.has(c[0])||EXT.cats_always.includes(c[0]))).map(c=>({v:c[0],l:c[1],n:n[c[0]]||0}))}));
+ const extra=Object.keys(n).filter(c=>!known.has(c)).sort();if(extra.length)g.push({label:'Other',items:extra.map(c=>({v:c,l:c,n:n[c]}))});return g}
+
+/* ---------- story card ---------- */
+const chip=(c,t)=>`<span class="chip ${c}">${esc(t)}</span>`;
+function card(x){const also=x.also_reported_by||[];
+ return `<article class="card ${esc(x.imp)} ${esc(x.impact_level||'Low')}" id="c-${x.id}"><div class="tags"><span class="date">${esc(fmt(x.published))}</span>${chip('ct',x.k)}${x.oems.map(o=>chip('oem',o)).join('')}${x.chans.map(o=>chip('ch',o)).join('')}${chip('cat',lbl(x.category))}</div>
+ <h3><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a></h3><div class="sum">${esc(x.summary)}</div>
+ <div class="imp">${esc(x.bajaj_impact)}</div>
+ <div class="src">Source: <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)}</a>${x.country!==x.k?' &middot; '+esc(x.country):''}${also.length?' &middot; also reported by '+esc(also.join(', ')):''}</div>
+ ${(x.updates||[]).map(u=>`<div class="up">&#8635; <b>${esc(fmt(u.date))}</b>: ${esc(u.note||'Also reported')} (<a href="${esc(u.url)}" target="_blank" rel="noopener">${esc(u.source)}</a>)</div>`).join('')}</article>`}
+const byImp=(a,b)=>(R[a.impact_level]??3)-(R[b.impact_level]??3)||b.published.localeCompare(a.published);
+
+/* ---------- daily edition sections ---------- */
+const H=(id,extra)=>`<h2 class="sech" id="sec-${id}">${esc(SECNAME[id])}${extra?`<span>${extra}</span>`:''}</h2>`;
+const sub=t=>`<h3 class="subh">${t}</h3>`;
+// One region: countries in the fixed sequence, and inside each country the stories by importance (High, Medium, Low; newest first within a level)
+function regionSec(id,rows){const r=REG[+id.slice(1)],xs=rows.filter(x=>x.reg===r);if(!xs.length)return'';
+ return H(id)+xs.sort((a,b)=>rankCmp(a.k,b.k)||byImp(a,b)).map(card).join('')}
+const rankCmp=(a,b)=>{const ia=CORD.indexOf(a),ib=CORD.indexOf(b);if(ia>-1||ib>-1)return ia<0?1:ib<0?-1:ia-ib;const ma=isMulti(a),mb=isMulti(b);if(ma!==mb)return ma?1:-1;return a.localeCompare(b)};
+
+/* ---------- render ---------- */
+let msR,msK,msO,msC;
+function render(){const L=S.view==='latest';
+ $('tLatest').setAttribute('aria-selected',L);$('tArchive').setAttribute('aria-selected',!L);
+ document.querySelectorAll('.arch').forEach(e=>e.hidden=L);$('secnav').hidden=!L;
+ [msR,msK,msO,msC].forEach(m=>m.refresh());
+ $('fSort').textContent=S.sort==='desc'?'Newest first':'Oldest first';
+ const rows=base().filter(x=>match(x));
+ if(L){
+  $('intro').innerHTML=(fallback?`Yesterday's stories are added at the 07:00 IST refresh. Until then this shows the most recent day: news published on ${esc(fmt(LDAY))}. `:`Daily edition: news published yesterday, ${esc(fmt(LDAY))}. `)+`Earlier news is in the <a href="#archive">Archive</a>.`;
+  $('count').textContent=rows.length+' stories in this edition'+(rows.length!==LATEST.length?' (of '+LATEST.length+' before filters)':'');
+  const nav=[];$('list').innerHTML=SECIDS.map(s=>{const h=regionSec(s,rows);if(h)nav.push(s);return h?`<section>${h}</section>`:''}).join('')||'<div class="empty">No stories for this view in yesterday\'s news.</div>';
+  $('secnav').innerHTML=nav.map(s=>`<a href="#sec-${s}" data-go="sec-${s}">${esc(SECNAME[s])}</a>`).join('');$('more').hidden=true;
+ }else{
+  $('intro').innerHTML=S.t?`Searching all news, yesterday's and archived, for &ldquo;${esc(S.t)}&rdquo;.`:`News published before ${esc(fmt(LDAY))}, ${S.sort==='desc'?'newest':'oldest'} first. Pick a month or a date to narrow it down.`;
+  const xs=rows.slice().sort((a,b)=>(S.sort==='desc'?b.published.localeCompare(a.published):a.published.localeCompare(b.published))||byImp(a,b));
+  $('count').textContent=xs.length+' of '+base().length+' stories';
+  $('list').innerHTML=xs.slice(0,S.lim).map(card).join('')||'<div class="empty">No stories match these filters.</div>';$('more').hidden=xs.length<=S.lim;
+ }
+ viewBar()}
+function go(id){const e=$(id);if(!e)return;const d=e.closest('details');if(d)d.open=true;e.scrollIntoView({behavior:'smooth',block:'start'});e.classList.add('flash');setTimeout(()=>e.classList.remove('flash'),1600)}
+$('list').addEventListener('click',e=>{const t=e.target.closest('[data-go]');if(!t)return;
+ if(t.dataset.go){e.preventDefault();go(t.dataset.go)}});
+$('secnav').addEventListener('click',e=>{const t=e.target.closest('[data-go]');if(t){e.preventDefault();go(t.dataset.go)}});
+function setView(v,keep){S.view=v;S.lim=60;if(!keep){S.t='';$('fText').value=''}render();if(!keep)window.scrollTo(0,0)}
+
+/* ---------- my view: region and country, saved in this browser and applied to every future edition ---------- */
+const LSK='marketpulse.myview.v1';let SAVED=null;
+try{const v=JSON.parse(localStorage.getItem(LSK)||'null');if(v&&Array.isArray(v.regions)&&Array.isArray(v.countries))SAVED=v}catch(e){}
+const cur=()=>({regions:REG.filter(r=>S.rs.has(r)),countries:[...S.ks].sort()});
+const same=(a,b)=>!!a&&!!b&&a.regions.join('|')===b.regions.join('|')&&a.countries.slice().sort().join('|')===b.countries.slice().sort().join('|');
+function viewBar(){const c=cur(),any=c.regions.length||c.countries.length;
+ $('vState').textContent=SAVED&&same(c,SAVED)?'Saved. This view opens every time.':any?'Not saved yet':SAVED?'Showing everything. Your saved view returns next time.':'Showing everything';
+ $('vSave').disabled=same(c,SAVED)||(!any&&!SAVED);$('vAll').hidden=!any}
+$('vSave').onclick=()=>{const c=cur(),any=c.regions.length||c.countries.length;SAVED=any?c:null;
+ try{any?localStorage.setItem(LSK,JSON.stringify(c)):localStorage.removeItem(LSK);toast(any?'My view saved. The daily edition and the archive will open this way from now on.':'Saved view cleared. Everything will show.')}
+ catch(e){toast('This browser or preview blocks saving. Open the file directly to save your view.')}viewBar()};
+$('vAll').onclick=()=>{S.rs.clear();S.ks.clear();S.lim=60;render()};
+function toast(t){const e=$('toast');e.textContent=t;e.hidden=false;clearTimeout(toast.h);toast.h=setTimeout(()=>e.hidden=true,4200)}
+
+/* ---------- filter wiring ---------- */
+const ch=()=>{S.lim=60;render()};
+msR=MS($('fR'),{label:'Region',sel:()=>S.rs,groups:()=>[{label:'',items:REG.map(r=>({v:r,l:rl(r)}))}],onchange(){[...S.ks].forEach(k=>{const r=CN[k]?CN[k].r:(D.find(x=>x.k===k)||{}).reg;if(S.rs.size&&!S.rs.has(r))S.ks.delete(k)});ch()}});
+msK=MS($('fK'),{label:'Country',sel:()=>S.ks,groups:countryGroups,onchange:ch});
+msO=MS($('fO'),{label:'OEM',sel:()=>S.os,groups:()=>oemGroups(base().filter(x=>match(x,'o'))),onchange:ch});
+msC=MS($('fC'),{label:'Category',sel:()=>S.cs,groups:()=>catGroups(base().filter(x=>match(x,'c'))),onchange:ch});
+// Keyword search always runs over every published story, so typing in the daily edition opens the archive.
+$('fText').oninput=e=>{S.t=e.target.value.toLowerCase().trim();S.lim=60;if(S.t&&S.view==='latest'){setHash('#archive');setView('archive',true)}else render()};
+function dayOpts(){$('fMonth').innerHTML='<option value="">All months</option>'+MONTHS.map(m=>`<option value="${m}"${m===S.month?' selected':''}>${esc(mlab(m))}</option>`).join('');
+ const ds=[...new Set(ARCH.filter(x=>!S.month||x.published.startsWith(S.month)).map(x=>x.published))].sort().reverse();if(!ds.includes(S.day))S.day='';
+ $('fDay').innerHTML='<option value="">All dates</option>'+ds.map(d=>`<option value="${d}"${d===S.day?' selected':''}>${esc(fmt(d))}</option>`).join('')}
+$('fMonth').onchange=e=>{S.month=e.target.value;S.day='';S.lim=60;dayOpts();render()};$('fDay').onchange=e=>{S.day=e.target.value;S.lim=60;render()};
+$('fSort').onclick=()=>{S.sort=S.sort==='desc'?'asc':'desc';S.lim=60;render()};
+$('reset').onclick=()=>{S.os.clear();S.cs.clear();S.t=S.month=S.day='';$('fText').value='';dayOpts();S.lim=60;render()};
+$('more').onclick=()=>{S.lim+=60;render()};
+/* ---------- export to a Word document (.docx built in the browser, no server needed) ---------- */
+const CRC=(()=>{const t=[];for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return b=>{let c=-1;for(let i=0;i<b.length;i++)c=t[(c^b[i])&255]^(c>>>8);return(c^-1)>>>0}})();
+function zip(files){const te=new TextEncoder(),parts=[],cd=[];let off=0;const u16=n=>[n&255,n>>>8&255],u32=n=>[n&255,n>>>8&255,n>>>16&255,n>>>24&255];
+ for(const[name,text]of files){const nm=te.encode(name),d=te.encode(text),crc=CRC(d),h=[0x50,0x4b,3,4,20,0,0,8,0,0,0,0,0x21,0,...u32(crc),...u32(d.length),...u32(d.length),...u16(nm.length),0,0];
+  parts.push(new Uint8Array(h),nm,d);cd.push(new Uint8Array([0x50,0x4b,1,2,20,0,20,0,0,8,0,0,0,0,0x21,0,...u32(crc),...u32(d.length),...u32(d.length),...u16(nm.length),0,0,0,0,0,0,0,0,0,0,0,0,...u32(off)]),nm);off+=h.length+nm.length+d.length}
+ const cs=cd.reduce((n,a)=>n+a.length,0);return new Blob([...parts,...cd,new Uint8Array([0x50,0x4b,5,6,0,0,0,0,...u16(files.length),...u16(files.length),...u32(cs),...u32(off),0,0])],{type:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'})}
+function exportWord(){const L=S.view==='latest'&&!S.t,xs=base().filter(x=>match(x)),X=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])).replace(/[\x00-\x08\x0b\x0c\x0e-\x1f]/g,'');
+ const rels=[],link=(u,t)=>{rels.push(u);return`<w:hyperlink r:id="rId${rels.length}"><w:r><w:rPr><w:color w:val="1D4FD8"/><w:u w:val="single"/></w:rPr><w:t xml:space="preserve">${X(t)}</w:t></w:r></w:hyperlink>`};
+ const run=(t,o={})=>`<w:r><w:rPr>${o.b?'<w:b/>':''}${o.i?'<w:i/>':''}${o.c?`<w:color w:val="${o.c}"/>`:''}${o.sz?`<w:sz w:val="${o.sz}"/>`:''}</w:rPr><w:t xml:space="preserve">${X(t)}</w:t></w:r>`;
+ const P=(inner,o={})=>`<w:p><w:pPr>${o.keep?'<w:keepNext/>':''}<w:spacing w:before="${o.before??0}" w:after="${o.after??80}"/>${o.shade?`<w:shd w:val="clear" w:color="auto" w:fill="${o.shade}"/>`:''}</w:pPr>${inner}</w:p>`;
+ const COL={Positive:'1C7A46',Negative:'C2361F',Watch:'8A6200'};
+ const story=x=>P(run(fmt(x.published)+'  |  '+x.k+'  |  '+x.oems.join(', ')+'  |  '+lbl(x.category),{sz:17,c:'5B6578'}),{before:200,after:40,keep:1})+P(run(x.title,{b:1,sz:24}),{after:60,keep:1})+P(run(x.summary))+
+  P(run(x.bajaj_impact,{c:COL[x.imp],b:x.impact_level==='High'}))+P(run('Source: ',{sz:18,c:'5B6578'})+link(x.url,x.source)+((x.also_reported_by||[]).length?run(' | also reported by '+x.also_reported_by.join(', '),{sz:18,c:'5B6578'}):''))+
+  (x.updates||[]).map(u=>P(run('Update '+fmt(u.date)+': ',{b:1,sz:18})+run((u.note||'Also reported')+' (',{sz:18})+link(u.url,u.source)+run(')',{sz:18}))).join('');
+ let body=P(run(L?'Bajaj Market Pulse: daily edition':'Bajaj Market Pulse: archive',{b:1,sz:36}),{after:60})+P(run((L?'News published on '+fmt(LDAY):S.t?'Search: "'+S.t+'"':'Archive'+(S.day?', '+fmt(S.day):S.month?', '+mlab(S.month):''))+'  |  '+xs.length+' stories  |  Last updated: '+fmtT(META.last_updated)+' IST',{c:'5B6578',sz:18}),{after:200});
+ if(L){for(const r of REG){const rs=xs.filter(x=>x.reg===r);if(!rs.length)continue;body+=P(run(rl(r),{b:1,sz:30,c:'1D4FD8'}),{before:320,after:80,keep:1});const by={};rs.forEach(x=>(by[x.k]=by[x.k]||[]).push(x));
+   for(const k of Object.keys(by).sort(rankCmp))body+=by[k].sort(byImp).map(story).join('')}}
+ else body+=xs.sort((a,b)=>(S.sort==='desc'?b.published.localeCompare(a.published):a.published.localeCompare(b.published))||byImp(a,b)).map(story).join('');
+ const H='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>',NS='xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"',PR='http://schemas.openxmlformats.org/package/2006/relationships',OR='http://schemas.openxmlformats.org/officeDocument/2006/relationships';
+ const blob=zip([['[Content_Types].xml',H+'<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/><Override PartName="/word/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml"/></Types>'],
+  ['_rels/.rels',H+`<Relationships xmlns="${PR}"><Relationship Id="rId1" Type="${OR}/officeDocument" Target="word/document.xml"/></Relationships>`],
+  ['word/styles.xml',H+`<w:styles ${NS}><w:docDefaults><w:rPrDefault><w:rPr><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Calibri"/><w:sz w:val="21"/><w:lang w:val="en-GB"/></w:rPr></w:rPrDefault></w:docDefaults><w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal"/></w:style></w:styles>`],
+  ['word/_rels/document.xml.rels',H+`<Relationships xmlns="${PR}"><Relationship Id="rIdS" Type="${OR}/styles" Target="styles.xml"/>`+rels.map((u,i)=>`<Relationship Id="rId${i+1}" Type="${OR}/hyperlink" Target="${X(u)}" TargetMode="External"/>`).join('')+'</Relationships>'],
+  ['word/document.xml',H+`<w:document ${NS}><w:body>${body}<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134" w:header="708" w:footer="708" w:gutter="0"/></w:sectPr></w:body></w:document>`]]);
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='market-pulse-'+(L?'daily-'+fmt(LDAY):'archive-'+fmt(BUILT))+'.docx';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);toast(xs.length+' stories exported to Word.')}
+$('doc').onclick=exportWord;
+$('tLatest').onclick=()=>{setHash('#latest');setView('latest')};
+$('tArchive').onclick=()=>{setHash('#archive');setView('archive')};
+window.addEventListener('hashchange',()=>{if(/^#(archive|latest)?$/.test(location.hash))setView(location.hash==='#archive'?'archive':'latest')});
+
+/* ---------- quality checks (section 13 of the brief) ---------- */
+function checks(){const iso=/^\d{4}-\d{2}-\d{2}$/,dup=a=>a.length-new Set(a).size;
+ const c=[['Every item has a date, source link, country tag, OEM tag and impact note',D.filter(x=>!iso.test(x.published)||!/^https?:/.test(x.url||'')||!x.k||!x.oems.length||!x.bajaj_impact||!x.imp).length,'items missing a field'],
+  ['No duplicate stories (by topic and by link)',dup(D.map(x=>x.topic_key||x.url))+dup(D.map(x=>x.url)),'duplicates'],
+  ['The daily edition holds one day of news only',LATEST.filter(x=>x.published!==LDAY).length,'items from other days'],
+  ['Every published item is in the daily edition or the archive, never both',RAW.filter(x=>x.published).length-LATEST.length-ARCH.length,'items missing']];
+ const bad=c.filter(x=>x[1]).length;
+ $('qc').innerHTML=`<summary>Quality checks: ${c.length-bad} of ${c.length} passed</summary><ul>`+c.map(x=>`<li class="${x[1]?'Negative':'Positive'}">${x[1]?'&#10007;':'&#10003;'} ${esc(x[0])}${x[1]?' &ndash; '+x[1]+' '+x[2]:''}</li>`).join('')+'</ul>'}
+
+/* ---------- start ---------- */
+$('updated').textContent='Last updated: '+fmtT(META.last_updated)+' IST';
+$('foot').innerHTML=`Covers ${Object.keys(CN).length} markets. Colour shows the likely effect on two- and three-wheeler sales: green positive, red negative, amber to watch; a stronger colour means a stronger effect. These are analyst estimates, not company guidance. Built ${esc(fmt(BUILT))}.`;
+checks();if(SAVED){S.rs=new Set(SAVED.regions.filter(r=>REG.includes(r)));S.ks=new Set(SAVED.countries)}
+dayOpts();setView(location.hash==='#archive'?'archive':'latest');
+
+</script></body></html>
