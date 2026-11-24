@@ -1,92 +1,30 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
 <title>Bajaj Market Pulse</title>
 <style>
-:root{--bg:#f5f6f8;--card:#fff;--ink:#14213a;--ink2:#2b3448;--mute:#5b6578;--line:#dde1e8;--acc:#1d4fd8;--accbg:#e8eefc;--band:#14213a;--bandmute:#aebbd3;--neg:#c2361f;--pos:#1c7a46;--neu:#8f98a8}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1420;--card:#171e2d;--ink:#e8ecf4;--ink2:#c5ccda;--mute:#8d97aa;--line:#2a3346;--acc:#7aa2ff;--accbg:#1c2740;--band:#0a0f19;--neg:#ff8a73;--pos:#6fd39b;--neu:#6b7587}}
-[hidden]{display:none!important}*{box-sizing:border-box}
+:root{--bg:#f5f6f8;--card:#fff;--ink:#14213a;--mute:#5b6578;--line:#dde1e8;--acc:#1d4fd8;--accbg:#e8eefc;--band:#14213a;--bandmute:#aebbd3}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1420;--card:#171e2d;--ink:#e8ecf4;--mute:#8d97aa;--line:#2a3346;--acc:#7aa2ff;--accbg:#1c2740;--band:#0a0f19}}
+*{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
-a{color:var(--acc)}button{font:inherit}:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .w{max-width:1120px;margin:0 auto;padding:0 20px}
-/* edition band */
-.hero{background:var(--band);color:#fff;padding:22px 0 24px}
-.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:18px 40px;align-items:end}
+.hero{background:var(--band);color:#fff;padding:26px 0 70px}
 .hero p{margin:0;color:var(--bandmute);font-size:14px}
-.hero h1{margin:2px 0 6px;font-size:32px;line-height:1.15;letter-spacing:-.01em}
-.hero .lead{color:#dfe6f3;font-size:15px;max-width:52ch}
-.pulse h2{font-size:14px;font-weight:600;color:var(--bandmute);margin:0 0 8px}
-.bar{display:flex;height:22px;border-radius:5px;overflow:hidden;background:#24304a}
-.bar i{display:block;height:100%}.bar .n{background:var(--neg)}.bar .z{background:var(--neu)}.bar .p{background:var(--pos)}
-@media (prefers-reduced-motion:no-preference){.bar i{animation:grow .6s ease-out both}@keyframes grow{from{transform:scaleX(0);transform-origin:left}}}
-.legend{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:9px;font-size:14px;color:#dfe6f3}
-.legend b{font-variant-numeric:tabular-nums;color:#fff}
-.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px;background:var(--c)}
-.regions{margin-top:8px;font-size:13px;color:var(--bandmute)}
-/* body */
-.grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;padding-top:22px;padding-bottom:28px;align-items:start}
-h2.t{font-size:18px;margin:0 0 4px}
-.sub{font-size:13px;color:var(--mute);margin:0 0 12px}
-.stories{background:var(--card);border:1px solid var(--line);border-radius:8px}
-.story{padding:12px 16px 12px 14px;border-left:4px solid var(--c);border-bottom:1px solid var(--line)}
-.story:first-child{border-top-left-radius:8px}.story:last-of-type{border-bottom:0}
-.story .m{font-size:12px;color:var(--mute)}.story .m b{color:var(--ink2)}
-.story a{display:block;color:var(--ink);font-weight:600;font-size:15px;text-decoration:none;margin:2px 0 3px}.story a:hover{text-decoration:underline}
-.story p{margin:0;font-size:13px;color:var(--ink2);max-width:75ch}
-.more{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 16px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
-.go{border:1px solid var(--acc);background:var(--card);color:var(--acc);border-radius:6px;padding:6px 12px;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap}
-.go.solid{background:var(--acc);color:#fff}
-.sections{background:var(--card);border:1px solid var(--line);border-radius:8px}
-.sec{display:grid;grid-template-columns:1fr auto;gap:4px 14px;align-items:center;padding:14px 16px;border-bottom:1px solid var(--line)}
-.sec:last-child{border-bottom:0}
-.sec h3{margin:0;font-size:16px}.sec p{margin:0;grid-column:1;font-size:13px;color:var(--mute)}
-.sec .go{grid-row:1/3;grid-column:2}
-.msg{padding:16px;color:var(--mute);font-size:14px;margin:0}
-footer{font-size:12px;color:var(--mute);margin-top:14px}
-@media (max-width:860px){.hero .w,.grid{grid-template-columns:1fr}.hero h1{font-size:26px}}
+.hero h1{margin:2px 0 0;font-size:32px;line-height:1.15;letter-spacing:-.01em}
+nav.w{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:-46px auto 0;padding-bottom:28px;position:relative}
+nav a{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:120px;padding:20px 22px;background:var(--card);border:1px solid var(--line);border-radius:8px;color:var(--ink);font-size:21px;font-weight:700;text-decoration:none;box-shadow:0 2px 6px rgba(20,33,58,.08)}
+nav a span{flex:none;border:1px solid var(--acc);color:var(--acc);border-radius:6px;padding:6px 14px;font-size:13px;font-weight:600}
+nav a:hover{border-color:var(--acc)}nav a:hover span{background:var(--acc);color:#fff}
+nav a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (max-width:700px){.hero h1{font-size:26px}nav{grid-template-columns:1fr;gap:12px}nav a{min-height:84px;font-size:18px}}
 </style></head><body>
-<header class="hero"><div class="w">
- <div><p id="when">Daily edition</p><h1 id="ed">Bajaj Market Pulse</h1><p class="lead">Market news, competitor launches and economic data for Bajaj Auto's export markets, refreshed every morning at 07:00 IST.</p></div>
- <div class="pulse" id="pulse" hidden><h2>Effect of today's stories on Indian two-wheeler exporters</h2><div class="bar" id="bar"></div><div class="legend" id="legend"></div><div class="regions" id="regs"></div></div>
-</div></header>
-<main class="w grid">
- <section><h2 class="t" id="htitle">Stories to watch in this edition</h2><p class="sub" id="hsub">Loading today's edition.</p>
-  <div class="stories" id="stories"><p class="msg">Loading today's edition.</p></div></section>
- <section><h2 class="t">Sections</h2><p class="sub">Everything on this site, one click away.</p>
-  <div class="sections">
-   <div class="sec"><h3>News</h3><p>Today's and yesterday's stories by country, with the archive, filters and search.</p><button class="go solid" data-go="news">Open News</button></div>
-   <div class="sec"><h3>Competition Model Launch</h3><p>Competitor model launches by country, with specifications, prices and photos. Exports to PowerPoint.</p><button class="go" data-go="comp">Open launches</button></div>
-   <div class="sec"><h3>Macroeconomic Outlook</h3><p>Forecasts for each market from EIU country reports and the IMF World Economic Outlook.</p><button class="go" data-go="macro">Open outlook</button></div>
-   <div class="sec"><h3>Country Outlook</h3><p>Profiles of 90 countries: key figures, the two-wheeler market, economy and facts.</p><button class="go" data-go="country">Open countries</button></div>
-  </div>
-  <footer id="foot"></footer></section>
-</main>
+<header class="hero"><div class="w"><p>Bajaj Auto export markets</p><h1>Bajaj Market Pulse</h1></div></header>
+<nav class="w" aria-label="Sections">
+ <a href="index.html#news" data-go="news">News<span>Open</span></a>
+ <a href="index.html#comp" data-go="comp">Competition Model Launch<span>Open</span></a>
+ <a href="index.html#macro" data-go="macro">Macroeconomic Outlook<span>Open</span></a>
+ <a href="index.html#country" data-go="country">Country Outlook<span>Open</span></a>
+</nav>
 <script>
-'use strict';
-const $=i=>document.getElementById(i);
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const long=d=>new Date(d+'T00:00:00').toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
-// Open another tab of the site: inside the site shell switch tabs, otherwise load the shell on that tab.
-function go(id){try{if(window.parent!==window&&window.parent.document.getElementById('t-'+id)){window.parent.location.hash=id;return}}catch(e){}location.href='index.html#'+id}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)go(b.dataset.go)});
-const COL={Negative:'var(--neg)',Positive:'var(--pos)',Neutral:'var(--neu)'},RANK={High:0,Medium:1,Low:2};
-fetch('news.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(news=>{
- const dates=[...new Set(news.map(n=>n.digest_date).filter(Boolean))].sort(),d=dates[dates.length-1];
- const items=news.filter(n=>n.digest_date===d),cnt=k=>items.filter(n=>n.impact===k).length;
- const neg=cnt('Negative'),pos=cnt('Positive'),neu=items.length-neg-pos;
- $('when').textContent='Edition of '+long(d);
- $('ed').textContent=items.length+(items.length===1?' new story':' new stories')+' this morning';
- if(items.length){const pc=v=>(v/items.length*100).toFixed(2)+'%';
-  $('bar').innerHTML=`<i class="n" style="width:${pc(neg)}" title="Negative"></i><i class="z" style="width:${pc(neu)}" title="Neutral"></i><i class="p" style="width:${pc(pos)}" title="Positive"></i>`;
-  $('legend').innerHTML=`<span style="--c:var(--neg)"><b>${neg}</b> negative</span><span style="--c:var(--neu)"><b>${neu}</b> neutral</span><span style="--c:var(--pos)"><b>${pos}</b> positive</span>`;
-  const reg={};items.forEach(n=>reg[n.region]=(reg[n.region]||0)+1);
-  $('regs').textContent='By region: '+Object.entries(reg).sort((a,b)=>b[1]-a[1]).map(([r,n])=>r+' '+n).join(', ');$('pulse').hidden=false}
- let top=items.filter(n=>n.impact_level==='High'),label='high-impact';
- if(!top.length){top=items.filter(n=>n.impact_level==='Medium');label='medium-impact'}
- top.sort((a,b)=>(a.impact==='Negative'?0:1)-(b.impact==='Negative'?0:1)||(RANK[a.impact_level]??3)-(RANK[b.impact_level]??3));
- const shown=top.slice(0,6);
- $('htitle').textContent=label==='high-impact'?'High-impact stories in this edition':'Stories to watch in this edition';
- $('hsub').textContent=top.length?`${top.length} ${label} ${top.length===1?'story':'stories'} out of ${items.length}${label==='high-impact'?'':', as no story is rated high impact today'}. The coloured edge shows the likely effect on exporters.`:'No high- or medium-impact stories in this edition.';
- $('stories').innerHTML=(shown.length?shown.map(n=>`<article class="story" style="--c:${COL[n.impact]||COL.Neutral}"><div class="m"><b>${esc(n.country)}</b>, ${esc(n.category)}</div><a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a><p>${esc(n.bajaj_impact||n.summary)}</p></article>`).join(''):'<p class="msg">Nothing high-impact today. All stories are in the News tab.</p>')+
-  `<div class="more"><span>${items.length} stories in this edition${top.length>shown.length?`, ${top.length-shown.length} more ${label} not shown here`:''}.</span><button class="go solid" data-go="news">Read the full edition</button></div>`;
- $('foot').textContent=news.length.toLocaleString('en-US')+' stories in the archive since '+long(dates[0])+'.';
-}).catch(()=>{$('hsub').textContent='';$('stories').innerHTML='<p class="msg">Today\'s stories could not be loaded here. Open the News tab to read the edition.</p><div class="more"><span></span><button class="go solid" data-go="news">Open News</button></div>'});
+// Inside the site, switch to the tab; opened on its own, the link loads the site on that tab.
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-go]');if(!a)return;
+ try{if(window.parent!==window&&window.parent.document.getElementById('t-'+a.dataset.go)){e.preventDefault();window.parent.location.hash=a.dataset.go}}catch(err){}});
 </script></body></html>
