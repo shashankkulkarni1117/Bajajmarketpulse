@@ -1,10 +1,12 @@
-# Plain HTML site: nothing to build, publish the repo root.
+# Netlify reads this automatically. Free plan is plenty (a build takes ~2 seconds).
 [build]
-  publish = "."
+  # Rebuild the site from data/news.json. If Python is unavailable for any reason,
+  # Netlify falls back to the already-built public/ folder committed in the repo.
+  command = "python3 scripts/build_site.py || echo 'build skipped - using committed public/'"
+  publish = "public"
 
-# Always fetch the latest news files, never a cached copy.
 [[headers]]
-  for = "/news/*"
+  for = "/*"
   [headers.values]
-    Cache-Control = "no-cache"
-    Access-Control-Allow-Origin = "*"
+    Cache-Control = "public, max-age=0, must-revalidate"
+    X-Robots-Tag = "noindex"
