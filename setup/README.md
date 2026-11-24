@@ -9,6 +9,7 @@ Everything the daily digest needs is in this GitHub repository:
 | `data/markets.json` | Market-size figures used to order countries |
 | `inbox/<date>.json` | One file per daily edition |
 | `scripts/` | Merge, website build and email-draft scripts |
+| `pages/` | The Competition Model Launch, Macroeconomic Outlook and Country Outlook tabs (static pages; replace a file to update its tab) |
 
 The Claude account needs no files and no dashboard. It only needs GitHub access.
 

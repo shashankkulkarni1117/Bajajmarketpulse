@@ -2,7 +2,10 @@
 """Build the static Bajaj Market Pulse site from data/news.json.
 
 Outputs (all in public/):
-  index.html               dashboard: latest (yesterday + today) and archive with month filter; built from scripts/index_template.html
+  index.html               site shell with four tabs (News, Competition Model Launch, Macroeconomic Outlook,
+                           Country Outlook); copied from scripts/shell_template.html
+  news.html                News tab: latest edition and archive with filters; built from scripts/index_template.html
+  <page>.html              the other tabs, copied unchanged from pages/
   digest/<date>.html       one email-style page per digest date
   news.json                raw data (for anyone who wants to reuse it)
 No third-party packages needed - plain Python 3.8+.
@@ -121,8 +124,13 @@ def main():
     built = date.today().isoformat()
     markets = json.load(open(MARKETS, encoding="utf-8")) if os.path.exists(MARKETS) else {}
     mk_js = json.dumps(markets, ensure_ascii=False).replace("</", "<\\/")
-    open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(
+    open(os.path.join(OUT, "news.html"), "w", encoding="utf-8").write(
         INDEX.replace("__DATA__", data_js).replace("__MARKETS__", mk_js).replace("__BUILT__", built))
+    shutil.copy(os.path.join(ROOT, "scripts", "shell_template.html"), os.path.join(OUT, "index.html"))
+    pages = os.path.join(ROOT, "pages")
+    for f in sorted(os.listdir(pages)) if os.path.isdir(pages) else []:
+        if f.endswith(".html"):
+            shutil.copy(os.path.join(pages, f), os.path.join(OUT, f))
     json.dump(news, open(os.path.join(OUT, "news.json"), "w", encoding="utf-8"), ensure_ascii=False)
     print(f"Built {len(news)} stories, {len(dates)} editions -> public/")
 
