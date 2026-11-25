@@ -7,6 +7,7 @@ h1{margin:0 0 8px;font-size:20px;letter-spacing:.01em}h1 a{color:#fff;text-decor
 nav{display:flex;gap:4px;flex-wrap:wrap}nav a{color:#c9d3e6;text-decoration:none;border-bottom:3px solid transparent;padding:8px 14px;font-size:14px;font-weight:600}
 nav a[aria-selected=true]{color:#fff;border-bottom-color:#7aa2ff}nav a:focus-visible{outline:2px solid #7aa2ff;outline-offset:-2px}
 main{flex:1;position:relative;min-height:0;background:#f5f6f8}
+body[data-tab=home] header{display:none}
 iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#fff}iframe[hidden]{display:none}
 #load{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#5b6578;font-size:14px}
 </style></head><body>
@@ -28,6 +29,7 @@ iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#fff
 const IDS=['home','news','comp','macro','country'],done={};
 const FONT='*{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif!important}';
 function show(id){
+ document.body.dataset.tab=id; // the Home page has its own buttons, so the tab names are hidden there
  IDS.forEach(i=>{document.getElementById('t-'+i).setAttribute('aria-selected',i===id);document.getElementById('f-'+i).hidden=i!==id});
  const f=document.getElementById('f-'+id),L=document.getElementById('load');
  if(!done[id]){done[id]=1;L.hidden=false;
