@@ -1,6 +1,6 @@
 You are producing today's edition of "Bajaj Market Pulse", a daily country-wise news digest for Bajaj Auto's international (export) business. Work unattended; do not ask questions. Never use a personal access token.
 
-This task runs at 07:00, 08:00 and 09:00 IST. Only one run per day does the work: the first run that finds today's edition missing on GitHub. Later runs stop silently.
+This task runs at 06:00, 07:00 and 08:00 IST. Only one run per day does the work: the first run that finds today's edition missing on GitHub. Later runs stop silently.
 
 THE WEBSITE IS THE SYSTEM OF RECORD. The GitHub repository shashankkulkarni1117/bajajmarketpulse holds the full story archive (data/news.json) and one inbox file per day (inbox/<date>.json). Netlify rebuilds https://bajajmarketpulse.netlify.app from it within a minute of every push. There is no other database.
 
@@ -51,7 +51,7 @@ CATEGORIES (exactly one per story): Two-Wheeler Sales | New Model | Logistics | 
 - Import Duty = tariff/duty changes on motorcycles, three-wheelers, CKD/SKD kits, parts, EVs/batteries; two-wheeler import bans or relaxations; local-assembly/CKD rules; customs valuation; trade agreements (AfCFTA, Mercosur, ASEAN-India, EU-India FTA, EAEU, India PTAs); budget two-wheeler taxes; importer FX rules; sanctions affecting two-wheeler/parts trade with Russia.
 - Disasters = wars and armed conflict, terrorism, strikes and shutdowns, riots, and natural disasters (floods, cyclones, droughts, earthquakes, epidemics) that could cause a loss of sales, disrupt dealers or supply, or hit rider incomes.
 
-STEP 0 - Open the repository FIRST. Load the add_repo tool with ToolSearch "select:mcp__claude-code-remote__add_repo" and call it with owner "shashankkulkarni1117", repo "bajajmarketpulse", access "push". Then, following its result, run (10-minute timeout): git clone --depth 1 https://github.com/shashankkulkarni1117/bajajmarketpulse <scratch>/site-repo . If add_repo or the clone fails, sleep 60 and try both again, up to 3 attempts in total. If all attempts fail, send one SendUserMessage "Bajaj Market Pulse: could not reach GitHub (<exact error>). The next run (08:00 or 09:00 IST) will try again." and stop. Then apply the ONE EDITION PER DAY check: if <scratch>/site-repo/inbox/<DIGEST_DATE>.json exists, stop silently.
+STEP 0 - Open the repository FIRST. Load the add_repo tool with ToolSearch "select:mcp__claude-code-remote__add_repo" and call it with owner "shashankkulkarni1117", repo "bajajmarketpulse", access "push". Then, following its result, run (10-minute timeout): git clone --depth 1 https://github.com/shashankkulkarni1117/bajajmarketpulse <scratch>/site-repo . If add_repo or the clone fails, sleep 60 and try both again, up to 3 attempts in total. If all attempts fail, send one SendUserMessage "Bajaj Market Pulse: could not reach GitHub (<exact error>). The next run (07:00 or 08:00 IST) will try again." and stop. Then apply the ONE EDITION PER DAY check: if <scratch>/site-repo/inbox/<DIGEST_DATE>.json exists, stop silently.
 
 STEP 1 - Load history from <scratch>/site-repo/data/news.json (a JSON list of every stored story with topic_key, title, country, category, url, updates [{date, source, url, note}], source, also_reported_by, published, digest_date). Use it for every duplicate check.
 
