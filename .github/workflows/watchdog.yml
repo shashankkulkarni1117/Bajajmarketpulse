@@ -3,7 +3,7 @@
 name: Daily digest watchdog
 on:
   schedule:
-    - cron: "0 3 * * *"   # 03:00 UTC = 08:30 IST
+    - cron: "0 3 * * *"   # 02:00 UTC = 07:30 IST
   workflow_dispatch:
 jobs:
   check:
