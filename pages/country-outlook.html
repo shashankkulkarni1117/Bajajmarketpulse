@@ -76,8 +76,8 @@ ul.ind li{background:var(--accbg);color:var(--acc);border-radius:12px;padding:3p
 @media (prefers-color-scheme:dark){.chg.dn{background:#3a1d19;color:#ff9b8a}.chg.up{background:#15301f;color:#7fd8a3}}
 svg.fx{width:100%;height:auto;display:block}svg.fx text{font-size:11px;fill:var(--mute)}
 @media (max-width:860px){.fxwrap{grid-template-columns:1fr}}
-.geo{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;align-items:start;margin-bottom:16px}
-.mapbox{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px;position:relative}
+
+.mapbox{position:relative}
 svg.map{width:100%;height:auto;display:block;border-radius:6px;background:var(--sea)}
 svg.map path{stroke:var(--mapline);stroke-width:.6;vector-effect:non-scaling-stroke;fill:var(--land)}
 svg.map path.me{fill:var(--acc);stroke:#fff;stroke-width:1.2}
@@ -85,7 +85,7 @@ svg.map path.nb{fill:var(--nb)}
 svg.map text{font-size:11px;fill:var(--ink2);paint-order:stroke;stroke:var(--sea);stroke-width:3px;stroke-linejoin:round;pointer-events:none}
 svg.map text.cap{font-weight:700;fill:var(--ink)}
 svg.map circle.cap{fill:#e0a100;stroke:#fff;stroke-width:1.5}
-svg.loc{position:absolute;right:16px;top:16px;width:120px;height:60px;border:1px solid var(--line);border-radius:4px;background:var(--sea)}
+svg.loc{position:absolute;right:26px;top:56px;width:120px;height:60px;border:1px solid var(--line);border-radius:4px;background:var(--sea)}
 svg.loc path{fill:var(--land);stroke:none}svg.loc rect{fill:none;stroke:#e0a100;stroke-width:1.5;vector-effect:non-scaling-stroke}
 .maplg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px;color:var(--mute);margin-top:8px}
 .maplg span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px;background:var(--c)}
@@ -97,7 +97,20 @@ svg.loc path{fill:var(--land);stroke:none}svg.loc rect{fill:none;stroke:#e0a100;
 .cities{margin:0;padding:0;list-style:none;font-size:14px}.cities li{display:flex;justify-content:space-between;gap:10px;padding:4px 0;border-bottom:1px solid var(--line)}.cities li:last-child{border-bottom:0}.cities b{font-weight:600}.cities small{color:var(--mute);font-variant-numeric:tabular-nums}
 .ptxt{font-size:14px;margin:0}
 @media (max-width:980px){.geo{grid-template-columns:1fr}}
-@media (max-width:760px){svg.loc{width:90px;height:45px;right:14px;top:14px}}
+@media (max-width:760px){svg.loc{width:90px;height:45px;right:24px;top:54px}}
+.secnav{position:sticky;top:0;z-index:5;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;background:var(--bg);padding:8px 0;margin:0 0 6px;border-bottom:1px solid var(--line)}
+.secnav::-webkit-scrollbar{display:none}
+.secnav button{border:0;background:none;padding:6px 12px;border-radius:14px;font-size:13px;font-weight:600;color:var(--mute);cursor:pointer;white-space:nowrap}
+.secnav button:hover{color:var(--ink);background:var(--card)}
+.secnav button[aria-current=true]{background:var(--acc);color:#fff}
+.sec{margin-top:18px;scroll-margin-top:56px}
+.st{font-size:18px;margin:0 0 10px;padding-left:10px;border-left:4px solid var(--acc);line-height:1.2}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
+.row>.panel{margin:0}
+.panel h4.sub{font-size:13px;margin:14px 0 6px;color:var(--ink2)}
+.fxwrap{display:block}.fxwrap table.fxt{margin-top:8px;font-size:13px}.fxwrap table.fxt td,.fxwrap table.fxt th{padding:4px 8px}
+.mapbox h3{margin-bottom:8px}
+@media (max-width:980px){.row{grid-template-columns:1fr}}
 details{margin-top:16px;font-size:13px;color:var(--mute)}details summary{cursor:pointer;font-weight:600;color:var(--ink2)}details p{margin:6px 0 0;max-width:80ch}
 /* compare table */
 .tw-wrap{overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:8px;max-height:calc(100vh - 150px)}
@@ -169,16 +182,16 @@ function fxChart(pts){const W=440,H=170,l=44,r=24,t=12,b=24,vs=pts.map(p=>p[1]),
  let g='';for(let k=0;k<=3;k++){const v=lo+(hi-lo)*k/3;g+=`<line x1="${l}" x2="${W-r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${l-6}" y="${Y(v)+4}" text-anchor="end">${fmt(v)}</text>`}
  const d=pts.map((p,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(p[1]).toFixed(1)).join(' ');
  return `<svg class="fx" viewBox="0 0 ${W} ${H}" role="img" aria-label="Local currency per US dollar">${g}<path d="${d}" fill="none" stroke="var(--acc)" stroke-width="2.5"/>${pts.map((p,i)=>`<circle cx="${X(i)}" cy="${Y(p[1])}" r="3.5" fill="${p[2]?'#e0a100':'var(--acc)'}"><title>${p[0]}: ${fmt(p[1])}</title></circle><text x="${X(i)}" y="${H-6}" text-anchor="middle">${p[0]}</text>`).join('')}</svg>`}
-function currency(c){const f=c.fxh;let h='<section class="panel" style="margin-top:16px"><h3>Currency movement since 2018</h3>';
- if(!f){return h+'<p class="empty">No exchange-rate data loaded.</p></section>'}
+function currency(c){const f=c.fxh;let h='<div class="panel"><h3>Currency against the US dollar since 2018</h3>';
+ if(!f){return h+'<p class="empty">No exchange-rate data loaded.</p></div>'}
  const ys=Object.keys(f.y).sort(),pts=ys.map(y=>[y,f.y[y],0]);if(f.latest)pts.push([f.latest[1].slice(0,4)==ys[ys.length-1]?'Now':'Now',f.latest[0],1]);
  const cur=f.cur||c.currency,v0=f.y['2018'],L=f.latest;
- if(pts.length<2){h+=`<p class="empty">${esc(f.note||'No exchange-rate series is published for this currency.')}</p></section>`;return h}
+ if(pts.length<2){h+=`<p class="empty">${esc(f.note||'No exchange-rate series is published for this currency.')}</p></div>`;return h}
  const loss=fxLoss(c);
  let sum='';if(v0&&L&&loss!=null){sum=`<p class="fxsum">US$1 bought <b>${num(v0,v0>=100?0:3)}</b> ${esc(cur)} in 2018 and <b>${num(L[0],L[0]>=100?0:3)}</b> on ${esc(fmt(L[1]))}. ${loss>=0?`The currency has lost <span class="chg dn">${num(loss,1)}%</span> of its value against the US dollar.`:`The currency has gained <span class="chg up">${num(-loss,1)}%</span> against the US dollar.`}</p>`}
  const nc=/not comparable/.test(f.note||'');
- h+=sum+`<div class="fxwrap"${nc?' style="grid-template-columns:1fr"':''}>${nc?'':`<div>${fxChart(pts)}</div>`}<div><table><thead><tr><th>Year</th><th style="text-align:right">${esc(cur)} per US$</th></tr></thead><tbody>${ys.map(y=>`<tr><td>${y} <small style="color:var(--mute)">avg</small></td><td class="n">${num(f.y[y],f.y[y]>=100?1:3)}</td></tr>`).join('')}${L?`<tr><td>${esc(fmt(L[1]))} <small style="color:var(--mute)">latest</small></td><td class="n">${num(L[0],L[0]>=100?1:3)}</td></tr>`:''}</tbody></table></div></div>`;
- h+=`<p class="src">Yearly averages 2018–2024: ${src('CIA World Factbook',FB)}. Latest: ${L?esc(L[2])+(L[2].startsWith('ECB')?' ('+src('ecb.europa.eu','https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html')+')':''):'not available'}.${f.note?' '+esc(f.note):''}</p></section>`;
+ h+=sum+`<div class="fxwrap">${nc?'':`<div>${fxChart(pts)}</div>`}<div><table class="fxt"><thead><tr><th>Year</th><th style="text-align:right">${esc(cur)} per US$</th></tr></thead><tbody>${ys.map(y=>`<tr><td>${y} <small style="color:var(--mute)">avg</small></td><td class="n">${num(f.y[y],f.y[y]>=100?1:3)}</td></tr>`).join('')}${L?`<tr><td>${esc(fmt(L[1]))} <small style="color:var(--mute)">latest</small></td><td class="n">${num(L[0],L[0]>=100?1:3)}</td></tr>`:''}</tbody></table></div></div>`;
+ h+=`<p class="src">Yearly averages 2018–2024: ${src('CIA World Factbook',FB)}. Latest: ${L?esc(L[2])+(L[2].startsWith('ECB')?' ('+src('ecb.europa.eu','https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html')+')':''):'not available'}.${f.note?' '+esc(f.note):''}</p></div>`;
  return h}
 /* ---------- location and geography (CIA World Factbook; map: Natural Earth via world-atlas) ---------- */
 const WM=JSON.parse(document.getElementById('w').textContent),GX=JSON.parse(document.getElementById('g').textContent),GEO=GX.geo,MAPN=GX.mapname,SHAPES={};
@@ -214,14 +227,17 @@ function geography(name,c){const g=GEO[name];if(!g)return'';
  const nb=g.b.length?`<ul class="nbl">${g.b.map(x=>`<li>${C[x[0]]?`<button type="button" data-c="${esc(x[0])}">${esc(x[0])}</button>`:esc(x[0])}<small>${esc(x[1])} km</small></li>`).join('')}</ul>`
   :`<p class="ptxt">No land borders. Nearest countries by sea:</p><ul class="nbl" style="margin-top:6px">${g.s.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
  const ports=g.p?`<p class="ptxt">${esc(g.p)}</p>`:lock?`<p class="ptxt">Landlocked, so there is no seaport.${c.port?` Main trade gateways: ${esc(c.port)}.`:''}</p>`:`<p class="ptxt">${esc(c.port||'Not listed')}</p>`;
- return `<section class="geo" aria-label="Location and geography"><div class="mapbox">${mapSVG(name,g)}<div class="maplg"><span style="--c:var(--acc)">${esc(name)}</span><span style="--c:var(--nb)">${g.b.length?'Bordering countries':'Nearest countries'}</span><span style="--c:#e0a100">Capital</span></div></div>
- <div class="panel gl"><h3>Location and people</h3>
- <div class="gfacts"><div><span>Population</span><b>${c.pop?pop(c.pop):'–'}</b><small>2025</small></div><div><span>Population density</span><b>${dens?num(dens,dens<10?1:0):'–'}</b><small>people per km²</small></div><div><span>Area</span><b>${g.a?num(g.a):'–'}</b><small>km²</small></div><div><span>Urban population</span><b>${g.u?esc(g.u.split('%')[0])+'%':'–'}</b><small>${g.u?esc((g.u.match(/\((\d{4})\)/)||['',''])[1]):''}</small></div></div>
- <h4>${g.b.length?`Neighbouring countries (${g.b.length})`:'Neighbouring countries'}</h4>${nb}
- <h4>${lock?'Ports':'Key ports'}${g.cl?` <small style="font-weight:400;color:var(--mute)">· coastline ${esc(g.cl.replace(/ \(landlocked\)/,''))}</small>`:''}</h4>${ports}
- <h4>Major cities</h4><ul class="cities">${(g.ci||[]).map(x=>`<li><b>${esc(x[0])}${x[2]?' <small>(capital)</small>':''}</b><small>${cityPop(x[1])}</small></li>`).join('')}</ul>
- <h4>Regions</h4><p class="ptxt">${esc(g.ad.replace(/\*/g,''))}</p>
- <p class="src">Area, borders, ports, cities, regions and urban share: ${src('CIA World Factbook',FB)}. Density is the 2025 population divided by total area. Map outlines: Natural Earth.</p></div></section>`}
+ const left=`<div class="panel mapbox"><h3>Location</h3>${mapSVG(name,g)}<div class="maplg"><span style="--c:var(--acc)">${esc(name)}</span><span style="--c:var(--nb)">${g.b.length?'Bordering countries':'Nearest countries'}</span><span style="--c:#e0a100">Capital</span></div>
+  <h4 class="sub">Major cities</h4><ul class="cities">${(g.ci||[]).map(x=>`<li><b>${esc(x[0])}${x[2]?' <small>(capital)</small>':''}</b><small>${cityPop(x[1])}</small></li>`).join('')}</ul>
+  <h4 class="sub">Regions</h4><p class="ptxt">${esc(g.ad.replace(/\*/g,''))}</p></div>`;
+ const right=`<div class="panel gl"><h3>People and borders</h3>
+  <div class="gfacts"><div><span>Capital</span><b>${esc(cityName(g)||c.capital)}</b><small>${(()=>{const x=(g.ci||[]).find(y=>y[2]);return x?cityPop(x[1])+' people':''})()}</small></div><div><span>Population density</span><b>${dens?num(dens,dens<10?1:0):'–'}</b><small>people per km²</small></div><div><span>Area</span><b>${g.a?num(g.a):'–'}</b><small>km²</small></div><div><span>Urban population</span><b>${g.u?esc(g.u.split('%')[0])+'%':'–'}</b><small>${g.u?esc((g.u.match(/\((\d{4})\)/)||['',''])[1]):''}</small></div></div>
+  <h4 class="sub">${g.b.length?`Neighbouring countries (${g.b.length})`:'Neighbouring countries'}</h4>${nb}
+  <h4 class="sub">${lock?'Ports':'Key ports'}${g.cl?` <small style="font-weight:400;color:var(--mute)">· coastline ${esc(g.cl.replace(/ \(landlocked\)/,''))}</small>`:''}</h4>${ports}
+  ${!lock&&c.port?`<h4 class="sub">Main trade gateways</h4><p class="ptxt">${esc(c.port)}</p>`:''}
+  <h4 class="sub">Languages</h4><p class="ptxt">${esc(c.languages)}</p>
+  <p class="src">Area, borders, ports, cities, regions and urban share: ${src('CIA World Factbook',FB)}. Density is the 2025 population divided by total area. Map outlines: Natural Earth.</p></div>`;
+ return `<div class="row geo">${left}${right}</div>`}
 document.addEventListener('click',e=>{const b=e.target.closest('.nbl button[data-c]');if(b)open(b.dataset.c)});
 /* ---------- profile ---------- */
 const fig=(label,value,note,cls)=>value==null?`<div class="na ${cls||''}"><span>${label}</span><b>Not loaded</b><small>${note||''}</small></div>`:`<div class="${cls||''}"><span>${label}</span><b>${value}</b><small>${note||''}</small></div>`;
@@ -230,14 +246,17 @@ function open(n){if(!C[n])return;CUR=n;if(VIEW!=='p')view('p');
  const cur=$('list').querySelector(`button[aria-current="true"]`);if(cur)cur.scrollIntoView({block:'nearest'});
  try{history.replaceState(null,'','#'+encodeURIComponent(n))}catch(e){}
  show(n);$('main').scrollTop=0}
-function show(n){const c=C[n],t=c.tw,te=src('Trading Economics',c.te);
+function show(n){const c=C[n],t=c.tw,te=src('Trading Economics',c.te),g=GEO[n];
  const pc=c.pc?+c.pc:(c.gdp&&c.pop?c.gdp*1000/c.pop:null),inf=other(c,'Inflation (y/y)'),rate=other(c,'Policy interest rate');
  const fy=t&&/^(FY)?\d{4}/.test(t.period),per=t&&fy&&c.pop?t.units/(c.pop*1e6)*1000:null;
+ const SECS=[['s-over','Overview'],['s-2w','Two-wheelers and industry'],['s-eco','Economy and currency'],['s-geo','Geography and people']];
+ // header: name, basic facts, leaders, and a section menu
  let h=`<div class="ph"><h2>${esc(n)}</h2><span class="tag">${esc(c.region)}</span></div>
- <p class="facts"><span><em>Capital</em> ${esc(c.capital)}</span><span><em>Currency</em> ${esc(c.currency)}</span><span><em>Drives on the</em> ${esc(String(c.drive).toLowerCase())}</span></p>`;
- h+=`<p class="leaders">${(c.lead||[]).map(x=>`<span><em>${esc(x[0])}</em>${esc(x[1])}</span>`).join('')}</p>`;
- // key figures: what a reader needs first, in one band
- h+=`<section class="band" aria-label="Key figures">`+
+ <p class="facts"><span><em>Capital</em> ${esc(c.capital)}</span><span><em>Currency</em> ${esc(c.currency)}</span><span><em>Drives on the</em> ${esc(String(c.drive).toLowerCase())}</span></p>
+ <p class="leaders">${(c.lead||[]).map(x=>`<span><em>${esc(x[0])}</em>${esc(x[1])}</span>`).join('')}</p>
+ <nav class="secnav" aria-label="Sections of this profile">${SECS.map((x,i)=>`<button type="button" data-s="${x[0]}"${i?'':' aria-current="true"'}>${esc(x[1])}</button>`).join('')}</nav>`;
+ // 1. overview: the key figures
+ h+=`<section class="sec" id="s-over"><h3 class="st">Overview</h3><div class="band" role="group" aria-label="Key figures">`+
   fig('Population',c.pop?pop(c.pop):null,'2025')+
   fig('GDP (nominal)',c.gdp?money(c.gdp):null,c.imf?'2026 projection':esc(c.yr))+
   fig('GDP per person',pc?(c.pc?'':'~')+'US$'+num(pc,0):null,c.imf?'2026 projection':esc(c.yr))+
@@ -246,26 +265,31 @@ function show(n){const c=C[n],t=c.tw,te=src('Trading Economics',c.te);
   fig('Policy interest rate',rate?num(rate[1])+'%':null,rate?'as of '+esc(fmt(rate[3])):'')+
   fig('Two-wheeler market',t?(t.estimate?'~':'')+num(t.units)+' units':null,t?esc(t.period):'no verified annual figure yet','tw')+
   fig('New two-wheelers per 1,000 people',per?'~'+num(per,1):null,per?'sold per year':'','tw')+
- `</section>`;
- h+=geography(n,c);
- // left column: two-wheeler market + key industries
- let L=`<section class="panel"><h3>Two-wheeler market</h3>`;
- if(t){L+=`<div class="trio"><div><span>Annual market</span><b>${t.estimate?'~':''}${num(t.units)}</b><small>${esc(t.period)}</small></div>${fy?`<div><span>Average per month</span><b>~${num(Math.round(t.units/12))}</b><small>annual figure ÷ 12</small></div>`:''}${per?`<div><span>Per 1,000 people</span><b>~${num(per,1)}</b><small>new units per year</small></div>`:''}</div>
+ `</div></section>`;
+ // 2. two-wheeler market and industry
+ let W2=`<div class="panel"><h3>Two-wheeler market</h3>`;
+ if(t){W2+=`<div class="trio"><div><span>Annual market</span><b>${t.estimate?'~':''}${num(t.units)}</b><small>${esc(t.period)}</small></div>${fy?`<div><span>Average per month</span><b>~${num(Math.round(t.units/12))}</b><small>annual figure ÷ 12</small></div>`:''}${per?`<div><span>Per 1,000 people</span><b>~${num(per,1)}</b><small>new units per year</small></div>`:''}</div>
   <dl><dt>What was counted</dt><dd>${esc(t.basis)}</dd><dt>Source</dt><dd>${src(t.source,t.url)}</dd></dl>`;
-  if(c.split){const s=c.split;L+=`<h3 style="margin:16px 0 8px;font-size:14px">Motorcycles and scooters</h3>`+s.rows.map(r=>`<div class="splitrow"><span>${esc(r[0])}</span><div class="track"><div class="fill" style="width:${r[1]}%"></div></div><b>${num(r[1])}%</b></div>`).join('')+`<p class="src">${esc(s.note)}. Source: ${src(s.source,s.url)}.</p>`}
-  else L+=`<p class="src">The source does not split this total into motorcycles and scooters.</p>`}
- else L+=`<p class="empty">No verified annual two-wheeler sales or registration figure is loaded for ${esc(n)} yet.</p>`;
- L+=`</section>`+industries(c);
- // right column: economy table + country facts
+  if(c.split){const s=c.split;W2+=`<h4 class="sub">Motorcycles and scooters</h4>`+s.rows.map(r=>`<div class="splitrow"><span>${esc(r[0])}</span><div class="track"><div class="fill" style="width:${r[1]}%"></div></div><b>${num(r[1])}%</b></div>`).join('')+`<p class="src">${esc(s.note)}. Source: ${src(s.source,s.url)}.</p>`}
+  else W2+=`<p class="src">The source does not split this total into motorcycles and scooters.</p>`}
+ else W2+=`<p class="empty">No verified annual two-wheeler sales or registration figure is published for ${esc(n)} yet.</p>`;
+ W2+=`</div>`;
+ h+=`<section class="sec" id="s-2w"><h3 class="st">Two-wheelers and industry</h3><div class="row">${W2}${industries(c)}</div></section>`;
+ // 3. economy and currency
  const rows=[];if(c.ppp)rows.push(['GDP per person, PPP','US$'+num(c.ppp,0),'',c.yr]);
  (c.other||[]).forEach(o=>rows.push([o[0].replace(' (latest period)',''),num(o[1]),o[2],fmt(o[3])]));
- let R=`<section class="panel"><h3>Economy and money</h3>`+(rows.length?`<table><thead><tr><th>Measure</th><th style="text-align:right">Latest</th><th>Data to</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(r[0])}</td><td class="n">${esc(r[1])}${r[2]?` <small>${esc(r[2])}</small>`:''}</td><td class="d">${esc(r[3])}</td></tr>`).join('')}</tbody></table>`:`<p class="empty">No further economic figures are loaded for ${esc(n)}.</p>`)+
-  `<p class="src">${c.imf?'GDP: IMF World Economic Outlook, October 2026, via '+src('StatisticsTimes','https://www.statisticstimes.com/m/economy/projected-world-gdp-capita-ranking.php')+'. Other figures: ':'Source: World Bank, national statistics offices and central banks via '}${te}, read ${esc(fmt(D.built))}. Forecasts are in the Macroeconomic Outlook tab.</p></section>`;
- R+=`<section class="panel"><h3>Country facts</h3><dl><dt>Capital</dt><dd>${esc(c.capital)}</dd><dt>Population</dt><dd>${c.pop?pop(c.pop)+' (2025)':'Not available'}</dd><dt>Currency</dt><dd>${esc(c.currency)}</dd><dt>Languages</dt><dd>${esc(c.languages)}</dd><dt>Driving side</dt><dd>${esc(c.drive)}</dd><dt>Main ports and gateways</dt><dd>${esc(c.port)}</dd></dl></section>`;
- h+=`<div class="cols"><div>${L}</div><div>${R}</div></div>`;
- h+=currency(c);
- h+=`<details><summary>How these figures are worked out</summary><p>~ marks a computed or estimated figure. GDP per person is GDP divided by population unless a published figure is available. The average per month is the annual two-wheeler figure divided by 12. Penetration is new two-wheelers sold per 1,000 people in a year; the number in use per 1,000 people needs a registered-fleet figure, which is not loaded. Population comes from national statistics via Trading Economics; other facts are standard reference information. Area, borders, ports, cities and regions come from the CIA World Factbook, and map outlines from Natural Earth. Heads of state and government are as listed by Wikipedia's List of current heads of state and government, read 25-11-2026. Industries, GDP by sector and yearly exchange rates come from the CIA World Factbook; the latest exchange rate is from Trading Economics or the ECB's euro reference rates (24-11-2026).</p></details>`;
- $('out').innerHTML=h}
+ const E=`<div class="panel"><h3>Economy and money</h3>`+(rows.length?`<table><thead><tr><th>Measure</th><th style="text-align:right">Latest</th><th>Data to</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(r[0])}</td><td class="n">${esc(r[1])}${r[2]?` <small>${esc(r[2])}</small>`:''}</td><td class="d">${esc(r[3])}</td></tr>`).join('')}</tbody></table>`:`<p class="empty">No further economic figures are loaded for ${esc(n)}.</p>`)+
+  `<p class="src">${c.imf?'GDP: IMF World Economic Outlook, October 2026, via '+src('StatisticsTimes','https://www.statisticstimes.com/m/economy/projected-world-gdp-capita-ranking.php')+'. Other figures: ':'Source: World Bank, national statistics offices and central banks via '}${te}, read ${esc(fmt(D.built))}. Forecasts are in the Macroeconomic Outlook tab.</p></div>`;
+ h+=`<section class="sec" id="s-eco"><h3 class="st">Economy and currency</h3><div class="row">${E}${currency(c)}</div></section>`;
+ // 4. geography and people
+ h+=`<section class="sec" id="s-geo"><h3 class="st">Geography and people</h3>${geography(n,c)}</section>`;
+ h+=`<details><summary>How these figures are worked out</summary><p>~ marks a computed or estimated figure. GDP per person is GDP divided by population unless a published figure is available. The average per month is the annual two-wheeler figure divided by 12. Penetration is new two-wheelers sold per 1,000 people in a year; the number in use per 1,000 people needs a registered-fleet figure, which is not loaded. Population comes from national statistics via Trading Economics. Area, borders, ports, cities, regions, industries, GDP by sector and yearly exchange rates come from the CIA World Factbook, and map outlines from Natural Earth. The latest exchange rate is from Trading Economics or the ECB's euro reference rates (24-11-2026). Heads of state and government are as listed by Wikipedia's List of current heads of state and government, read 25-11-2026.</p></details>`;
+ $('out').innerHTML=h;secSpy()}
+// Section menu: jump to a section and keep the current one highlighted while scrolling
+function secSpy(){const nav=document.querySelector('.secnav');if(!nav)return;const btns=[...nav.querySelectorAll('button')];
+ const mark=id=>btns.forEach(b=>b.setAttribute('aria-current',b.dataset.s===id));
+ nav.onclick=e=>{const b=e.target.closest('button[data-s]');if(!b)return;const el=document.getElementById(b.dataset.s),M=$('main');M.scrollTo({top:M.scrollTop+el.getBoundingClientRect().top-M.getBoundingClientRect().top-nav.offsetHeight-6,behavior:'smooth'});mark(b.dataset.s)};
+ $('main').onscroll=()=>{const top=$('main').getBoundingClientRect().top+nav.offsetHeight+30;let cur=btns[0].dataset.s;btns.forEach(b=>{const el=document.getElementById(b.dataset.s);if(el&&el.getBoundingClientRect().top<=top)cur=b.dataset.s});const M=$('main');if(M.scrollTop+M.clientHeight>=M.scrollHeight-4)cur=btns[btns.length-1].dataset.s;mark(cur);const a=nav.querySelector('[aria-current="true"]');if(a)nav.scrollLeft=Math.max(0,a.offsetLeft-20)}}
 
 /* ---------- compare table and Excel download ---------- */
 // Motorcycle and scooter units are the published shares applied to the annual total, so they are estimates (~).
