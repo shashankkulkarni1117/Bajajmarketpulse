@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<!doctype html><html lang="en"><head><style>*{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif!important}</style><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
 <title>Country Profile</title>
 <style>
 :root{--bg:#f5f6f8;--card:#fff;--ink:#14213a;--ink2:#2b3448;--mute:#5b6578;--line:#dde1e8;--acc:#1d4fd8;--accbg:#e8eefc;--band:#14213a;--bandink:#fff;--bandmute:#aebbd3;--bandline:#2a3a5c;--hl:#fff4d6;--hlb:#e0a100;--sea:#eaf1fb;--land:#dfe3ea;--nb:#c7d5f5;--mapline:#ffffff}
@@ -258,14 +258,14 @@ function open(n){if(!C[n])return;CUR=n;if(VIEW!=='p')view('p');
  show(n);$('main').scrollTop=0}
 function show(n){const c=C[n],te=src('Trading Economics',c.te),g=GEO[n];
  const pc=c.pc?+c.pc:(c.gdp&&c.pop?c.gdp*1000/c.pop:null),inf=other(c,'Inflation (y/y)'),rate=other(c,'Policy interest rate');
- const SECS=[['s-over','Overview'],['s-ind','Industry and key regions'],['s-eco','Economy and currency'],['s-geo','Geography and people']];
+ const SECS=[['s-over','Country profile'],['s-geo','Geography and people'],['s-ind','Industry and key regions'],['s-eco','Economy and currency']];
  // header: name, basic facts, leaders, and a section menu
  let h=`<div class="ph"><h2>${esc(n)}</h2><span class="tag">${esc(c.region)}</span></div>
  <p class="facts"><span><em>Capital</em> ${esc(c.capital)}</span><span><em>Currency</em> ${esc(c.currency)}</span><span><em>Drives on the</em> ${esc(String(c.drive).toLowerCase())}</span></p>
  <p class="leaders">${(c.lead||[]).map(x=>`<span><em>${esc(x[0])}</em>${esc(x[1])}</span>`).join('')}</p>
  <nav class="secnav" aria-label="Sections of this profile">${SECS.map((x,i)=>`<button type="button" data-s="${x[0]}"${i?'':' aria-current="true"'}>${esc(x[1])}</button>`).join('')}</nav>`;
  // 1. overview: the key figures
- h+=`<section class="sec" id="s-over"><h3 class="st">Overview</h3><div class="band" role="group" aria-label="Key figures">`+
+ h+=`<section class="sec" id="s-over"><h3 class="st">Country profile</h3><div class="band" role="group" aria-label="Key figures">`+
   fig('Population',c.pop?pop(c.pop):null,'2025')+
   fig('GDP (nominal)',c.gdp?money(c.gdp):null,c.imf?'2026 projection':esc(c.yr))+
   fig('GDP per person',pc?(c.pc?'':'~')+'US$'+num(pc,0):null,c.imf?'2026 projection':esc(c.yr))+
@@ -273,16 +273,16 @@ function show(n){const c=C[n],te=src('Trading Economics',c.te),g=GEO[n];
   fig('Inflation',inf?num(inf[1])+'%':null,inf?'year on year, to '+esc(fmt(inf[3])):'')+
   fig('Policy interest rate',rate?num(rate[1])+'%':null,rate?'as of '+esc(fmt(rate[3])):'')+
  `</div></section>`;
- // 2. industry and key regions
+ // 2. geography and people
+ h+=`<section class="sec" id="s-geo"><h3 class="st">Geography and people</h3>${geography(n,c)}</section>`;
+ // 3. industry and key regions
  h+=`<section class="sec" id="s-ind"><h3 class="st">Industry and key regions</h3><div class="row">${industries(c)}${keyRegions(n)}</div></section>`;
- // 3. economy and currency
+ // 4. economy and currency
  const rows=[];if(c.ppp)rows.push(['GDP per person, PPP','US$'+num(c.ppp,0),'',c.yr]);
  (c.other||[]).forEach(o=>rows.push([o[0].replace(' (latest period)',''),num(o[1]),o[2],fmt(o[3])]));
  const E=`<div class="panel"><h3>Economy and money</h3>`+(rows.length?`<table><thead><tr><th>Measure</th><th style="text-align:right">Latest</th><th>Data to</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(r[0])}</td><td class="n">${esc(r[1])}${r[2]?` <small>${esc(r[2])}</small>`:''}</td><td class="d">${esc(r[3])}</td></tr>`).join('')}</tbody></table>`:`<p class="empty">No further economic figures are loaded for ${esc(n)}.</p>`)+
   `<p class="src">${c.imf?'GDP: IMF World Economic Outlook, October 2026, via '+src('StatisticsTimes','https://www.statisticstimes.com/m/economy/projected-world-gdp-capita-ranking.php')+'. Other figures: ':'Source: World Bank, national statistics offices and central banks via '}${te}, read ${esc(fmt(D.built))}. Forecasts are in the Macroeconomic Outlook tab.</p></div>`;
  h+=`<section class="sec" id="s-eco"><h3 class="st">Economy and currency</h3><div class="row">${E}${currency(c)}</div></section>`;
- // 4. geography and people
- h+=`<section class="sec" id="s-geo"><h3 class="st">Geography and people</h3>${geography(n,c)}</section>`;
  h+=`<details><summary>How these figures are worked out</summary><p>~ marks a computed or estimated figure. GDP per person is GDP divided by population unless a published figure is available. Population comes from national statistics via Trading Economics. Area, borders, ports, cities, key regions, industries, GDP by sector and yearly exchange rates come from the CIA World Factbook, and map outlines from Natural Earth. The latest exchange rate is from Trading Economics or the ECB's euro reference rates (24-11-2026). Heads of state and government are as listed by Wikipedia's List of current heads of state and government, read 25-11-2026.</p></details>`;
  $('out').innerHTML=h;secSpy()}
 // Section menu: jump to a section and keep the current one highlighted while scrolling
