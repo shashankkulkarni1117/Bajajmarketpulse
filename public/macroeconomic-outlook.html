@@ -145,6 +145,16 @@ table.ft{font-size:14px}.ft th{font-size:11px;letter-spacing:.05em}.ft .fc{color
 .rc-none{font-size:12px;color:var(--muted)}
 @media(max-width:700px){.rc-reg{flex-basis:100%}}
 @media print{.rc{display:none!important}}
+.rep-intro h2{margin:6px 0 4px;font-size:20px}.rep-intro p{margin:0 0 6px;color:#5b6578;font-size:14px}
+.rep-reg h3{font-size:14px;margin:18px 0 8px;color:#14213a;border-left:4px solid #1d4fd8;padding-left:8px}
+.rep-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+a.rep{display:flex;gap:10px;align-items:center;padding:10px 12px;border:1px solid #dde1e8;border-radius:8px;background:#fff;color:#14213a;text-decoration:none;transition:border-color .15s,box-shadow .15s}
+a.rep:hover{border-color:#1d4fd8;box-shadow:0 4px 12px rgba(20,33,58,.1)}
+a.rep b{display:block;font-size:14px}a.rep small{display:block;font-size:12px;color:#5b6578}
+.rep-ic{flex:none;width:38px;height:38px;border-radius:6px;background:#fde8e4;color:#b3261e;font:700 11px/38px system-ui,sans-serif;text-align:center}
+a.rep.missing{opacity:.55}a.rep.missing small::after{content:" · not uploaded yet"}
+.rep-note{font-size:12px;color:#5b6578;margin:18px 0 8px}
+@media (prefers-color-scheme:dark){a.rep{background:#171e2d;border-color:#2a3346;color:#e8ecf4}.rep-reg h3{color:#e8ecf4}}
 </style>
 </head>
 <body>
@@ -285,15 +295,28 @@ function renderS2Over(){const reg=DATA.s2.regions.find(r=>r.name===st.region);co
  ${card('Regional News &amp; IMF Readout',newsList(news))}${foot()}`;}
 function foot(){return `<div class="foot">Section 1: Economist Intelligence Unit One-click country reports (November 2026 folder, 30 countries). Section 2: IMF World Economic Outlook database, October 2026, with news from the IMF and named news organisations (links on each item). Figures for 2026–27 are forecasts.</div>`;}
 
+/* ---------- EIU reports: the PDFs in the site's downloads/eiu-reports folder ---------- */
+const SECS=[['s1','EIU country outlook'],['s2','IMF data &amp; news'],['rep','EIU reports']];
+const DL=(/^https?:$/.test(location.protocol)?'':'https://bajajmarketpulse.netlify.app/')+'downloads/eiu-reports/';
+function renderReports(){
+ $('secnav').innerHTML=SECS.map(x=>`<button role="tab" aria-selected="${st.sec===x[0]}" onclick="go('${x[0]}',${x[0]==='rep'?'null':'st.region'},null)">${x[1]}</button>`).join('');
+ $('fbar').hidden=true;$('s1nav').hidden=true;
+ const S=DATA.s1;let h=`<div class="rep-intro"><h2>EIU country reports</h2><p>The latest Economist Intelligence Unit One-click report for each of the ${Object.keys(S.c).length} countries in the EIU country outlook. Click a country to open its PDF.</p></div>`;
+ S.regions.filter(r=>r.list.length).forEach(r=>{h+=`<section class="rep-reg"><h3>${esc(r.name)}</h3><div class="rep-grid">${r.list.map(n=>`<a class="rep" data-f="${esc(n)}" href="${DL+encodeURIComponent(n)}.pdf" target="_blank" rel="noopener"><span class="rep-ic" aria-hidden="true">PDF</span><span><b>${esc(n)}</b><small>Report of ${esc(S.c[n].rdate||'')}</small></span></a>`).join('')}</div></section>`});
+ h+=`<p class="rep-note">To add or replace reports, upload the PDFs to the GitHub folder <b>downloads/eiu-reports</b>, named by country exactly as above (for example <b>Saudi Arabia.pdf</b>).</p>`;
+ $('main').innerHTML=h;
+ // mark reports that are not uploaded yet (only possible on the website itself)
+ if(/^https?:$/.test(location.protocol))document.querySelectorAll('a.rep').forEach(a=>fetch(a.href,{method:'HEAD'}).then(r=>{if(!r.ok)a.classList.add('missing')}).catch(()=>{}));
+}
 /* ---------- navigation ---------- */
 function go(sec,region,country){if(sec)st.sec=sec;if(region){st.region=region;st.country=null;}if(country!==undefined&&country!==null)st.country=country;else if(region||sec)st.country=country||null;render();window.scrollTo({top:0});}
-function render(){const S=DATA[st.sec];const reg=S.regions.find(r=>r.name===st.region)||S.regions[0];st.region=reg.name;
+function render(){if(st.sec==='rep'){renderReports();return}const S=DATA[st.sec];const reg=S.regions.find(r=>r.name===st.region)||S.regions[0];st.region=reg.name;
  if(st.sec==='s1'){if(!reg.list.length){const r1=S.regions.find(r=>r.list.length);st.region=r1.name;st.country=r1.list[0];return render();}if(!st.country||!reg.list.includes(st.country))st.country=reg.list[0];}
  else if(st.country&&!reg.list.includes(st.country))st.country=null;
  $('fbar').hidden=st.sec==='s1';$('s1nav').hidden=st.sec!=='s1';
  if(st.sec==='s1')$('s1nav').innerHTML=S.regions.filter(r=>r.list.length).map(r=>`<div class="rc-row"><span class="rc-reg">${esc(r.name)}</span>${r.list.length?r.list.map(n=>`<button type="button" class="${n===st.country?'sel':''}" onclick="st.region=this.dataset.r;go(null,null,this.dataset.c)" data-r="${esc(r.name)}" data-c="${esc(n)}">${esc(n)}</button>`).join(''):'<span class="rc-none">No EIU report this month. See the IMF data &amp; news tab.</span>'}</div>`).join('');
  const nm=id=>st.sec==='s1'?id:S.c[id].name;
- $('secnav').innerHTML=[['s1','EIU country outlook'],['s2','IMF data &amp; news']].map(x=>`<button role="tab" aria-selected="${st.sec===x[0]}" onclick="go('${x[0]}',st.region,null)">${x[1]}</button>`).join('');
+ $('secnav').innerHTML=SECS.map(x=>`<button role="tab" aria-selected="${st.sec===x[0]}" onclick="go('${x[0]}',st.region,null)">${x[1]}</button>`).join('');
  $('fRegion').innerHTML=S.regions.map(r=>`<option value="${esc(r.name)}"${r.name===st.region?' selected':''}>${esc(r.name)} (${r.list.length})</option>`).join('');
  $('fCountry').innerHTML=`<option value="">${st.sec==='s1'?'All countries (snapshot)':'All countries (region overview)'}</option>`+reg.list.map(id=>`<option value="${id}"${st.country===id?' selected':''}>${esc(nm(id))}</option>`).join('');
  $('fState').textContent=(st.sec==='s1'?'Section 1 · 30 countries with EIU reports':'Section 2 · 64 other countries, IMF WEO October 2026');
