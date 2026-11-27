@@ -10,6 +10,7 @@ Outputs (all in public/):
   news.json                raw data (for anyone who wants to reuse it)
 No third-party packages needed - plain Python 3.8+.
 """
+import re
 import json, html, os, shutil
 from datetime import date, datetime, timedelta, timezone
 
@@ -27,6 +28,9 @@ LABELS = {"Two-Wheeler Sales": "Two-Wheeler Sales & Registrations", "New Model":
           "Import Duty": "Import Duty & Trade", "Disasters": "Wars, Strikes & Disasters",
           "Commodities": "Commodities (mining, oil, crops)"}
 MARKETS = os.path.join(ROOT, "data", "markets.json")
+
+
+SITE_FONT = '<style>*{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif!important}</style>'
 
 
 def label(c):
@@ -135,7 +139,11 @@ def main():
     pages = os.path.join(ROOT, "pages")
     for f in sorted(os.listdir(pages)) if os.path.isdir(pages) else []:
         if f.endswith(".html"):
-            shutil.copy(os.path.join(pages, f), os.path.join(OUT, f))
+            # Give every tab the site font from the first paint, so pages that use other fonts
+            # (such as Competition Model Launch) do not visibly switch fonts after loading.
+            html = open(os.path.join(pages, f), encoding="utf-8").read()
+            html = re.sub(r"(<head[^>]*>)", lambda m: m.group(1) + SITE_FONT, html, count=1, flags=re.I)
+            open(os.path.join(OUT, f), "w", encoding="utf-8").write(html)
     json.dump(news, open(os.path.join(OUT, "news.json"), "w", encoding="utf-8"), ensure_ascii=False)
     # Files to download from the site (Excel sheets, EIU report PDFs): copied as they are from downloads/
     dl = os.path.join(ROOT, "downloads")
