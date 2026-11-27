@@ -137,6 +137,10 @@ def main():
         if f.endswith(".html"):
             shutil.copy(os.path.join(pages, f), os.path.join(OUT, f))
     json.dump(news, open(os.path.join(OUT, "news.json"), "w", encoding="utf-8"), ensure_ascii=False)
+    # Files to download from the site (Excel sheets, EIU report PDFs): copied as they are from downloads/
+    dl = os.path.join(ROOT, "downloads")
+    if os.path.isdir(dl):
+        shutil.copytree(dl, os.path.join(OUT, "downloads"), dirs_exist_ok=True)
     print(f"Built {len(news)} stories, {len(dates)} editions -> public/")
 
 
