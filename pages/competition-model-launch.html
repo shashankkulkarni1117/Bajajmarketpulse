@@ -531,9 +531,8 @@ table.spectable thead th.mh-label{vertical-align:bottom !important; padding-bott
 <div class="topbar">
   <div class="brandblock">
     <div>
-      <div class="eyebrow">Competitor Intelligence</div>
-      <h1>New Launch Models — Spec Tracker</h1>
-      <div class="sub">Country-wise view of newly launched competitor models &amp; key specifications</div>
+      <h1>Competition Model Launch</h1>
+      <div class="sub">New competitor models launched in Bajaj Auto's markets, with key specifications · FY27</div>
     </div>
   </div>
   <div class="topbar-right">
@@ -881,7 +880,7 @@ function buildPanel(country){
 
   const head = el('div','panel-head');
   head.appendChild(el('h2', null, country));
-  head.appendChild(el('span','count', models.length + ' launch records'));
+  head.appendChild(el('span','count', models.length + (models.length===1?' launch':' launches')));
   panel.appendChild(head);
   if(!models.length){ const empty=el('p','research-note'); empty.textContent='No verified launch record available for '+CURRENT_PERIOD+'. '+COUNTRY_AUDIT[country].note; panel.appendChild(empty); }
 
@@ -1128,5 +1127,66 @@ async function buildPptx(){
   renderCurrentPeriod();
 })();
 </script>
+
+<style id="site-format">
+/* ===== Bajaj Market Pulse shared format (matches News, Macroeconomic Outlook and Country Profile) ===== */
+:root{--bmp-bg:#f5f6f8;--bmp-surface:#fff;--bmp-border:#dde1e8;--bmp-line:#e8ebf0;--bmp-accent:#1d4fd8;--bmp-text:#14213a;--bmp-soft:#2b3448;--bmp-muted:#5b6578;--bmp-head:#14213a;--bmp-accbg:#e8eefc;
+ --font-display:"Segoe UI",system-ui,Arial,sans-serif;--font-body:"Segoe UI",system-ui,Arial,sans-serif;--font-mono:"Segoe UI",system-ui,Arial,sans-serif}
+html,body{background:var(--bmp-bg)!important;color:var(--bmp-text)!important}
+body{font:15px/1.45 "Segoe UI",system-ui,Arial,sans-serif!important}
+/* header band */
+.topbar{position:static!important;min-height:0!important;background:var(--bmp-head)!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;padding:18px max(16px,calc((100% - 1180px)/2 + 16px)) 16px!important;display:flex!important;align-items:flex-start!important;justify-content:space-between!important;gap:16px!important}
+.brandblock::before{display:none!important;content:none!important}
+.brandblock h1{font-family:inherit!important;font-size:22px!important;font-weight:700!important;letter-spacing:0!important;color:#fff!important;margin:0!important}
+.brandblock .sub{font-family:inherit!important;font-size:13px!important;letter-spacing:0!important;text-transform:none!important;color:#c9d3e6!important;margin:2px 0 0!important}
+.topbar-right{gap:12px!important;align-items:center!important}
+.updated{font-family:inherit!important;font-size:12px!important;letter-spacing:0!important;text-transform:none!important;color:#c9d3e6!important;margin:0!important}
+.btn-export{background:#fff!important;color:var(--bmp-text)!important;border:1px solid #fff!important;border-radius:6px!important;padding:7px 12px!important;font-size:13px!important;font-weight:600!important;letter-spacing:0!important;box-shadow:none!important}
+.btn-export:hover{background:#e8eefc!important;color:var(--bmp-text)!important}
+/* filter bar: one white card, like the other tabs */
+.periodbar{max-width:1180px!important;margin:14px auto 12px!important;background:var(--bmp-surface)!important;border:1px solid var(--bmp-border)!important;border-radius:8px!important;padding:8px 10px!important;gap:8px 14px!important;box-sizing:border-box}
+.period-filter{font-family:inherit!important;font-size:13px!important;font-weight:700!important;letter-spacing:0!important;text-transform:none!important;color:var(--bmp-muted)!important;gap:6px!important}
+.period-filter select{min-width:0!important;padding:7px 9px!important;border:1px solid var(--bmp-border)!important;border-radius:6px!important;background:#fff!important;color:var(--bmp-text)!important;font-family:inherit!important;font-size:14px!important;font-weight:400!important}
+.period-filter select:focus{outline:2px solid var(--bmp-accent)!important;outline-offset:1px!important}
+#clearFilters{background:transparent!important;color:var(--bmp-accent)!important;border:0!important;padding:4px 2px!important;font-size:13px!important;font-weight:400!important;text-decoration:underline;box-shadow:none!important}
+.period-summary{font-family:inherit!important;font-size:12px!important;letter-spacing:0!important;color:var(--bmp-muted)!important}
+/* country selector: region rows with chips, like Macroeconomic Outlook */
+.tabwrap,#tabwrap{max-width:1180px!important;margin:0 auto 12px!important;background:var(--bmp-surface)!important;border:1px solid var(--bmp-border)!important;border-radius:8px!important;padding:6px 10px!important;gap:0!important;box-sizing:border-box}
+#tabwrap .regiongroup{align-items:center!important;gap:8px!important;padding:5px 0!important;border-bottom:1px solid var(--bmp-line)}
+#tabwrap .regiongroup:last-child{border-bottom:0}
+#tabwrap .region-label{flex:0 0 130px!important;padding:0!important;font-family:inherit!important;font-size:13px!important;font-weight:700!important;letter-spacing:0!important;text-transform:none!important;color:var(--bmp-soft)!important}
+#tabwrap .tabs{gap:8px!important}
+.tab{background:#fff!important;color:var(--bmp-text)!important;border:1px solid var(--bmp-border)!important;border-radius:14px!important;padding:3px 11px!important;font-family:inherit!important;font-size:13px!important;font-weight:400!important;letter-spacing:0!important;text-transform:none!important;box-shadow:none!important}
+.tab .brandtag{display:inline!important;font-size:12px!important;color:var(--bmp-muted)!important;margin:0 0 0 6px!important}
+.tab .brandtag::before{content:"· "}
+.tab:hover{border-color:var(--bmp-accent)!important;background:#fff!important;color:var(--bmp-text)!important}
+.tab.active{background:var(--bmp-accent)!important;border-color:var(--bmp-accent)!important;color:#fff!important;font-weight:600!important}
+.tab.active .brandtag{color:#dbe5ff!important}
+/* content */
+main{max-width:1180px!important;padding:0 0 40px!important;margin:0 auto!important}
+.panel-head{background:var(--bmp-surface)!important;border:1px solid var(--bmp-border)!important;border-left:4px solid var(--bmp-accent)!important;border-radius:8px!important;box-shadow:none!important;padding:12px 14px!important;margin-bottom:12px!important}
+.panel-head h2{font-family:inherit!important;font-size:22px!important;font-weight:700!important;color:var(--bmp-text)!important}
+.panel-head .count{font-family:inherit!important;font-size:12px!important;background:var(--bmp-accbg)!important;color:var(--bmp-accent)!important;border:0!important;border-radius:999px!important;padding:3px 10px!important}
+.type-group-title{font-family:inherit!important;font-size:14px!important;letter-spacing:.04em!important;color:var(--bmp-soft)!important}
+.type-group-count{font-family:inherit!important;border-radius:999px!important}
+.spectable-wrap{background:var(--bmp-surface)!important;border:1px solid var(--bmp-border)!important;border-radius:8px!important;box-shadow:none!important}
+table.spectable{font-size:14px!important}
+table.spectable thead th{background:#fff!important;color:var(--bmp-text)!important;border-bottom:2px solid var(--bmp-accent)!important}
+table.spectable thead th:first-child,table.spectable thead th.mh-label{font-family:inherit!important;font-size:11px!important;font-weight:700!important;letter-spacing:.05em!important;color:var(--bmp-muted)!important}
+.mh-brand{font-family:inherit!important;font-size:11px!important;letter-spacing:.05em!important;color:var(--bmp-accent)!important}
+.mh-photo{background:#fff!important;border:1px solid var(--bmp-line)!important;border-radius:8px!important}
+.mh-name{font-family:inherit!important;font-size:16px!important;font-weight:700!important;color:var(--bmp-text)!important}
+.launch-badge,.mh .launch-badge{font-family:inherit!important;font-size:12px!important;font-weight:600!important;color:#1c7a46!important;background:#e3f3e9!important;border:0!important}
+table.spectable tbody th{background:var(--bmp-bg)!important;color:var(--bmp-soft)!important;font-weight:600!important;font-size:13px!important;border-right:1px solid var(--bmp-line)!important;border-bottom:1px solid var(--bmp-line)!important}
+table.spectable td{background:#fff!important;color:var(--bmp-text)!important;border-bottom:1px solid var(--bmp-line)!important}
+table.spectable tbody tr:nth-child(even) td{background:#fff!important}
+table.spectable tbody tr:hover td{background:var(--bmp-accbg)!important}
+table.spectable tbody tr.spec-section th{background:#eef1f6!important;color:var(--bmp-soft)!important;font-family:inherit!important;font-size:12px!important;font-weight:700!important;letter-spacing:.05em!important;border-top:1px solid var(--bmp-border)!important;border-bottom:1px solid var(--bmp-border)!important}
+.research-note{background:var(--bmp-accbg)!important;border:1px solid #c9d6f2!important;border-radius:8px!important;color:var(--bmp-soft)!important}
+.source-links a,.coverage-audit a{color:var(--bmp-accent)!important}
+footer{background:transparent!important;border:0!important;color:var(--bmp-muted)!important;font-family:inherit!important;font-size:12px!important;letter-spacing:0!important}
+@media(max-width:1212px){.periodbar,#tabwrap,main{margin-left:16px!important;margin-right:16px!important}}
+@media(max-width:720px){.topbar{flex-direction:column!important;padding:14px 14px!important}.periodbar,#tabwrap,main{margin-left:10px!important;margin-right:10px!important}#tabwrap .regiongroup{flex-wrap:wrap!important}#tabwrap .region-label{flex-basis:100%!important}}
+</style>
 </body>
 </html>
