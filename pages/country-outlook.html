@@ -274,9 +274,9 @@ function show(n){const c=C[n],te=src('Trading Economics',c.te),g=GEO[n];
   fig('Real GDP growth',c.g?num(c.g)+'%':null,c.g?'year on year, to '+esc(fmt(c.gref)):'')+
   fig('Inflation',inf?num(inf[1])+'%':null,inf?'year on year, to '+esc(fmt(inf[3])):'')+
   fig('Policy interest rate',rate?num(rate[1])+'%':null,rate?'as of '+esc(fmt(rate[3])):'')+
-  fig('Two-wheeler penetration',c.pen?num(c.pen[1]):'–',c.pen?'per 1,000 people':'not available')+
-  fig('SMC penetration',c.pen?num(c.pen[0]):'–',c.pen?'per 1,000 people':'not available')+
-  fig('Three-wheeler penetration',c.pen?num(c.pen[2]):'–',c.pen?'per 10,000 people':'not available')+
+  fig('Two-wheeler penetration',(c.pen&&+c.pen[1])?num(c.pen[1]):'–',c.pen?'per 1,000 people':'not available')+
+  fig('SMC penetration',(c.pen&&+c.pen[0])?num(c.pen[0]):'–',c.pen?'per 1,000 people':'not available')+
+  fig('Three-wheeler penetration',(c.pen&&+c.pen[2])?num(c.pen[2]):'–',c.pen?'per 10,000 people':'not available')+
  `</div></section>`;
  // 2. geography and people
  h+=`<section class="sec" id="s-geo"><h3 class="st">Geography and people</h3>${geography(n,c)}</section>`;
