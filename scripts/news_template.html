@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="layout-api" content="">
-<title>Bajaj Market Pulse</title>
+<title>Bajaj Global Market Intelligence</title>
 <style>
 :root{--bg:#f5f6f8;--card:#fff;--ink:#14213a;--ink2:#2b3448;--mute:#5b6578;--line:#dde1e8;--acc:#1d4fd8;--accbg:#e8eefc;--neg:#c2361f;--negbg:#fbe9e5;--pos:#1c7a46;--posbg:#e3f3e9;--neu:#8a6200;--neubg:#fbf1d6;--head:#14213a;--hl:#fff4d6;--hlb:#e0a100;--chip:#eceef2}
 @media (prefers-color-scheme:dark){:root{--bg:#0f1420;--card:#171e2d;--ink:#e8ecf4;--ink2:#c5ccda;--mute:#8d97aa;--line:#2a3346;--acc:#7aa2ff;--accbg:#1c2740;--neg:#ff8a73;--negbg:#3a1f1a;--pos:#6fd39b;--posbg:#16301f;--neu:#e9c46a;--neubg:#33290f;--head:#0a0f19;--hl:#33290f;--hlb:#e0a100;--chip:#232b3b}}
@@ -82,7 +82,7 @@ dialog form{padding:16px 18px;max-height:92vh;overflow:auto}dialog h2{margin:0 0
 .qc{max-width:1180px;margin:8px auto 0;padding:0 16px;font-size:12px;color:var(--mute)}.qc summary{cursor:pointer}.qc ul{list-style:none;padding:0;margin:6px 0}.qc .Positive{color:var(--pos)}.qc .Negative{color:var(--neg)}
 footer{font-size:11px;color:var(--mute);padding:12px 16px 20px;text-align:center;max-width:1180px;margin:auto}
 </style></head><body>
-<header><div class="w"><h1>Bajaj Market Pulse</h1><p>Daily two- and three-wheeler market intelligence for Bajaj Auto's markets in Africa and MENA, Latin America, Asia and Europe</p>
+<header><div class="w"><h1>Bajaj Global Market Intelligence</h1><p>Daily two- and three-wheeler market intelligence for Bajaj Auto's markets in Africa and MENA, Latin America, Asia and Europe</p>
 <p class="upd" id="updated"></p>
 <nav class="tabs" role="tablist"><button id="tLatest" role="tab">Daily edition</button><button id="tArchive" role="tab">Archive</button></nav></div></header>
 <main>
@@ -304,7 +304,7 @@ function exportWord(){const L=S.view==='latest'&&!S.t,xs=base().filter(x=>match(
  const story=x=>P(run(fmt(x.published)+'  |  '+x.k+'  |  '+x.oems.join(', ')+'  |  '+lbl(x.category),{sz:17,c:'5B6578'}),{before:200,after:40,keep:1})+P(run(x.title,{b:1,sz:24}),{after:60,keep:1})+P(run(x.summary))+
   P(run(x.bajaj_impact,{c:COL[x.imp],b:x.impact_level==='High'}))+P(run('Source: ',{sz:18,c:'5B6578'})+link(x.url,x.source)+((x.also_reported_by||[]).length?run(' | also reported by '+x.also_reported_by.join(', '),{sz:18,c:'5B6578'}):''))+
   (x.updates||[]).map(u=>P(run('Update '+fmt(u.date)+': ',{b:1,sz:18})+run((u.note||'Also reported')+' (',{sz:18})+link(u.url,u.source)+run(')',{sz:18}))).join('');
- let body=P(run(L?'Bajaj Market Pulse: daily edition':'Bajaj Market Pulse: archive',{b:1,sz:36}),{after:60})+P(run((L?'News published on '+fmt(LDAY):S.t?'Search: "'+S.t+'"':'Archive'+(S.day?', '+fmt(S.day):S.month?', '+mlab(S.month):''))+'  |  '+xs.length+' stories  |  Last updated: '+fmtT(META.last_updated)+' IST',{c:'5B6578',sz:18}),{after:200});
+ let body=P(run(L?'Bajaj Global Market Intelligence: daily edition':'Bajaj Global Market Intelligence: archive',{b:1,sz:36}),{after:60})+P(run((L?'News published on '+fmt(LDAY):S.t?'Search: "'+S.t+'"':'Archive'+(S.day?', '+fmt(S.day):S.month?', '+mlab(S.month):''))+'  |  '+xs.length+' stories  |  Last updated: '+fmtT(META.last_updated)+' IST',{c:'5B6578',sz:18}),{after:200});
  if(L){for(const r of REG){const rs=xs.filter(x=>x.reg===r);if(!rs.length)continue;body+=P(run(rl(r),{b:1,sz:30,c:'1D4FD8'}),{before:320,after:80,keep:1});const by={};rs.forEach(x=>(by[x.k]=by[x.k]||[]).push(x));
    for(const k of Object.keys(by).sort(rankCmp))body+=by[k].sort(byImp).map(story).join('')}}
  else body+=xs.sort((a,b)=>(S.sort==='desc'?b.published.localeCompare(a.published):a.published.localeCompare(b.published))||byImp(a,b)).map(story).join('');
