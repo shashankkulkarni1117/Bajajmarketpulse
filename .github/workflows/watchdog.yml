@@ -1,21 +1,28 @@
-# Free safety net: at 08:30 IST (the Claude task runs at 07:02 IST) it checks that today's edition was pushed.
-# If not, this run fails and GitHub emails you (Settings > Notifications > Actions).
+# Free safety net: checks that the morning edition was pushed.
+# Scheduled for 07:30 IST, but GitHub can start scheduled runs hours late,
+# so before 07:30 IST it checks the previous day's edition instead.
 name: Daily digest watchdog
 on:
   schedule:
-    - cron: "0 2 * * *"   # 02:00 UTC = 07:30 IST
+    - cron: "0 2 * * *"   # 02:00 UTC = 07:30 IST (GitHub may start it later)
   workflow_dispatch:
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Was today's inbox file committed?
+      - name: Was the expected inbox file committed?
         run: |
-          TODAY=$(TZ=Asia/Kolkata date +%F)
-          if [ -f "inbox/$TODAY.json" ]; then
-            echo "Edition $TODAY found."
+          NOW=$(TZ=Asia/Kolkata date +%H%M)
+          if [ "$NOW" -lt 0730 ]; then
+            DAY=$(TZ=Asia/Kolkata date -d 'yesterday' +%F)
           else
-            echo "::error::No edition for $TODAY yet - check the Claude scheduled task run."
+            DAY=$(TZ=Asia/Kolkata date +%F)
+          fi
+          echo "Checking edition for $DAY (IST time now: $NOW)"
+          if [ -f "inbox/$DAY.json" ]; then
+            echo "Edition $DAY found."
+          else
+            echo "::error::No edition for $DAY - check the Claude scheduled task run."
             exit 1
           fi
