@@ -4,7 +4,7 @@
 name: Daily digest watchdog
 on:
   schedule:
-    - cron: "0 2 * * *"   # 02:00 UTC = 07:30 IST (GitHub may start it later)
+    - cron: "15 1 * * *"   # 02:00 UTC = 07:30 IST (GitHub may start it later)
   workflow_dispatch:
 jobs:
   check:
@@ -14,7 +14,7 @@ jobs:
       - name: Was the expected inbox file committed?
         run: |
           NOW=$(TZ=Asia/Kolkata date +%H%M)
-          if [ "$NOW" -lt 0730 ]; then
+          if [ "$NOW" -lt 0600 ]; then
             DAY=$(TZ=Asia/Kolkata date -d 'yesterday' +%F)
           else
             DAY=$(TZ=Asia/Kolkata date +%F)
