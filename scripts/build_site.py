@@ -130,8 +130,10 @@ def main():
     markets = json.load(open(MARKETS, encoding="utf-8")) if os.path.exists(MARKETS) else {}
     mk_js = json.dumps(markets, ensure_ascii=False).replace("</", "<\\/")
     ext = json.load(open(PAGE, encoding="utf-8"))
+    # "Last updated" always shows the latest edition's date at the fixed 07:00 IST publish time.
     now = datetime.now(timezone(timedelta(hours=5, minutes=30)))
-    ext.setdefault("meta", {})["last_updated"] = now.strftime("%Y-%m-%dT%H:%M")
+    edition_day = dates[-1] if dates else now.strftime("%Y-%m-%d")
+    ext.setdefault("meta", {})["last_updated"] = f"{edition_day}T07:00"
     ext_js = json.dumps(ext, ensure_ascii=False).replace("</", "<\\/")
     open(os.path.join(OUT, "news.html"), "w", encoding="utf-8").write(
         INDEX.replace("__DATA__", data_js).replace("__MARKETS__", mk_js).replace("__EXT__", ext_js))
