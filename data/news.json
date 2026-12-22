@@ -1,5 +1,411 @@
 [
  {
+  "title": "Missile strike on Kharkiv substation adds to round-the-clock power cuts across most of Ukraine",
+  "summary": "Russian missiles hit an Ukrenergo substation in Kharkiv on 22 December, cutting power to several districts, while other strikes hit the city's industrial area. Grid operators scheduled round-the-clock hourly outages for all consumers and limits for industry in most regions on 23 December.",
+  "region": "Europe",
+  "country": "Ukraine",
+  "category": "Disasters",
+  "source": "LB.ua",
+  "url": "https://en.lb.ua/news/2026/12/22/55766_power_cuts_scheduled_across_most.html",
+  "published": "2026-12-22",
+  "impact": "Negative",
+  "impact_level": "Low",
+  "bajaj_impact": "Rolling blackouts and industrial power limits disrupt retail, dealer and logistics operations, which can delay two-wheeler sales and deliveries in eastern Ukraine during the winter.",
+  "topic_key": "ukraine-kharkiv-substation-strike-power-cuts-dec22-2026",
+  "also_reported_by": [
+   "Ukrinform"
+  ],
+  "digest_date": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "updates": []
+ },
+ {
+  "title": "Tunisia to spend about US$82 million upgrading the Ras Jedir border crossing with Libya",
+  "summary": "Tunisia approved about 254 million dinars to expand and modernise the Ras Jedir crossing, with works from early 2027 to speed customs and security checks. Truck traffic there reportedly halved in 2026 because of long waits, and a land corridor towards Chad and Niger is under study.",
+  "region": "Africa",
+  "country": "Tunisia",
+  "category": "Transport & Infrastructure",
+  "source": "Agence Ecofin",
+  "url": "https://www.agenceecofin.com/actualites-infrastructures/2212-144638-tunisie-le-poste-frontalier-de-ras-jedir-modernise-pour-renforcer-les-echanges-avec-le-sahel",
+  "published": "2026-12-22",
+  "impact": "Neutral",
+  "impact_level": "Low",
+  "bajaj_impact": "Faster border clearance could make Tunisia a more practical overland route to Libya and the Sahel for imported vehicles and parts, though any effect on two-wheeler flows comes after 2027.",
+  "topic_key": "tunisia-ras-jedir-border-upgrade-254m-dinars-dec26",
+  "also_reported_by": [
+   "Ecofin Agency"
+  ],
+  "digest_date": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "updates": []
+ },
+ {
+  "title": "World Bank approves US$240 million more for Sudanese households and farmers",
+  "summary": "The World Bank approved an extra US$240 million across four Sudan projects for cash transfers, essential services and farm recovery in Gezira state with the World Food Programme. More than 21 million Sudanese face acute food insecurity because of the war.",
+  "region": "Africa",
+  "country": "Sudan",
+  "category": "Economy",
+  "source": "Agence Ecofin",
+  "url": "https://www.agenceecofin.com/actualites/2212-144645-soudan-240-millions-de-la-banque-mondiale-pour-soutenir-les-menages-et-relancer-l-agriculture",
+  "published": "2026-12-22",
+  "impact": "Positive",
+  "impact_level": "Low",
+  "bajaj_impact": "Cash transfers and farm support add slightly to rural incomes, but with very weak purchasing power in a war economy the effect on demand for imported motorcycles is likely to be marginal.",
+  "topic_key": "sudan-world-bank-240m-households-agriculture-dec26",
+  "also_reported_by": [
+   "Ecofin Agency"
+  ],
+  "digest_date": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "updates": []
+ },
+ {
+  "title": "Urals crude jumps about 7% in a day as Brent tops $94, and the rouble firms",
+  "summary": "Russia's Urals blend rose about 7% intraday on 22 December and Brent passed $94 a barrel for the first time since 3 December, after a five-session gain of more than 12% driven by renewed tanker attacks near the Strait of Hormuz. The rouble strengthened to about 82.4 per dollar, helped by exporters' month-end tax sales and the central bank's hawkish stance.",
+  "region": "Europe",
+  "country": "Russia",
+  "category": "Commodities",
+  "source": "The Moscow Times",
+  "url": "https://ru.themoscowtimes.com/2026/12/22/rubl-rastet-na-fone-skoryh-nalogov-i-mnogodnevnyh-maksimumov-brent-a814820",
+  "published": "2026-12-22",
+  "impact": "Positive",
+  "impact_level": "Medium",
+  "bajaj_impact": "Higher Urals prices lift Russia's export earnings and support the rouble, which lowers the rouble cost of motorcycles and kits shipped from India and can help consumer purchasing power.",
+  "topic_key": "russia-urals-brent-jump-rouble-firms-dec22-2026",
+  "also_reported_by": [
+   "BFM.ru",
+   "Klerk.ru",
+   "El Periódico de la Energía"
+  ],
+  "digest_date": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "updates": []
+ },
+ {
+  "title": "Russia's seaborne oil exports fall to a six-week low",
+  "summary": "Bloomberg tanker-tracking data published on 22 December show Russia's oil exports dropping to their lowest level in six weeks. The report links the decline to fewer Ukrainian refinery strikes, which leaves more crude for domestic refining, and to weather disruptions.",
+  "region": "Europe",
+  "country": "Russia",
+  "category": "Commodities",
+  "source": "Bloomberg",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-22/russia-s-oil-exports-slip-to-the-lowest-in-six-weeks-as-refinery-strikes-ease",
+  "published": "2026-12-22",
+  "impact": "Negative",
+  "impact_level": "Low",
+  "bajaj_impact": "Lower export volumes trim Russia's oil income even as prices recover, which limits support for the rouble and for household spending on discretionary purchases such as motorcycles.",
+  "topic_key": "russia-oil-exports-six-week-low-dec22-2026",
+  "also_reported_by": [],
+  "digest_date": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "updates": []
+ },
+ {
+  "title": "Philippine peso closes at a new record low of P64.237 per dollar",
+  "summary": "The peso closed at 64.237 per dollar, beating the previous record-low close of 64.195 set on 7 December, after trading as weak as 64.245. Analysts cited steady dollar demand, a wider balance-of-payments gap and a hawkish US Fed, a week after the BSP raised its policy rate to 5.75%.",
+  "region": "Asia ex-India",
+  "country": "Philippines",
+  "category": "Currency",
+  "source": "Philippine Daily Inquirer",
+  "url": "https://business.inquirer.net/627576/peso-falls-to-new-record-low-of-64-237-vs-greenback",
+  "published": "2026-12-22",
+  "impact": "Negative",
+  "impact_level": "Medium",
+  "bajaj_impact": "A record-weak peso raises the local cost of motorcycles and CKD kits shipped from India, which can push up retail prices or squeeze distributor margins.",
+  "topic_key": "philippines-peso-record-low-64237-dec-21-2026",
+  "also_reported_by": [],
+  "digest_date": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "updates": []
+ },
+ {
+  "title": "Peru's largest bank sees inflation above 7% in early 2027 and one more rate hike",
+  "summary": "BCP expects inflation of about 7% at end-2026 and above 7% in January and February 2027 as El Niño hits food supply, easing from March. It forecasts 3% GDP growth in 2027, with domestic demand slowing to about 3.5%, and one more 25bp hike to 4.75% before cuts later in the year.",
+  "region": "Latin America",
+  "country": "Peru",
+  "category": "Economy",
+  "source": "Infobae",
+  "url": "https://www.infobae.com/peru/2026/12/22/inflacion-superaria-el-7-en-febrero-y-elevaria-aun-mas-la-presion-sobre-los-hogares-peruanos-alerta-bcp/",
+  "published": "2026-12-22",
+  "impact": "Negative",
+  "impact_level": "Medium",
+  "bajaj_impact": "Inflation near 7% and a possible further rate rise squeeze household budgets and raise financing costs for motorcycles and mototaxis in Peru, and slower domestic demand could cool registration growth.",
+  "topic_key": "peru-bcp-inflation-7pct-rate-hike-forecast-dec22-2026",
+  "also_reported_by": [
+   "Gestión"
+  ],
+  "digest_date": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "updates": []
+ },
+ {
+  "title": "Paraguay's central bank allows loan refinancing for storm victims and ueno bank customers",
+  "summary": "The Banco Central del Paraguay let banks renew, refinance or restructure loans until May 2027 for people and firms hit by the storms or by the resolution of ueno bank, if loans were no more than 60 days overdue on 30 November. The relief covers farm, industry, commerce, services and housing loans.",
+  "region": "Latin America",
+  "country": "Paraguay",
+  "category": "Banking",
+  "source": "ABC Color",
+  "url": "https://www.abc.com.py/economia/2026/12/22/bcp-habilita-refinanciacion-de-creditos-para-afectados-por-temporales-y-caso-ueno-bank/",
+  "published": "2026-12-22",
+  "impact": "Neutral",
+  "impact_level": "Low",
+  "bajaj_impact": "Debt relief can protect borrowers' repayment capacity, although restructuring may keep lenders cautious about new consumer credit, including motorcycle loans, in the short term.",
+  "topic_key": "paraguay-bcp-loan-refinancing-storms-ueno-dec22-2026",
+  "also_reported_by": [
+   "5Días"
+  ],
+  "digest_date": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "updates": []
+ },
+ {
+  "title": "Fitch keeps Mozambique at 'CC' and sees a bond default as probable without restructuring",
+  "summary": "Fitch affirmed Mozambique at CC, saying a default on its only international bond is probable without a restructuring, and expects a new IMF programme in early 2027. It sees public debt near 95% of GDP at end-2026 and above 100% in 2027.",
+  "region": "Africa",
+  "country": "Mozambique",
+  "category": "Economy",
+  "source": "The Rio Times",
+  "url": "https://riotimesonline.com/mozambique-credit-rating-stays-near-default",
+  "published": "2026-12-22",
+  "impact": "Negative",
+  "impact_level": "Low",
+  "bajaj_impact": "Continued debt distress keeps foreign currency scarce and borrowing costs high, which can delay payments for imported motorcycles and limit asset finance for moto-taxi buyers.",
+  "topic_key": "mozambique-fitch-cc-affirmed-dec26",
+  "also_reported_by": [],
+  "digest_date": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "updates": []
+ },
+ {
+  "title": "Morocco's airports pass 36 million passengers in 11 months, close to capacity",
+  "summary": "Airport authority ONDA reported more than 36 million passengers in January-November 2026, up 8.7% and nearly matching all of 2025, with Africa routes up almost 16%. The 25 airports are built for about 40 million passengers a year, and a 2030 plan aims to double capacity.",
+  "region": "Africa",
+  "country": "Morocco",
+  "category": "Travel & Tourism",
+  "source": "Ecofin Agency",
+  "url": "https://www.ecofinagency.com/news-services/2212-62069-morocco-s-airports-near-capacity-with-over-36-million-passengers-in-11-months",
+  "published": "2026-12-22",
+  "impact": "Positive",
+  "impact_level": "Low",
+  "bajaj_impact": "Strong tourism traffic supports jobs and incomes in hospitality, delivery and urban services, which can help demand for affordable scooters and commuter motorcycles in Morocco's cities.",
+  "topic_key": "morocco-onda-airports-36m-passengers-11m-2026",
+  "also_reported_by": [],
+  "digest_date": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "updates": []
+ },
+ {
+  "title": "LNG tanker and cargo ship hit by projectiles off Khor Fakkan as tanker attacks spread to Iraqi waters",
+  "summary": "UKMTO reported that an LNG tanker caught fire and a cargo ship was struck by unidentified projectiles near Khor Fakkan in the UAE, with all crew accounted for. Reuters counted at least four oil tankers hit off Iraq and the UAE this week, including one in Basra port.",
+  "region": "Global logistics",
+  "country": "Global shipping",
+  "category": "Logistics",
+  "source": "SAFETY4SEA",
+  "url": "https://safety4sea.com/lng-tanker-and-cargo-ship-struck-near-khor-fakkan/",
+  "published": "2026-12-22",
+  "impact": "Negative",
+  "impact_level": "Low",
+  "bajaj_impact": "Continued strikes near Khor Fakkan, a Gulf transshipment hub, keep war-risk costs and schedule uncertainty high on Gulf-linked services that carry some Indian cargo. Main India-Africa, Latin America and South-East Asia routes are not directly affected.",
+  "topic_key": "khor-fakkan-lng-cargo-ship-iraq-tankers-attacks-dec22-26",
+  "also_reported_by": [
+   "Reuters",
+   "Anadolu Agency"
+  ],
+  "digest_date": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "updates": []
+ },
+ {
+  "title": "Kenya opens prequalification for the Ksh154bn Nairobi-Mombasa highway dualling",
+  "summary": "The National Infrastructure Fund invited firms to prequalify for a financed EPC and operations contract to widen the 459-km Nairobi-Mombasa road into a four-lane dual carriageway under a 30-year concession. Applications close on 21 January 2027, with a two-year build target.",
+  "region": "Africa",
+  "country": "Kenya",
+  "category": "Transport & Infrastructure",
+  "source": "Kenyans.co.ke",
+  "url": "https://www.kenyans.co.ke/news/130469-nif-invites-contractors-apply-prequalification-nairobi-mombasa-highway-dualling",
+  "published": "2026-12-22",
+  "impact": "Neutral",
+  "impact_level": "Low",
+  "bajaj_impact": "A faster Mombasa-Nairobi corridor could eventually cut inland transit times and costs for motorcycles and CKD kits landed at Mombasa for Kenya and Uganda, while a tolled concession road may restrict or charge two-wheeler use.",
+  "topic_key": "kenya-nif-nairobi-mombasa-a8-dualling-prequalification-dec26",
+  "also_reported_by": [
+   "Eastleigh Voice",
+   "People Daily"
+  ],
+  "digest_date": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "updates": []
+ },
+ {
+  "title": "Indonesia adds a 0.5% state verification fee to coal, palm oil and nickel-alloy exports from January 2027",
+  "summary": "Danantara Sumberdaya Indonesia, the export-monitoring arm of the state asset fund, will charge 0.5% of declared export value plus Rp 2.5 million per contract on coal, crude palm oil and ferroalloys including ferronickel from 1 January 2027. The levy could raise about US$350 million a year as the government widens the agency's control over these exports.",
+  "region": "Asia ex-India",
+  "country": "Indonesia",
+  "category": "Commodities",
+  "source": "The Jakarta Post",
+  "url": "https://www.thejakartapost.com/business/2026/12/22/indonesia-imposes-05-additional-fee-on-coal-cpo-nickel-exports",
+  "published": "2026-12-22",
+  "impact": "Neutral",
+  "impact_level": "Low",
+  "bajaj_impact": "A small extra cost on Indonesia's main commodity exports may slightly trim earnings in plantation and mining regions, though the fee is too small on its own to change household two-wheeler demand much.",
+  "topic_key": "indonesia-dsi-export-fee-0-5pct-coal-cpo-nickel-2027",
+  "also_reported_by": [
+   "The Star (Malaysia)"
+  ],
+  "digest_date": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "updates": []
+ },
+ {
+  "title": "Honduras remittances reach US$12.4 billion through November, already above the 2025 total",
+  "summary": "The central bank reported US$12,378 million in remittances in January-November 2026, up 11.5% year on year, with about US$1,148 million in November. The total already exceeds all of 2025, and remittances are worth more than a quarter of GDP.",
+  "region": "Latin America",
+  "country": "Honduras",
+  "category": "Economy",
+  "source": "Forbes Centroamérica",
+  "url": "https://forbescentroamerica.com/2026/12/22/las-remesas-a-honduras-crecen-115-y-superan-los-12-378-mdd",
+  "published": "2026-12-22",
+  "impact": "Positive",
+  "impact_level": "Low",
+  "bajaj_impact": "Record remittance inflows strengthen household purchasing power and dollar availability, which can support cash and instalment purchases of entry-level commuter motorcycles.",
+  "topic_key": "honduras-remittances-jan-nov-2026-12-4bn",
+  "also_reported_by": [],
+  "digest_date": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "updates": []
+ },
+ {
+  "title": "Egypt's official poverty rate rises to 36.6% in 2023/24",
+  "summary": "CAPMAS figures put Egypt's poverty rate at 36.6% in 2023/24, up from 33.5% in 2021/22, based on a survey of about 27,000 households. Without food, energy and cash subsidies the rate would have been 46.9%.",
+  "region": "Africa",
+  "country": "Egypt",
+  "category": "Economy",
+  "source": "The Rio Times",
+  "url": "https://www.riotimesonline.com/egypt-poverty-rate-36-6-percent-2023-24/",
+  "published": "2026-12-22",
+  "impact": "Negative",
+  "impact_level": "Low",
+  "bajaj_impact": "A larger share of poor and subsidy-dependent households narrows the pool of buyers for new motorcycles and three-wheelers, pushing demand toward the cheapest commuter models and financed or used vehicles.",
+  "topic_key": "egypt-capmas-poverty-36-6pct-2023-24-dec26",
+  "also_reported_by": [],
+  "digest_date": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "updates": []
+ },
+ {
+  "title": "DR Congo lets at least eight copper miners resume exports after a customs hold over fuel use",
+  "summary": "Haut-Katanga customs had blocked copper shipments from 45 companies on 10 December over their fuel consumption, also holding up Lualaba producers shipping via Zambia. An updated notice clears at least eight producers, including units of Zijin, CNMC and Huayou, while cobalt export curbs stay in place.",
+  "region": "Africa",
+  "country": "DRC",
+  "category": "Commodities",
+  "source": "MiningMX",
+  "url": "https://miningmx.com/2026-12-22-drc-lifts-copper-export-restrictions-on-eight-producers",
+  "published": "2026-12-22",
+  "impact": "Positive",
+  "impact_level": "Low",
+  "bajaj_impact": "Resumed copper shipments help restore DRC's main source of export earnings and dollar inflows, which supports importers' ability to pay for motorcycles and parts from India and steadies mining-belt incomes in Katanga.",
+  "topic_key": "drc-haut-katanga-copper-export-hold-lifted-eight-miners-dec26",
+  "also_reported_by": [
+   "Bloomberg",
+   "MINING.COM"
+  ],
+  "digest_date": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "updates": []
+ },
+ {
+  "title": "Burkina Faso gets a €130 million Islamic trade finance facility to secure fuel imports",
+  "summary": "The ITFC gave state importer SONABHY a facility of about €130 million to buy refined petroleum products for transport, power, farming and industry, partly routed via Côte d'Ivoire and Togo. Refined fuel made up nearly 29% of Burkina Faso's imports in the second quarter of 2026.",
+  "region": "Africa",
+  "country": "Burkina Faso",
+  "category": "Economy",
+  "source": "Agence Ecofin",
+  "url": "https://www.agenceecofin.com/actualites/2212-144646-burkina-faso-139-millions-pour-faciliter-l-approvisionnement-en-carburant",
+  "published": "2026-12-22",
+  "impact": "Positive",
+  "impact_level": "Low",
+  "bajaj_impact": "More secure fuel supplies lower the risk of pump shortages that hold back motorcycle use and moto-taxi earnings, which supports steady demand for imported commuter motorcycles.",
+  "topic_key": "burkina-faso-itfc-130m-eur-fuel-facility-dec26",
+  "also_reported_by": [],
+  "digest_date": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "updates": []
+ },
+ {
+  "title": "Brazil's consumer confidence edges up in December but views of household finances hit a near three-year low",
+  "summary": "FGV's consumer confidence index rose 0.5 point to 84.0 in December, ending 2026 5.1 points below a year earlier. The current-situation index fell to its lowest since February 2024 and the intention to buy durable goods dropped to 75.3.",
+  "region": "Latin America",
+  "country": "Brazil",
+  "category": "Economy",
+  "source": "IstoÉ Dinheiro",
+  "url": "https://istoedinheiro.com.br/confianca-consumidor-fgv-dezembro-2026",
+  "published": "2026-12-22",
+  "impact": "Neutral",
+  "impact_level": "Low",
+  "bajaj_impact": "Weaker views of household finances and a lower intention to buy durables point to more cautious spending on big-ticket items such as motorcycles in early 2027.",
+  "topic_key": "brazil-fgv-consumer-confidence-dec-2026",
+  "also_reported_by": [],
+  "digest_date": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "updates": []
+ },
+ {
+  "title": "Bolivia's official dollar rate falls to Bs 11.71, about 3% below its early-December peak",
+  "summary": "The central bank's flexible official rate eased to Bs 11.71 per dollar for 22 December, down from Bs 12.10 on 8 December after a run of daily declines. The move is linked to liquid reserves reaching about US$1 billion, with US$2 billion targeted by year-end.",
+  "region": "Latin America",
+  "country": "Bolivia",
+  "category": "Currency",
+  "source": "Bolivia.com",
+  "url": "https://www.bolivia.com/actualidad/economia/el-dolar-oficial-en-bolivia-sigue-bajando-y-llega-a-bs-1171-este-martes-617695",
+  "published": "2026-12-22",
+  "impact": "Positive",
+  "impact_level": "Low",
+  "bajaj_impact": "A firmer boliviano and better dollar liquidity reduce the local cost of importing motorcycles and three-wheelers from India and ease payment pressures for distributors.",
+  "topic_key": "bolivia-official-rate-11-71-dec22-2026",
+  "also_reported_by": [
+   "El Deber",
+   "Infobae"
+  ],
+  "digest_date": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "updates": []
+ },
+ {
+  "title": "Argentine factory confidence weakens, with twice as many firms expecting output to fall as rise",
+  "summary": "INDEC's November survey showed 25.4% of manufacturers expecting lower output in December-February against 12.2% expecting a rise, and 31.1% expecting weaker domestic demand. Weak demand remained the main obstacle, cited by 51.5% of firms.",
+  "region": "Latin America",
+  "country": "Argentina",
+  "category": "Economy",
+  "source": "Hoy Día",
+  "url": "https://hoydia.com.ar/economia/confianza-industriales-nivel-indec/",
+  "published": "2026-12-22",
+  "impact": "Negative",
+  "impact_level": "Low",
+  "bajaj_impact": "Gloomy factory expectations point to softer employment and incomes, which could temper motorcycle demand after a record year of registrations in Argentina.",
+  "topic_key": "argentina-indec-industrial-confidence-nov-2026",
+  "also_reported_by": [],
+  "digest_date": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "updates": []
+ },
+ {
+  "title": "Argentina posts a US$790 million Q3 current-account surplus as external debt hits a record US$330 billion",
+  "summary": "INDEC data show a third-quarter current-account surplus of US$790 million, against a US$2.1 billion deficit a year earlier. Gross external debt rose by about US$1.3 billion to roughly US$330.1 billion.",
+  "region": "Latin America",
+  "country": "Argentina",
+  "category": "Economy",
+  "source": "El Cronista",
+  "url": "https://www.cronista.com/economia-politica/la-deuda-externa-argentina-supero-los-us-330000-millones-que-paso-con-los-compromisos-del-gobierno-y-el-sector-privado/",
+  "published": "2026-12-22",
+  "impact": "Neutral",
+  "impact_level": "Low",
+  "bajaj_impact": "A current-account surplus supports dollar availability for imports, including CKD kits and finished motorcycles, while record external debt keeps currency risk in view.",
+  "topic_key": "argentina-bop-q3-2026-surplus-external-debt-330bn",
+  "also_reported_by": [],
+  "digest_date": "2026-12-23",
+  "first_seen": "2026-12-23",
+  "updates": []
+ },
+ {
   "title": "Yamaha refreshes the 2027 WR155R in Indonesia with a purple-frame option",
   "summary": "Yamaha Indonesia's 2027 WR155R dual-sport now comes in three colours, including a new Black Purple with a purple frame, while the 155cc engine and running gear are unchanged. The Jakarta on-road price rises by about Rp1 million to Rp41.275 million.",
   "region": "Asia ex-India",
@@ -236,7 +642,15 @@
   "also_reported_by": [],
   "digest_date": "2026-12-22",
   "first_seen": "2026-12-22",
-  "updates": []
+  "updates": [
+   {
+    "date": "2026-12-23",
+    "source": "The Business Standard",
+    "url": "https://www.tbsnews.net/economy/banking/12-banks-targeted-cyberattacks-bangladesh-bank-assess-financial-losses-spokesperson",
+    "note": "Bangladesh Bank confirmed cyberattacks on 12 banks and sent inspection teams to assess losses, while saying deposits are safe."
+   }
+  ],
+  "last_updated": "2026-12-23"
  },
  {
   "title": "Argentina's country risk falls below 800 as reserves pass US$52 billion",
@@ -827,11 +1241,20 @@
   "also_reported_by": [
    "Quotidiano Nazionale",
    "Gazzetta del Sud",
-   "Today.it"
+   "Today.it",
+   "Adnkronos"
   ],
   "digest_date": "2026-12-20",
   "first_seen": "2026-12-20",
-  "updates": []
+  "updates": [
+   {
+    "date": "2026-12-23",
+    "source": "Adnkronos",
+    "url": "https://www.adnkronos.com/economia/manovra-2027-voto-finale-camera_2OpjQv24ZLHMCDrDQSWzK5",
+    "note": "The full Chamber passed the 2027 budget on 22 December by 210 votes to 139; the Senate must give final approval by year-end."
+   }
+  ],
+  "last_updated": "2026-12-23"
  },
  {
   "title": "Floods and landslides threaten Indonesia's year-end holiday travel routes",
@@ -1137,10 +1560,20 @@
   "impact_level": "Medium",
   "bajaj_impact": "Progress toward an IMF deal could ease Senegal's financing squeeze and stabilise liquidity, which would support consumer demand and importers' access to credit for motorcycles and three-wheelers from India.",
   "topic_key": "senegal-imf-preconditions-dec22-meeting-dec26",
-  "also_reported_by": [],
+  "also_reported_by": [
+   "APA News"
+  ],
   "digest_date": "2026-12-19",
   "first_seen": "2026-12-19",
-  "updates": []
+  "updates": [
+   {
+    "date": "2026-12-23",
+    "source": "APA News",
+    "url": "https://apanews.net/senegal-imf-approves-new-2-1-billion-programme/",
+    "note": "The IMF board approved a 36-month ECF of about US$2-2.1bn with about US$366m available at once, and waived a possible US$882m early repayment."
+   }
+  ],
+  "last_updated": "2026-12-23"
  },
  {
   "title": "Bank of Russia holds its key rate at 14% and signals it may raise it",
@@ -1810,11 +2243,20 @@
   "bajaj_impact": "An orderly transfer to a PP-led government reduces political uncertainty, though future fiscal, low-emission-zone and vehicle-incentive policy affecting motorcycle demand is still undefined.",
   "topic_key": "spain-power-transfer-moncloa-pp-vox-dec17-2026",
   "also_reported_by": [
-   "COPE"
+   "COPE",
+   "The Rio Times"
   ],
   "digest_date": "2026-12-18",
   "first_seen": "2026-12-18",
-  "updates": []
+  "updates": [
+   {
+    "date": "2026-12-23",
+    "source": "The Rio Times",
+    "url": "https://www.riotimesonline.com/spain-vox-backs-conservative-leader-as-pm/",
+    "note": "Vox said on 22 December its 52 deputies will vote for Feijóo's investiture, expected around 11 January, without a signed programme deal."
+   }
+  ],
+  "last_updated": "2026-12-23"
  },
  {
   "title": "Shineray puts the 2027 Urban 150 scooter in Brazilian dealers with a new colour",
@@ -7459,10 +7901,20 @@
   "impact_level": "Low",
   "bajaj_impact": "A further electric brand with wide dealer reach adds competition for recreational motorcycle spending in Brazil. The models are off-road machines, so overlap with India-origin street commuters is small.",
   "topic_key": "rerode-mxf-brazil-electric-offroad-2027",
-  "also_reported_by": [],
+  "also_reported_by": [
+   "Motonline"
+  ],
   "digest_date": "2026-12-08",
   "first_seen": "2026-12-08",
-  "updates": []
+  "updates": [
+   {
+    "date": "2026-12-23",
+    "source": "Motonline",
+    "url": "https://motonline.com.br/noticia/rerode-marca-motos-eletricas-modelos/",
+    "note": "MXF set a first-half 2027 Brazil arrival window for the four-model Rerode range and gave RX flagship specs (about 47 cv, around 125 km/h); Brazilian prices are still to come."
+   }
+  ],
+  "last_updated": "2026-12-23"
  },
  {
   "title": "Philippine peso closes at a record low of P64.195 per dollar",
@@ -12621,11 +13073,20 @@
    "The Star (Malaysia)",
    "The Japan Times",
    "Arab News",
-   "Kuwait Times"
+   "Kuwait Times",
+   "The Nation (Pakistan)"
   ],
   "digest_date": "2026-11-30",
   "first_seen": "2026-11-30",
-  "updates": []
+  "updates": [
+   {
+    "date": "2026-12-23",
+    "source": "The Nation (Pakistan)",
+    "url": "https://www.nation.com.pk/22-Dec-2026/bangladesh-s-ousted-premier-sheikh-hasina-vows-return-dec-25-27",
+    "note": "Sheikh Hasina said in a new video she will return to Bangladesh between 25 and 27 December after postponing a 16 December date, raising the risk of fresh blockades."
+   }
+  ],
+  "last_updated": "2026-12-23"
  },
  {
   "title": "Yamaha puts the Manaus-built Tracer 7 2027 on sale in Brazil at R$59,990",
