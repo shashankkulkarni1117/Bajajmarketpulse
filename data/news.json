@@ -1,5 +1,555 @@
 [
  {
+  "title": "Ukrainian small businesses take UAH 2.8 billion in state-guaranteed loans in November",
+  "summary": "The Finance Ministry said micro, small and medium firms received 179 loans worth UAH 2.8 billion under portfolio state guarantees in November, bringing the total since 2020 to UAH 219 billion through 29 partner banks. The state plans UAH 96 billion of business support in 2027, UAH 45.7 billion more than in 2026.",
+  "region": "Europe",
+  "country": "Ukraine",
+  "category": "Banking",
+  "source": "PB News",
+  "url": "https://pb-news.info/2026/12/23/biznes-otrymav-%E2%82%B428-mlrd-kredytiv-pid-derzhgarantiyi-u-lystopadi/",
+  "published": "2026-12-23",
+  "impact": "Neutral",
+  "impact_level": "Low",
+  "bajaj_impact": "Guaranteed credit keeps working capital flowing to traders and repair businesses, including vehicle dealers, but monthly volumes stay small relative to wartime financing needs.",
+  "topic_key": "ukraine-state-guaranteed-sme-loans-nov-2026",
+  "also_reported_by": [
+   "Ukrinform"
+  ],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "Massed Russian missile and drone strike on Kyiv region leaves Kyiv and six regions partly without power",
+  "summary": "Overnight on 22-23 December Russia launched more than 40 missiles and about 243 drones, aimed mainly at Kyiv and Kyiv region. The Energy Ministry said parts of Kyiv and six other regions lost power, most regions had hourly outage schedules, industry faced capacity limits, and Poltava, Kharkiv and Sumy were on emergency cuts.",
+  "region": "Europe",
+  "country": "Ukraine",
+  "category": "Disasters",
+  "source": "LB.ua",
+  "url": "https://lb.ua/society/2026/12/23/790388_minenergo_rosiyski_ataki.html",
+  "published": "2026-12-23",
+  "impact": "Negative",
+  "impact_level": "Medium",
+  "bajaj_impact": "Repeated grid damage and power limits for industry disrupt retail activity and dealer operations, which weighs on consumer demand for imported motorcycles and scooters in Ukraine.",
+  "topic_key": "ukraine-kyiv-massed-strike-outages-dec23-2026",
+  "also_reported_by": [
+   "Fakty",
+   "Slovo i Dilo",
+   "NV.ua"
+  ],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "Uganda on track for EU deforestation rules for coffee as the 30 December deadline nears",
+  "summary": "The EU ambassador said Uganda is well placed to meet the EUDR, having registered about 1.64m coffee farmers and mapped 1.75m plots, with a traceability data warehouse handed to the agriculture ministry. The EU is also planning a €44m programme for Uganda's coffee value chain.",
+  "region": "Africa",
+  "country": "Uganda",
+  "category": "Commodities",
+  "source": "Uganda Broadcasting Corporation",
+  "url": "https://ubc.go.ug/2026/12/23/uganda-on-course-to-meet-eu-coffee-export-requirements-ahead-of-december-30-deadline",
+  "published": "2026-12-23",
+  "impact": "Positive",
+  "impact_level": "Low",
+  "bajaj_impact": "Keeping access to the EU coffee market protects export earnings and rural farm incomes, which support boda-boda and farm demand for imported commuter motorcycles.",
+  "topic_key": "uganda-eudr-coffee-compliance-1-6m-farmers-dec26",
+  "also_reported_by": [],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "Turkish households' 12-month inflation expectations rise to 43.4% and they see the dollar at 61.7 lira",
+  "summary": "The central bank's December sectoral survey shows 12-month-ahead inflation expectations edging up to 43.37% for households and 24.11% for market participants, and easing to 31.5% for companies. Households now expect the dollar to cost 61.67 lira in a year, up 3.49 lira from the previous survey.",
+  "region": "Africa",
+  "country": "Turkey",
+  "category": "Economy",
+  "source": "Hurriyet Daily News",
+  "url": "https://www.hurriyetdailynews.com/amp/inflation-expectations-rise-among-households-market-participants-230906",
+  "published": "2026-12-23",
+  "impact": "Negative",
+  "impact_level": "Low",
+  "bajaj_impact": "Sticky household inflation and lira-depreciation expectations erode purchasing power and keep loan rates high, which weighs on financed motorcycle and scooter purchases and raises the lira cost of India-built imports.",
+  "topic_key": "turkey-tcmb-sectoral-inflation-expectations-dec26",
+  "also_reported_by": [],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "Tunisia launches state olive-oil storage scheme as Saied calls current support insufficient",
+  "summary": "Tunisia's agriculture ministry started a national olive-oil storage programme run by the National Olive Oil Office, buying extra virgin oil at 10 dinars per kg alongside an existing purchase scheme for small farmers. President Kais Saied separately called existing measures inadequate and asked for urgent action to move the harvest and protect farmers.",
+  "region": "Africa",
+  "country": "Tunisia",
+  "category": "Commodities",
+  "source": "La Presse (Tunis)",
+  "url": "https://fr.allafrica.com/stories/202612230535.html",
+  "published": "2026-12-23",
+  "impact": "Neutral",
+  "impact_level": "Low",
+  "bajaj_impact": "Olive oil is a major export and rural income source in Tunisia, so a state price floor can partly cushion farm incomes in olive-growing regions, where small motorcycles are widely used, at a time of weak prices.",
+  "topic_key": "tunisia-olive-oil-storage-programme-saied-dec26",
+  "also_reported_by": [],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "Spain's INE revises third-quarter GDP growth up to 0.7%",
+  "summary": "Spain's statistics office raised third-quarter growth by a tenth to 0.7% quarter on quarter, with annual growth at 2.7%, because domestic consumption and investment fell less than first estimated. Commentators still see clear signs that domestic demand and job growth are slowing.",
+  "region": "Europe",
+  "country": "Spain",
+  "category": "Economy",
+  "source": "El Español",
+  "url": "https://www.elespanol.com/invertia/economia/macroeconomia/20261223/ine-confirma-pib-crecio-tercer-trimestre-pese-primeros-sintomas-desaceleracion/1003744504935_0.html",
+  "published": "2026-12-23",
+  "impact": "Positive",
+  "impact_level": "Low",
+  "bajaj_impact": "Steady growth supports household incomes and spending on commuter motorcycles and scooters in Spain, although slowing domestic demand may cap the gain.",
+  "topic_key": "spain-ine-q3-2026-gdp-revised-0-7pct",
+  "also_reported_by": [
+   "EFE",
+   "Vozpópuli"
+  ],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "PP's Cayetana Álvarez de Toledo elected Speaker as Spain's new PP-Vox Cortes are constituted",
+  "summary": "Spain's new parliament opened on 23 December and PP's Cayetana Álvarez de Toledo was elected Congress president with 186 votes from PP, Vox and UPN, against 157 for PSOE's Francina Armengol. With Vox holding the first vice-presidency, the PP-Vox majority now controls both chambers ahead of Feijóo's investiture.",
+  "region": "Europe",
+  "country": "Spain",
+  "category": "Politics",
+  "source": "Europa Press",
+  "url": "https://www.infobae.com/espana/agencias/2026/12/23/cayetana-alvarez-de-toledo-elegida-nueva-presidenta-del-congreso-con-los-votos-de-pp-vox-y-upn/",
+  "published": "2026-12-23",
+  "impact": "Neutral",
+  "impact_level": "Low",
+  "bajaj_impact": "A clear parliamentary majority reduces political uncertainty in Spain, but the new government's line on low-emission zones and vehicle taxes is not yet known.",
+  "topic_key": "spain-cortes-constituted-alvarez-de-toledo-dec26",
+  "also_reported_by": [
+   "The Objective",
+   "El Progreso"
+  ],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "Singapore's core inflation rises to 1.9% in November",
+  "summary": "MAS core inflation rose to 1.9% year on year in November from 1.5% in October, driven by higher services and food prices. Headline CPI inflation rose to 2.3% from 1.9%, partly on higher private transport costs.",
+  "region": "Asia ex-India",
+  "country": "Singapore",
+  "category": "Economy",
+  "source": "Ministry of Trade and Industry Singapore",
+  "url": "https://www.meti.gov.sg/newsroom/consumer-price-developments-in-november-2026/",
+  "published": "2026-12-23",
+  "impact": "Neutral",
+  "impact_level": "Low",
+  "bajaj_impact": "Inflation remains moderate, so the shift has little direct effect on demand for imported motorcycles in Singapore, where COE premiums dominate ownership costs.",
+  "topic_key": "singapore-cpi-nov-2026-core-1-9pct",
+  "also_reported_by": [
+   "Investing.com"
+  ],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "Russia will keep importing petrol into 2027 after refinery outages, says Novak",
+  "summary": "Deputy Prime Minister Alexander Novak said Russia will keep importing gasoline in 2027, with January volumes already set and later volumes tied to domestic demand. The government has backed imports with tax incentives and a fuel export ban and plans to expand port capacity for fuel imports by early 2027.",
+  "region": "Europe",
+  "country": "Russia",
+  "category": "Transport & Infrastructure",
+  "source": "RIA Novosti",
+  "url": "https://ria.ru/20261223/benzin-2140640867.html",
+  "published": "2026-12-23",
+  "impact": "Negative",
+  "impact_level": "Low",
+  "bajaj_impact": "Tight petrol supply and reliance on imports keep fuel costs and availability uncertain for motorcycle owners in Russia, which can dampen demand for petrol two-wheelers.",
+  "topic_key": "russia-petrol-imports-continue-2027-novak-dec26",
+  "also_reported_by": [
+   "Interfax"
+  ],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "Russia's Finance Ministry sees oil and gas revenue falling to its lowest share of GDP since 2001",
+  "summary": "Russia's Finance Ministry long-term budget forecast has oil and gas revenue falling to 1.8% of GDP within 15 years in the base case, or 1.1% in a conservative case, from 2.8% this year. It assumes oil at $51-54 a barrel and sees the hydrocarbon share of federal revenue dropping to 7-11%.",
+  "region": "Europe",
+  "country": "Russia",
+  "category": "Economy",
+  "source": "The Moscow Times",
+  "url": "https://ru.themoscowtimes.com/2026/12/23/kreml-prigotovilsya-k-obvalu-neftegazovyh-dohodov-byudzheta-do-minimuma-s-a814915",
+  "published": "2026-12-23",
+  "impact": "Negative",
+  "impact_level": "Low",
+  "bajaj_impact": "Weaker oil export earnings point to lasting pressure on the budget and the rouble, which can raise the local price of imported motorcycles and limit consumer spending in Russia.",
+  "topic_key": "russia-minfin-long-term-oil-gas-revenue-forecast-dec26",
+  "also_reported_by": [],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "Transsion-backed Revoo launches the A09 low-speed electric motorcycle in Colombia",
+  "summary": "Revoo, an e-mobility brand backed by Transsion Holdings that chose Colombia as its first Latin American market, launched the A09, a 500 W electric motorcycle with a top speed of up to 35 km/h and a range of up to 70 km. It lists at COP 3.5 million, with a December offer price of COP 2.85 million.",
+  "region": "Latin America",
+  "country": "Colombia",
+  "category": "New Model",
+  "source": "Revista AutosMás",
+  "url": "https://revistaautosmas.com/2026/12/23/revoo-lanza-en-colombia-la-a09-una-nueva-alternativa-de-movilidad-electrica/",
+  "published": "2026-12-23",
+  "impact": "Negative",
+  "impact_level": "Low",
+  "bajaj_impact": "A very cheap low-speed electric model adds Chinese-backed competition at the bottom of Colombia's urban commuting market, where it may draw some first-time buyers away from India-built 100-125cc motorcycles and scooters.",
+  "topic_key": "revoo-a09-colombia-launch-dec23-2026",
+  "also_reported_by": [
+   "Technocio"
+  ],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "Portugal's president signs the 2027 budget but refers three measures to the Constitutional Court",
+  "summary": "President António José Seguro promulgated Portugal's 2027 State Budget, so it takes effect on 1 January, and asked the Constitutional Court to review three provisions: zero VAT on essential foods, a capital-gains exemption for property, and compulsory bullfight broadcasts on RTP. The provisions apply while the court decides.",
+  "region": "Europe",
+  "country": "Portugal",
+  "category": "Politics",
+  "source": "ECO",
+  "url": "https://eco.sapo.pt/2026/12/23/seguro-leva-tres-normas-do-orcamento-ao-constitucional-o-que-acontece-agora/",
+  "published": "2026-12-23",
+  "impact": "Neutral",
+  "impact_level": "Low",
+  "bajaj_impact": "Entry into force of the budget on schedule keeps Portugal's tax and income measures predictable for 2027, with no direct change to vehicle or fuel taxation reported.",
+  "topic_key": "portugal-oe2027-promulgated-tc-referral-dec26",
+  "also_reported_by": [
+   "SAPO"
+  ],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "Paraguay declares a 120-day climate catastrophe as El Niño floods kill 26",
+  "summary": "Decree 7387/2026 declares a nationwide climate catastrophe for 120 days after floods on the Paraguay and Paraná rivers killed at least 26 people and affected more than 42,000 families, with up to 200,000 displaced or at risk. The armed forces are handling evacuations as the Paraguay River approaches its 1993 highs.",
+  "region": "Latin America",
+  "country": "Paraguay",
+  "category": "Disasters",
+  "source": "InfoRegión",
+  "url": "https://www.inforegion.com.ar/2026/12/23/paraguay-declaro-la-catastrofe-climatica-por-el-nino-hay-26-muertos-y-mas-de-42-000-familias-afectadas/",
+  "published": "2026-12-23",
+  "impact": "Negative",
+  "impact_level": "Medium",
+  "bajaj_impact": "Widespread flooding cuts rural incomes and disrupts dealer access and river transport in a market that runs on low-cost motorcycles, which can delay sales and deliveries of imported bikes.",
+  "topic_key": "paraguay-climate-catastrophe-floods-26-dead-dec23-2026",
+  "also_reported_by": [
+   "France 24",
+   "El Comercio (Peru)",
+   "Aire de Santa Fe",
+   "EFE"
+  ],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "Nigeria's daily petrol supply rises 14% in November as local refineries supply about 70%",
+  "summary": "NMDPRA's November fact sheet shows average daily petrol receipts rose from 46.9m to 53.4m litres, with Dangote supplying 37.7m litres a day, about 70.6% of receipts. Consumption rose about 9% to 50.6m litres, stock cover slipped to 21.3 days, and NNPC cut its Abuja pump price to N1,159 a litre.",
+  "region": "Africa",
+  "country": "Nigeria",
+  "category": "Economy",
+  "source": "Legit.ng",
+  "url": "https://www.legit.ng/business-economy/energy/1748262-petrol-prices-change-supply-hits-12-month-high-nnpc-dangote-release-rates/",
+  "published": "2026-12-23",
+  "impact": "Positive",
+  "impact_level": "Low",
+  "bajaj_impact": "Steadier, mostly local petrol supply makes fuel easier to get and keeps pump prices in check for okada and keke operators, which supports use of petrol commuter motorcycles and three-wheelers imported from India.",
+  "topic_key": "nigeria-nmdpra-nov26-petrol-supply-53-4m-litres",
+  "also_reported_by": [],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "Nigeria's Hybrid Motors names board as it plans 10,000 e-motorcycles and 5,000 e-tricycles alongside local EV plants",
+  "summary": "Hybrid Motors, the Nigerian arm of Hybrid Technologies Group, named a new board and set out an initial US$120 million rollout of 10,000 electric motorcycles, 5,000 electric tricycles and 5,000 electric cars, with planned assembly plants in Lagos and Abuja under a deal with Shanghai-based Launch Design. It also plans 110 fast-charging stations over four years, vehicle loans and leasing through Hybrid Finance Nigeria, and a fleet deal with DriveMe Mobility for commercial drivers.",
+  "region": "Africa",
+  "country": "Nigeria",
+  "category": "EV Expansion",
+  "source": "The Guardian (Nigeria)",
+  "url": "https://guardian.ng/business-services/hybrid-motors-announces-board-of-directors-to-drive-local-ev-manufacturing-charging-and-financing/",
+  "published": "2026-12-23",
+  "impact": "Negative",
+  "impact_level": "Low",
+  "bajaj_impact": "A financed, locally assembled supply of electric motorcycles and tricycles adds EV competition for imported petrol commuter motorcycles and three-wheelers in Nigeria's commercial-rider segment, although the planned volumes are small relative to the overall market.",
+  "topic_key": "nigeria-hybrid-motors-board-10k-e2w-5k-e3w-plants-dec26",
+  "also_reported_by": [],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "French year-end holiday bookings to Morocco jump 32%, Tunisia up 7%",
+  "summary": "Data from France's travel-agency observatory show package-holiday bookings for 19 December to 3 January up 32.2% year on year for Morocco, the fastest rise among the top 20 destinations, led by Marrakech and Agadir. Tunisia rose 6.8% on Djerba, while the overall French package market fell 6.2%.",
+  "region": "Africa",
+  "country": "Morocco",
+  "category": "Travel & Tourism",
+  "source": "La Presse (Tunis)",
+  "url": "https://fr.allafrica.com/stories/202612230484.html",
+  "published": "2026-12-23",
+  "impact": "Positive",
+  "impact_level": "Low",
+  "bajaj_impact": "Stronger winter tourist flows to Marrakech, Agadir and Djerba support incomes in hospitality, transport and delivery services, which can sustain demand for commuter scooters and small motorcycles in these cities.",
+  "topic_key": "morocco-tunisia-french-yearend-bookings-dec26",
+  "also_reported_by": [],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "Mexico's annual inflation jumps to 4.68% in the first half of December",
+  "summary": "INEGI data show consumer prices rose 1.02% in the first fortnight of December, lifting annual inflation to 4.68%, driven by a 7.76% non-core rate as fruit and vegetable prices surged. Core inflation stood at 3.77%.",
+  "region": "Latin America",
+  "country": "Mexico",
+  "category": "Economy",
+  "source": "La Razón de México",
+  "url": "https://www.razon.com.mx/negocios/2026/12/23/inflacion-en-mexico-llega-a-468-anual-en-la-primera-quincena-de-diciembre-inegi/",
+  "published": "2026-12-23",
+  "impact": "Negative",
+  "impact_level": "Medium",
+  "bajaj_impact": "Faster food-led inflation squeezes the budgets of low-income buyers at the core of Mexico's commuter and work-motorcycle market and reduces the room for cheaper financing of imported bikes.",
+  "topic_key": "mexico-inflation-1h-dec-2026-4-68",
+  "also_reported_by": [
+   "Crónica",
+   "Infobae México",
+   "Diario de Yucatán",
+   "Debate"
+  ],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "Mexico's economic activity grows 0.5% in October on construction and farming",
+  "summary": "INEGI's IGAE index rose 0.5% from September, with construction up 4.6% on the month and retail trade up 1%, putting January-October growth at 2.11%, the best in three years. Services barely grew, at 0.1%.",
+  "region": "Latin America",
+  "country": "Mexico",
+  "category": "Economy",
+  "source": "Expansión",
+  "url": "https://expansion.mx/economia/2026/12/23/construccion-y-agroindustria-impulsan-el-igae-crece-0-5-y-anota-mejor-desempeno-en-3-anos",
+  "published": "2026-12-23",
+  "impact": "Positive",
+  "impact_level": "Low",
+  "bajaj_impact": "Stronger construction and farm activity supports incomes among the workers and small businesses who buy entry-level and work motorcycles, which can help demand for imported commuter models.",
+  "topic_key": "mexico-igae-oct-2026-0-5",
+  "also_reported_by": [
+   "Milenio",
+   "Imagen Radio",
+   "Rio Times"
+  ],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "Kenya's central bank approves 44 more digital lenders as loans pass Ksh165bn",
+  "summary": "CBK licensed or registered 44 more non-deposit-taking credit providers, bringing the regulated total to 325, and licensed lenders had issued about 8.8m loans worth Ksh165.5bn by November 2026. Parliament has paused new lending rules and a bill would cap recoveries on bad loans.",
+  "region": "Africa",
+  "country": "Kenya",
+  "category": "Banking",
+  "source": "Kenyans.co.ke",
+  "url": "https://www.kenyans.co.ke/news/130499-cbk-licenses-new-digital-lenders-loan-disbursements-hit-ksh1655-billion",
+  "published": "2026-12-23",
+  "impact": "Positive",
+  "impact_level": "Low",
+  "bajaj_impact": "A larger pool of licensed non-bank lenders, including asset financiers active in boda-boda loans, supports credit for motorcycle purchases, though proposed caps on loan recovery could make lenders more cautious.",
+  "topic_key": "kenya-cbk-44-new-digital-lenders-165bn-dec26",
+  "also_reported_by": [],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "JNPA says Nhava Sheva terminals are running normally and denies reports of export congestion",
+  "summary": "Jawaharlal Nehru Port Authority dismissed reports of heavy congestion and container loading delays at Nhava Sheva. It said export pendency was about 17,000 TEUs on 21 December, within its normal range of 15,000-25,000 TEUs, gate moves averaged 19,000-21,000 TEUs a day, and no export containers had been shut out.",
+  "region": "Global logistics",
+  "country": "India (export ports)",
+  "category": "Logistics",
+  "source": "India Shipping News",
+  "url": "https://indiashippingnews.com/ports/jnpa-operations-normal-no-congestion-at-terminals/",
+  "published": "2026-12-23",
+  "impact": "Neutral",
+  "impact_level": "Low",
+  "bajaj_impact": "Export pendency and gate movements at Nhava Sheva within normal ranges point to stable loading conditions for two-wheeler containers leaving western India, though the reports the port denied suggest some year-end pressure on the trade.",
+  "topic_key": "jnpa-denies-congestion-export-pendency-dec23-26",
+  "also_reported_by": [],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "India plans about 100 more container scanners at major ports under a Rs 1,000 crore programme",
+  "summary": "India plans to spend about Rs 1,000 crore on roughly 100 additional container scanners at its major ports, where 24 scanners now cover 17 ports including JNPA, Mundra, Chennai and Kolkata. The long-term goal is to scan every container, phased in gradually so that it does not cause congestion.",
+  "region": "Global logistics",
+  "country": "India (export ports)",
+  "category": "Logistics",
+  "source": "India Shipping News",
+  "url": "https://indiashippingnews.com/export-import/india-to-add-100-container-scanners-at-major-ports-under-%e2%82%b91000-crore-modernisation-plan/",
+  "published": "2026-12-23",
+  "impact": "Neutral",
+  "impact_level": "Low",
+  "bajaj_impact": "More scanning capacity at Indian export ports could speed up customs screening of outbound vehicle containers over time, although a move towards scanning every container could add dwell time during the rollout.",
+  "topic_key": "india-100-container-scanners-major-ports-rs1000cr-dec26",
+  "also_reported_by": [],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "Ghana regulator links Q1 2027 power and water tariff rises to cedi weakness",
+  "summary": "Ghana's PURC said electricity tariffs will rise 3.80% and water tariffs 2.35% from 1 January 2027, mainly because the cedi weakened from about GH¢11.50 to GH¢11.90 per dollar. The adjustment follows a deferred Q4 2026 review.",
+  "region": "Africa",
+  "country": "Ghana",
+  "category": "Economy",
+  "source": "Ghanamma",
+  "url": "https://www.ghanamma.com/2026/12/23/cedi-depreciation-drove-latest-utility-tariff-increases-purc-20/",
+  "published": "2026-12-23",
+  "impact": "Negative",
+  "impact_level": "Low",
+  "bajaj_impact": "Higher utility bills squeeze household budgets slightly and point to cedi pass-through, which also raises the local cost of motorcycles and tricycles imported from India.",
+  "topic_key": "ghana-purc-q1-2027-tariffs-3-8pct-cedi-dec26",
+  "also_reported_by": [
+   "Citi Newsroom"
+  ],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "COCOBOD swings to GH¢8.02bn profit for 2024/25 on higher cocoa prices and sales",
+  "summary": "Ghana's cocoa regulator posted audited profit of GH¢8.02bn for the year to September 2025, against a GH¢6.83bn loss the year before. Revenue rose to GH¢48.54bn as volumes grew 37% and average prices rose 88% to about $5,175 a tonne, though arrears to cocoa buyers remain.",
+  "region": "Africa",
+  "country": "Ghana",
+  "category": "Commodities",
+  "source": "GhanaWeb",
+  "url": "https://www.ghanaweb.com/GhanaHomePage/business/COCOBOD-bounces-back-with-GH-8-02-billion-profit-in-2025-2067299",
+  "published": "2026-12-23",
+  "impact": "Positive",
+  "impact_level": "Low",
+  "bajaj_impact": "A healthier cocoa board and stronger cocoa earnings support rural incomes and FX inflows in cocoa belts, where motorcycles and tricycles are key transport, though unpaid arrears to buyers may delay payments reaching farmers.",
+  "topic_key": "ghana-cocobod-2024-25-profit-8bn-dec26",
+  "also_reported_by": [],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "Ethiopia's parallel-market birr premium widens back to about 20%",
+  "summary": "A UNDP quarterly profile reported by Capital Ethiopia puts the official rate at about 161.4 birr per dollar at end-November and the parallel rate near 194. The premium had narrowed from 60.6% in July 2024 to 10% in April 2026 but has since doubled to about 20%.",
+  "region": "Africa",
+  "country": "Ethiopia",
+  "category": "Currency",
+  "source": "Capital Ethiopia",
+  "url": "https://capitalethiopia.com/2026/12/23/ethiopias-parallel-market-premium-drops-from-60-6-to-10-edges-up-to-20-in-late-2026/",
+  "published": "2026-12-23",
+  "impact": "Negative",
+  "impact_level": "Medium",
+  "bajaj_impact": "A wider gap between official and parallel rates points to renewed dollar scarcity, which can make it harder for importers to obtain FX for CKD kits and motorcycles shipped from India and raises their effective landed cost.",
+  "topic_key": "ethiopia-parallel-premium-20pct-undp-dec26",
+  "also_reported_by": [],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "Ecuador's Assembly passes the El Niño financial relief law with cuts to workers' extra pay",
+  "summary": "The National Assembly approved President Noboa's urgent El Niño relief law in its final debate with 78 votes, amid union protests outside. The law cuts the mandatory loan deferral from six to three months and takes a percentage of workers' 13th and 14th salaries to fund the IESS social security system.",
+  "region": "Latin America",
+  "country": "Ecuador",
+  "category": "Politics",
+  "source": "Centro TV Ecuador",
+  "url": "https://centrotvecuador.com/2026/12/23/asamblea-aprueba-ley-alivio-el-nino-78-votos-escolta/",
+  "published": "2026-12-23",
+  "impact": "Negative",
+  "impact_level": "Low",
+  "bajaj_impact": "Deductions from the 13th and 14th salaries cut the year-end cash many Ecuadorian households use for big purchases such as motorcycles, while shorter loan deferrals give flood-hit borrowers less relief.",
+  "topic_key": "ecuador-el-nino-relief-law-approved-decimos-dec23-2026",
+  "also_reported_by": [
+   "Primicias",
+   "La República (Ecuador)"
+  ],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "Brazil's mid-December inflation preview speeds up to 0.67%, ending 2026 above the target ceiling",
+  "summary": "IBGE's IPCA-15 rose 0.67% in December after 0.22% in November, taking the 12-month rate to 5.08%, above the 4.5% ceiling of the target range. Food and drink rose 1.34% and transport 0.78%, led by airfares and ethanol.",
+  "region": "Latin America",
+  "country": "Brazil",
+  "category": "Economy",
+  "source": "Times Brasil",
+  "url": "https://timesbrasil.com.br/brasil/indicadores/ipca-15-dezembro-2026-previa-inflacao/",
+  "published": "2026-12-23",
+  "impact": "Negative",
+  "impact_level": "Medium",
+  "bajaj_impact": "Inflation above the target ceiling makes Selic cuts less likely, so motorcycle financing and consórcio credit stay expensive and household budgets for bikes, including models assembled from Indian CKD kits, stay tight.",
+  "topic_key": "brazil-ipca15-dec-2026-0-67-5-08",
+  "also_reported_by": [
+   "Tribuna do Planalto",
+   "Painel Político",
+   "Paraíba Business"
+  ],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "Bangladesh's overseas job departures drop 35% in 2026 while remittances are set to rise 12%",
+  "summary": "An RMMRU report says 716,221 Bangladeshis went abroad for work up to 22 December, about 35% fewer than the 1.13 million who left in 2025. Remittances reached $33.74 billion through November and are projected at $36.81 billion for 2026, about 12% more than last year.",
+  "region": "Asia ex-India",
+  "country": "Bangladesh",
+  "category": "Economy",
+  "source": "The Business Standard",
+  "url": "https://www.tbsnews.net/economy/bangladeshs-overseas-worker-outflow-falls-35-2026-remittances-may-rise-12-rmmru-1641246",
+  "published": "2026-12-23",
+  "impact": "Neutral",
+  "impact_level": "Medium",
+  "bajaj_impact": "Record remittance inflows support rural household incomes, which drive commuter motorcycle purchases, while the sharp fall in new migrant departures points to slower remittance growth ahead.",
+  "topic_key": "bangladesh-rmmru-migration-fall-remittances-2026",
+  "also_reported_by": [],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
+  "title": "Argentina's inbound and outbound tourism both fall in November",
+  "summary": "INDEC reported 475,800 foreign visitors in November, down 3.2%, and 702,400 Argentine trips abroad, down 8%, leaving a monthly deficit of 377,800 visitors. Trips to Chile fell 29.3% and trips to Brazil 12.8%.",
+  "region": "Latin America",
+  "country": "Argentina",
+  "category": "Travel & Tourism",
+  "source": "La Nación",
+  "url": "https://www.lanacion.com.ar/economia/turismo-los-viajes-de-argentinos-al-exterior-cayeron-un-8-en-noviembre-pero-se-mantuvo-el-deficit-nid23122026/",
+  "published": "2026-12-23",
+  "impact": "Neutral",
+  "impact_level": "Low",
+  "bajaj_impact": "Fewer trips abroad keep more household dollar spending in the country, but weaker inbound tourism limits income in tourist regions, so the net effect on motorcycle demand is small.",
+  "topic_key": "argentina-indec-tourism-nov-2026",
+  "also_reported_by": [
+   "Ámbito",
+   "BAE Negocios"
+  ],
+  "digest_date": "2026-12-24",
+  "first_seen": "2026-12-24",
+  "updates": []
+ },
+ {
   "title": "Missile strike on Kharkiv substation adds to round-the-clock power cuts across most of Ukraine",
   "summary": "Russian missiles hit an Ukrenergo substation in Kharkiv on 22 December, cutting power to several districts, while other strikes hit the city's industrial area. Grid operators scheduled round-the-clock hourly outages for all consumers and limits for industry in most regions on 23 December.",
   "region": "Europe",
@@ -249,11 +799,20 @@
   "bajaj_impact": "A small extra cost on Indonesia's main commodity exports may slightly trim earnings in plantation and mining regions, though the fee is too small on its own to change household two-wheeler demand much.",
   "topic_key": "indonesia-dsi-export-fee-0-5pct-coal-cpo-nickel-2027",
   "also_reported_by": [
-   "The Star (Malaysia)"
+   "The Star (Malaysia)",
+   "Kontan (Reuters)"
   ],
   "digest_date": "2026-12-23",
   "first_seen": "2026-12-23",
-  "updates": []
+  "updates": [
+   {
+    "date": "2026-12-24",
+    "source": "Kontan (Reuters)",
+    "url": "https://english.kontan.co.id/news/indonesian-industry-groups-seek-review-of-export-verification-fees",
+    "note": "Palm oil group GAPKI and nickel smelter group FINI asked the government to review the 0.5% fee and per-contract charge, and the trade ministry issued revised export rules with new CPO export-approval requirements from March 2027."
+   }
+  ],
+  "last_updated": "2026-12-24"
  },
  {
   "title": "Honduras remittances reach US$12.4 billion through November, already above the 2025 total",
@@ -1360,11 +1919,20 @@
   "bajaj_impact": "A market-experienced finance minister could affect fiscal credibility and therefore the real and the Selic, which drive the local cost of CKD kits shipped from India and the cost of motorcycle financing and consórcios.",
   "topic_key": "brazil-trabuco-finance-minister-dec26",
   "also_reported_by": [
-   "O Tempo"
+   "O Tempo",
+   "Paraíba Business"
   ],
   "digest_date": "2026-12-20",
   "first_seen": "2026-12-20",
-  "updates": []
+  "updates": [
+   {
+    "date": "2026-12-24",
+    "source": "Paraíba Business",
+    "url": "https://paraibabusiness.com.br/dolar-cai-a-r-564-e-ibovespa-sobe-apos-anuncio-da-equipe-economica-de-trabuco/",
+    "note": "Trabuco named his economic team, including George Santoro as executive secretary and Felipe Salto at the Treasury, and the real firmed to about R$5.65 per dollar."
+   }
+  ],
+  "last_updated": "2026-12-24"
  },
  {
   "title": "Brazil's Supreme Court keeps the 1 January 2027 start of the new CBS and IBS consumption taxes",
@@ -8863,11 +9431,20 @@
   "bajaj_impact": "External funding supports budget payments and foreign-currency reserves, which helps hryvnia stability and importers' ability to pay for motorcycles and parts. The money still depends on IMF board approval.",
   "topic_key": "ukraine-imf-1-6bn-tranche-staff-deal-dec26",
   "also_reported_by": [
-   "Bloomberg"
+   "Bloomberg",
+   "UAportal"
   ],
   "digest_date": "2026-12-07",
   "first_seen": "2026-12-07",
-  "updates": []
+  "updates": [
+   {
+    "date": "2026-12-24",
+    "source": "UAportal",
+    "url": "https://news.uaportal.com/ukr/section-news/news-minfin-poluchil-16-mlrd-dollarov-ot-mvf-utverzhdenie-vtorogo-i-tretego-peresmotrov-programmyi-eff-23-12-2026.html",
+    "note": "The IMF board approved the reviews, releasing about $1.6bn, while the staff report forecasts GDP falling 0.8% in 2026 and public debt near 132% of GDP by 2028."
+   }
+  ],
+  "last_updated": "2026-12-24"
  },
  {
   "title": "Uganda's power distributor seeks a 14% tariff increase for 2027",
@@ -13391,10 +13968,20 @@
   "impact_level": "Low",
   "bajaj_impact": "Lower policy rates would reduce the cost of motorcycle loans and dealer inventory financing, and easier LC terms help importers of Indian-made two-wheelers and kits.",
   "topic_key": "bangladesh-bb-rate-cut-signal-nov-2026",
-  "also_reported_by": [],
+  "also_reported_by": [
+   "The Daily Star"
+  ],
   "digest_date": "2026-11-29",
   "first_seen": "2026-11-29",
-  "updates": []
+  "updates": [
+   {
+    "date": "2026-12-24",
+    "source": "The Daily Star",
+    "url": "https://www.thedailystar.net/business/news/bangladesh-bank-cuts-policy-rate-50-basis-points-9-4367836",
+    "note": "Bangladesh Bank cut its policy rate by 50bp to 9% and the SLF rate to 10%, effective 3 January 2027, with some economists calling the move premature as inflation stays near 8%."
+   }
+  ],
+  "last_updated": "2026-12-24"
  },
  {
   "title": "Algeria votes in local elections as Tebboune promises new laws on communes and wilayas",
