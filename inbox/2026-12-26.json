@@ -1,0 +1,143 @@
+{
+ "digest_date": "2026-12-26",
+ "new": [
+  {
+   "title": "Kinshasa floods kill 115 as DR Congo warns of more heavy rain through February",
+   "summary": "DR Congo's prime minister's office said floods and landslides in Kinshasa have killed 115 people with 12 missing, after the N'djili, Funa and Lukunga rivers overflowed. The government is relocating at-risk families and warns that a further 20,000 to 30,000 households could be affected, with heavy rain forecast until at least February and a cholera risk.",
+   "region": "Africa",
+   "country": "DRC",
+   "category": "Disasters",
+   "source": "Daily News Egypt (Africa edition)",
+   "url": "https://africa.dailynewsegypt.com/africa-news-today-dr-congo-libya",
+   "impact": "Negative",
+   "impact_level": "Medium",
+   "bajaj_impact": "Severe flooding in Kinshasa damages roads and disrupts moto-taxi rider incomes and dealer activity in the country's largest motorcycle market, which can dampen near-term demand for imported commuter motorcycles.",
+   "topic_key": "drc-kinshasa-floods-115-dead-dec26",
+   "also_reported_by": [
+    "ACP",
+    "AP",
+    "RFI"
+   ],
+   "published": "2026-12-25"
+  },
+  {
+   "title": "Christmas mudslides cut Peru's Carretera Central and wreck 60 km of the Panamericana Sur in Arequipa",
+   "summary": "A Christmas Day mudslide near San Mateo in Huarochirí closed the Carretera Central, Lima's main road link to the central highlands, with no firm reopening date. In Arequipa, flooding damaged at least 60 km of the Panamericana Sur between Ático and Ocoña, leaving buses and trucks stranded.",
+   "region": "Latin America",
+   "country": "Peru",
+   "category": "Transport & Infrastructure",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/peru/2026/12/25/huaico-destruyo-parte-de-la-carretera-central-ositran-advierte-que-el-desbloqueo-demorara/",
+   "impact": "Negative",
+   "impact_level": "Medium",
+   "bajaj_impact": "With two of Peru's main road corridors cut, deliveries of imported motorcycles and mototaxis from Callao and southern ports to inland and southern dealers can be held up, and transport workers in the affected regions lose income.",
+   "topic_key": "peru-carretera-central-panamericana-sur-huaicos-dec25-2026",
+   "also_reported_by": [],
+   "published": "2026-12-25"
+  },
+  {
+   "title": "Vaca Muerta ends 2026 with four records as oil overtakes soy as Argentina's top export",
+   "summary": "An EFE year-end review says Argentina's shale industry set records in 2026 for crude output, fracking activity, investment and exports, with national output at 981,000 barrels a day in October and crude exports of about US$10.3 billion in eleven months, up nearly 69%. The country expects its first energy trade surplus of about US$13 billion.",
+   "region": "Latin America",
+   "country": "Argentina",
+   "category": "Commodities",
+   "source": "EFE (via Infobae)",
+   "url": "https://www.infobae.com/america/agencias/2026/12/25/vaca-muerta-cierra-un-2026-de-cuadruple-record-y-apuntala-el-perfil-petrolero-de-argentina/",
+   "impact": "Positive",
+   "impact_level": "Low",
+   "bajaj_impact": "Larger oil export earnings add to Argentina's hard-currency inflows, which can steady the peso and dollar availability for vehicle and parts imports, while activity in Neuquén supports demand for work and commuter motorcycles there.",
+   "topic_key": "argentina-vaca-muerta-quadruple-record-2026",
+   "also_reported_by": [
+    "El Deber",
+    "Diario San Rafael"
+   ],
+   "published": "2026-12-25"
+  },
+  {
+   "title": "Argentina's economy set to end 2026 nearly flat, with forecasters seeing only about 1% growth in 2027",
+   "summary": "Private consultancies expect Argentina's GDP to grow just 0.3-0.5% in 2026 after activity was flat in October and down 1.8% year on year. Invecq projects about 1% growth in 2027, well below the budget's 4%, citing weak real wages and consumer credit, falling investment and about US$24.5 billion of foreign-currency debt maturities.",
+   "region": "Latin America",
+   "country": "Argentina",
+   "category": "Economy",
+   "source": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/25/la-economia-cerrara-2026-estancada-y-segun-especialistas-afronta-un-2027-de-crecimiento-acotado/",
+   "impact": "Negative",
+   "impact_level": "Medium",
+   "bajaj_impact": "Stagnant activity and weak real wages reduce household purchasing power and access to consumer credit, which can slow motorcycle demand after a record registration year.",
+   "topic_key": "argentina-economy-stagnant-2026-2027-outlook-dec25",
+   "also_reported_by": [],
+   "published": "2026-12-25"
+  },
+  {
+   "title": "Banco de Bogotá sees Colombia's growth slowing to 1.5% in 2027 and flags seven risks",
+   "summary": "Banco de Bogotá's research unit expects Colombian growth to slow to 1.5% in 2027 from about 2% in 2026, with unemployment rising to 9.4% and El Niño pushing food inflation near 11% early in the year. It expects the policy rate to stay at 12.5% through the first half before cuts, and lists fiscal strain and the October 2027 regional elections among the risks.",
+   "region": "Latin America",
+   "country": "Colombia",
+   "category": "Economy",
+   "source": "La República",
+   "url": "https://www.larepublica.co/economia/conozca-los-siete-factores-que-pondran-a-prueba-la-economia-colombiana-en-2027-4554151",
+   "impact": "Negative",
+   "impact_level": "Low",
+   "bajaj_impact": "Slower growth, higher unemployment and borrowing costs held at 12.5% weigh on affordability and motorcycle loan demand in Colombia, a large market for India-built commuter bikes.",
+   "topic_key": "colombia-banco-bogota-2027-growth-1-5-seven-risks",
+   "also_reported_by": [
+    "Moncloa.com"
+   ],
+   "published": "2026-12-25"
+  },
+  {
+   "title": "Philippine Customs puts suspension of LPG and kerosene excise taxes into effect",
+   "summary": "The Bureau of Customs has begun applying Executive Order 132, which lifts excise taxes on eligible LPG and kerosene imports for up to three months. Normal rates return earlier if Dubai crude averages below US$80 a barrel for a month, and LPG used as vehicle fuel is excluded.",
+   "region": "Asia ex-India",
+   "country": "Philippines",
+   "category": "Economy",
+   "source": "Inquirer.net",
+   "url": "https://business.inquirer.net/627947/boc-implements-marcos-suspension-of-lpg-kerosene-excise-taxes",
+   "impact": "Positive",
+   "impact_level": "Low",
+   "bajaj_impact": "Lower cooking-fuel costs ease pressure on household budgets squeezed by high oil prices and a weak peso, which can help discretionary spending on commuter motorcycles; motor fuels are excluded, so riders' running costs are unchanged.",
+   "topic_key": "philippines-lpg-kerosene-excise-suspension-eo132-dec26",
+   "also_reported_by": [],
+   "published": "2026-12-25"
+  },
+  {
+   "title": "Nepal widens Postal Highway around Nepalgunj as traffic and road crashes rise in Bardiya",
+   "summary": "Owners in Banke have demolished 1,061 structures so a 1.92 km stretch of the Postal Highway in Nepalgunj can be widened to four lanes under a Rs398.4 million contract due within a year. In neighbouring Bardiya the upgraded highway is drawing traffic from the East-West Highway, with 25 deaths in 129 crashes since mid-July.",
+   "region": "Asia ex-India",
+   "country": "Nepal",
+   "category": "Transport & Infrastructure",
+   "source": "The Kathmandu Post",
+   "url": "https://kathmandupost.com/national/2026/12/25/owners-demolish-1-061-structures-for-postal-highway-expansion",
+   "impact": "Positive",
+   "impact_level": "Low",
+   "bajaj_impact": "Better road links in the western Terai near the Indian border can support motorcycle and three-wheeler use and easier movement of goods between Nepalgunj and nearby districts.",
+   "topic_key": "nepal-postal-highway-nepalgunj-widening-dec26",
+   "also_reported_by": [],
+   "published": "2026-12-25"
+  },
+  {
+   "title": "Five-party coalition prevents dissolution of Nepal's Madhesh Province assembly",
+   "summary": "Saroj Kumar Yadav of JSP Nepal was named Madhesh chief minister with the backing of 76 lawmakers from five parties, just before a deadline that would have dissolved the assembly. The province has been unstable since parties withdrew support from the previous government in October.",
+   "region": "Asia ex-India",
+   "country": "Nepal",
+   "category": "Politics",
+   "source": "The Kathmandu Post",
+   "url": "https://kathmandupost.com/province-no-2/2026/12/25/five-party-alliance-averts-madhesh-assembly-dissolution-saroj-kumar-yadav-named-new-chief-minister",
+   "impact": "Neutral",
+   "impact_level": "Low",
+   "bajaj_impact": "A working government in Madhesh, which covers the Birgunj trade corridor with India, lowers the near-term risk of provincial disruption around a main entry point for Indian-made vehicles, with little direct effect on demand.",
+   "topic_key": "nepal-madhesh-yadav-cm-assembly-dissolution-averted-dec26",
+   "also_reported_by": [],
+   "published": "2026-12-25"
+  }
+ ],
+ "updates": [
+  {
+   "topic_key": "russia-ukraine-holiday-ceasefire-trump-dec26",
+   "source": "NBC News",
+   "url": "https://www.yahoo.com/news/world/articles/russia-ukraine-christmas-truce-holds-112031140.html",
+   "note": "The first 48-hour Christmas truce largely held on 25 December with minor violations, but the Kremlin did not agree to extend it; the next pauses are planned for 31 Dec-1 Jan and 6-7 Jan.",
+   "also_reported_by": []
+  }
+ ]
+}
